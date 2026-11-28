@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Powered descent guidance: 6-DOF closed-loop replay</title>
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<header class="panel" id="title">
+  <h1>Powered descent guidance</h1>
+  <p class="sub">6-DOF successive convexification, flown closed loop in a truth simulation</p>
+  <label class="field">
+    <span>Flight</span>
+    <select id="flight"></select>
+  </label>
+  <p class="note" id="note"></p>
+  <p class="meta"><span id="mode"></span><span id="wind"></span><span id="replans"></span></p>
+</header>
+
+<aside class="panel" id="hud">
+  <dl>
+    <div><dt>Altitude</dt><dd><span id="h-alt">0</span><i>m</i></dd></div>
+    <div><dt>Speed</dt><dd><span id="h-spd">0</span><i>m/s</i></dd></div>
+    <div><dt>Throttle</dt><dd><span id="h-thr">0</span><i>%</i></dd></div>
+    <div><dt>Tilt</dt><dd><span id="h-tilt">0</span><i>deg</i></dd></div>
+    <div><dt>Propellant</dt><dd><span id="h-prop">0</span><i>kg</i></dd></div>
+    <div><dt>Time to go</dt><dd><span id="h-tgo">0</span><i>s</i></dd></div>
+  </dl>
+  <div class="bar"><b id="h-thr-bar"></b></div>
+  <div id="result" hidden>
+    <strong id="r-head"></strong>
+    <span id="r-body"></span>
+  </div>
+</aside>
+
+<div class="panel" id="legend">
+  <span>Flown path, speed</span>
+  <div class="ramp"></div>
+  <div class="ticks"><span>0</span><span id="vmax">90 m/s</span></div>
+  <span class="ghost-key"><i></i>Guidance plans (each re-plan)</span>
+</div>
+
+<footer class="panel" id="controls">
+  <button id="play" aria-label="Play or pause">Pause</button>
+  <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Time">
+  <output id="clock">0.0 s</output>
+  <label class="field inline"><span>Speed</span>
+    <select id="rate">
+      <option value="0.25">0.25×</option><option value="0.5">0.5×</option>
+      <option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option>
+    </select>
+  </label>
+  <div class="group" role="group" aria-label="Camera">
+    <button data-cam="cinematic" class="on">Cinematic</button>
+    <button data-cam="orbit">Orbit</button>
+    <button data-cam="chase">Chase</button>
+    <button data-cam="pad">Pad</button>
+  </div>
+  <div class="group" role="group" aria-label="Layers">
+    <button id="t-cone" class="on">Glide slope</button>
+    <button id="t-plans" class="on">Plans</button>
+  </div>
+</footer>
+<script>/*__SCRIPT__*/</script>
+</body>
+</html>

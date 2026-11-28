@@ -1,0 +1,46 @@
+[project]
+name = "pdg"
+version = "1.0.0"
+description = "6-DOF fuel-optimal powered descent guidance via successive convexification, flown closed-loop with Monte Carlo"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=2.1",
+    "scipy>=1.14",
+    "cvxpy>=1.6",
+    "clarabel>=0.9",
+    "matplotlib>=3.9",
+    "numba>=0.68.1",
+]
+
+[project.scripts]
+pdg = "pdg.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+media = ["playwright>=1.48"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pdg"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: long-running tests (deselect with -m 'not slow')"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "NPY", "RUF"]
+ignore = ["E741", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/pdg/report.py" = ["E501"]

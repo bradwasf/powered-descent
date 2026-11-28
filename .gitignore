@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+
+# Node
+viewer/node_modules/
+
+# Run logs (results/*.json and *.npz are kept: the figures and tables are built from them)
+results/logs/
+
+# Private notes
+STUDY_GUIDE.md
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

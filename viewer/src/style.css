@@ -1,0 +1,79 @@
+:root {
+  --bg: #080a10;
+  --panel: rgba(13, 16, 24, 0.74);
+  --line: rgba(255, 255, 255, 0.09);
+  --text: #e7eaf0;
+  --muted: #8a93a6;
+  --accent: #7fb0ff;
+  --good: #4fd6a0;
+  --bad: #ff6f6f;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--text);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); overflow: hidden; }
+canvas#view { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+
+.panel {
+  position: fixed;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+#title { top: 16px; left: 16px; width: 320px; padding: 14px 16px 12px; }
+h1 { margin: 0; font-size: 15px; font-weight: 650; letter-spacing: 0.01em; }
+.sub { margin: 3px 0 12px; font-size: 12px; color: var(--muted); line-height: 1.35; }
+.field { display: flex; flex-direction: column; gap: 4px; font-size: 11px; color: var(--muted);
+  text-transform: uppercase; letter-spacing: 0.08em; }
+.field.inline { flex-direction: row; align-items: center; gap: 8px; }
+select, button {
+  font: inherit; font-size: 12.5px; color: var(--text); background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--line); border-radius: 6px; padding: 6px 9px; cursor: pointer;
+  text-transform: none; letter-spacing: 0;
+}
+select:hover, button:hover { background: rgba(255, 255, 255, 0.1); }
+select:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.note { margin: 10px 0 6px; font-size: 12px; line-height: 1.4; color: var(--text); }
+.meta { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 11.5px; color: var(--muted); }
+
+#hud { top: 16px; right: 16px; width: 236px; padding: 12px 16px 14px; }
+#hud dl { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; }
+#hud dt { font-size: 10.5px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.09em; }
+#hud dd { margin: 2px 0 0; font: 600 19px/1.1 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums; white-space: nowrap; }
+#hud dd i { font: 400 11px system-ui, sans-serif; color: var(--muted); margin-left: 4px; font-style: normal; }
+.bar { margin-top: 12px; height: 3px; background: rgba(255, 255, 255, 0.08); border-radius: 2px; overflow: hidden; }
+.bar b { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #ffb35c, #ffe9c2); }
+#result { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 12px;
+  line-height: 1.45; color: var(--muted); }
+#result strong { display: block; font-size: 12.5px; letter-spacing: 0.06em; }
+#result.ok strong { color: var(--good); }
+#result.fail strong { color: var(--bad); }
+
+#legend { left: 16px; bottom: 78px; padding: 10px 12px; font-size: 11px; color: var(--muted); width: 190px; }
+.ramp { height: 5px; margin: 6px 0 3px; border-radius: 3px;
+  background: linear-gradient(90deg, #4cc9f0, #f9c74f, #f94144); }
+.ticks { display: flex; justify-content: space-between; }
+.ghost-key { display: flex; align-items: center; gap: 7px; margin-top: 8px; }
+.ghost-key i { width: 22px; height: 0; border-top: 1px solid rgba(190, 205, 255, 0.75); }
+
+#controls { left: 16px; right: 16px; bottom: 16px; padding: 9px 12px; display: flex; align-items: center;
+  gap: 12px; flex-wrap: wrap; }
+#play { width: 64px; }
+#scrub { flex: 1 1 180px; min-width: 120px; accent-color: var(--accent); }
+#clock { font: 12.5px ui-monospace, "SF Mono", Menlo, monospace; font-variant-numeric: tabular-nums;
+  width: 58px; text-align: right; color: var(--text); }
+.group { display: flex; }
+.group button { border-radius: 0; margin-left: -1px; color: var(--muted); }
+.group button:first-child { border-radius: 6px 0 0 6px; margin-left: 0; }
+.group button:last-child { border-radius: 0 6px 6px 0; }
+.group button.on { color: var(--text); background: rgba(127, 176, 255, 0.2); border-color: rgba(127, 176, 255, 0.45); position: relative; }
+
+body.capture #controls, body.capture #legend { display: none; }
+@media (max-width: 760px) {
+  #title { width: auto; right: 16px; }
+  #hud { top: auto; bottom: 150px; right: 16px; width: 200px; }
+  #legend { display: none; }
+}

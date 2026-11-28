@@ -1,0 +1,6835 @@
+[
+ {
+  "runs": 300,
+  "successes": 295,
+  "success_rate": 0.9833333333333333,
+  "success_rate_ci95": [
+   0.9615840563782944,
+   0.9928606279572277
+  ],
+  "outcomes": {
+   "landed": 300
+  },
+  "violations": {
+   "lateral_position": 5
+  },
+  "cep50_m": 0.4588876928416637,
+  "cep95_m": 2.6450244250537893,
+  "miss_max_m": 9.212224433493468,
+  "fuel_used_mean_kg": 5087.852419852354,
+  "fuel_plan_mean_kg": 4758.013095572651,
+  "fuel_excess_mean_kg": 329.8393242797042,
+  "fuel_excess_p95_kg": 381.14624248731093,
+  "solves_total": 300,
+  "solves_failed": 0,
+  "solve_wall_ms": {
+   "p50": 385.6198539997422,
+   "p95": 568.437019101475,
+   "p99": 735.7712053295472,
+   "max": 786.0183750017313
+  },
+  "resolve_wall_ms": {
+   "p50": NaN,
+   "p95": NaN,
+   "p99": NaN,
+   "max": NaN
+  },
+  "resolves_over_budget": 0,
+  "limits": {
+   "lateral_position": 5.0,
+   "vertical_speed": 2.5,
+   "lateral_speed": 1.0,
+   "tilt": 0.08726646259971647,
+   "angular_rate": 0.08726646259971647
+  },
+  "lateral_position": {
+   "mean": 0.7172397875985222,
+   "p50": 0.4588876928416637,
+   "p99": 6.126143321610044,
+   "max": 9.212224433493468
+  },
+  "vertical_speed": {
+   "mean": 1.2282325921231412,
+   "p50": 1.2242607586494143,
+   "p99": 1.388560423356884,
+   "max": 1.3989533453931753
+  },
+  "lateral_speed": {
+   "mean": 0.10125140269373444,
+   "p50": 0.04858697737006739,
+   "p99": 0.6994580753505047,
+   "max": 0.7448882645449182
+  },
+  "tilt": {
+   "mean": 0.0028535577328552978,
+   "p50": 0.0023282095462015947,
+   "p99": 0.011802823864682586,
+   "max": 0.01442708676777427
+  },
+  "angular_rate": {
+   "mean": 0.0018054731372015838,
+   "p50": 0.0015274377245071704,
+   "p99": 0.005667164503709616,
+   "max": 0.006519272144526299
+  },
+  "max_tilt": {
+   "mean": 0.3579922021403275,
+   "p50": 0.3584184250419306,
+   "p99": 0.43012404843085855,
+   "max": 0.44742326588490894
+  },
+  "max_rate": {
+   "mean": 0.20981474894654487,
+   "p50": 0.21209774564391837,
+   "p99": 0.25804678756439253,
+   "max": 0.2684578525759445
+  },
+  "max_position_error": {
+   "mean": 5.804954142243103,
+   "p50": 5.538752543761321,
+   "p99": 12.275390249873553,
+   "max": 15.13317181438425
+  },
+  "scale": 1.0,
+  "mode": "oneshot",
+  "failure_drivers": [
+   [
+    "wind_x",
+    2.599606609384898
+   ],
+   [
+    "inertia_x",
+    1.5392152979658695
+   ],
+   [
+    "misalign_y",
+    1.4729224154409823
+   ],
+   [
+    "pos_z",
+    1.4309555026932974
+   ],
+   [
+    "att_x",
+    1.2385820765656272
+   ],
+   [
+    "density",
+    1.017954839472865
+   ],
+   [
+    "inertia_y",
+    0.9120918991258425
+   ],
+   [
+    "nav_pos_x",
+    0.8079627557988053
+   ],
+   [
+    "vel_z",
+    0.7769439197538035
+   ],
+   [
+    "rate_y",
+    0.7680033723440802
+   ]
+  ],
+  "failures": [
+   {
+    "index": 34,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.212224433493468,
+    "vertical_speed": 1.1355877537744536,
+    "lateral_speed": 0.5509252466393104,
+    "tilt": 0.008040186479569675,
+    "angular_rate": 0.003412503956539002
+   },
+   {
+    "index": 176,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.123451645263507,
+    "vertical_speed": 1.026367565872421,
+    "lateral_speed": 0.5768761323546039,
+    "tilt": 0.008108071755816949,
+    "angular_rate": 0.0017476569844392322
+   },
+   {
+    "index": 209,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.8307082492473,
+    "vertical_speed": 1.0451149196376481,
+    "lateral_speed": 0.6355930815737841,
+    "tilt": 0.0006321014473318518,
+    "angular_rate": 0.0020831585110958973
+   },
+   {
+    "index": 259,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.392619279917456,
+    "vertical_speed": 1.162714494777918,
+    "lateral_speed": 0.503722691499528,
+    "tilt": 0.005784455871885708,
+    "angular_rate": 0.0012586422359671784
+   },
+   {
+    "index": 265,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.061877879032973,
+    "vertical_speed": 1.2070449554954292,
+    "lateral_speed": 0.6168384749289105,
+    "tilt": 0.0046850702261709495,
+    "angular_rate": 0.0007486851504643117
+   }
+  ]
+ },
+ {
+  "runs": 300,
+  "successes": 300,
+  "success_rate": 1.0,
+  "success_rate_ci95": [
+   0.9873565700022643,
+   0.9999999999999999
+  ],
+  "outcomes": {
+   "landed": 300
+  },
+  "violations": {},
+  "cep50_m": 0.468084964552686,
+  "cep95_m": 0.9094442622490728,
+  "miss_max_m": 1.5350217720214696,
+  "fuel_used_mean_kg": 5064.27170697074,
+  "fuel_plan_mean_kg": 4758.013095572651,
+  "fuel_excess_mean_kg": 306.2586113980887,
+  "fuel_excess_p95_kg": 376.24345439477,
+  "solves_total": 2972,
+  "solves_failed": 9,
+  "solve_wall_ms": {
+   "p50": 134.59543749922886,
+   "p95": 390.20415014965675,
+   "p99": 515.2817840011994,
+   "max": 764.4597910002631
+  },
+  "resolve_wall_ms": {
+   "p50": 130.65366700175218,
+   "p95": 221.77487049993897,
+   "p99": 324.85103907005396,
+   "max": 404.7533339980873
+  },
+  "resolves_over_budget": 0,
+  "limits": {
+   "lateral_position": 5.0,
+   "vertical_speed": 2.5,
+   "lateral_speed": 1.0,
+   "tilt": 0.08726646259971647,
+   "angular_rate": 0.08726646259971647
+  },
+  "lateral_position": {
+   "mean": 0.4810176721156663,
+   "p50": 0.468084964552686,
+   "p99": 1.0350562504821514,
+   "max": 1.5350217720214696
+  },
+  "vertical_speed": {
+   "mean": 1.286158268122602,
+   "p50": 1.274020741097044,
+   "p99": 1.508679856710713,
+   "max": 1.5878012520333507
+  },
+  "lateral_speed": {
+   "mean": 0.058320352724452934,
+   "p50": 0.05583846758542941,
+   "p99": 0.12507639172379495,
+   "max": 0.15434061734302446
+  },
+  "tilt": {
+   "mean": 0.0029623592832551922,
+   "p50": 0.0025135324595414272,
+   "p99": 0.008482411334918952,
+   "max": 0.009280104806552307
+  },
+  "angular_rate": {
+   "mean": 0.002107365068311231,
+   "p50": 0.001775273966249889,
+   "p99": 0.0061161921569486246,
+   "max": 0.010286816359964951
+  },
+  "max_tilt": {
+   "mean": 0.35471260276433003,
+   "p50": 0.3552588792661625,
+   "p99": 0.43168729073769524,
+   "max": 0.4457459980918373
+  },
+  "max_rate": {
+   "mean": 0.2100115290162837,
+   "p50": 0.21220226547034196,
+   "p99": 0.26033460267389447,
+   "max": 0.2684578525759445
+  },
+  "max_position_error": {
+   "mean": 5.290110580003623,
+   "p50": 5.098855854319211,
+   "p99": 10.413866216141262,
+   "max": 12.75987798333434
+  },
+  "scale": 1.0,
+  "mode": "reguide",
+  "failure_drivers": [],
+  "failures": []
+ },
+ {
+  "runs": 300,
+  "successes": 250,
+  "success_rate": 0.8333333333333334,
+  "success_rate_ci95": [
+   0.7870024256968671,
+   0.8712352876379759
+  ],
+  "outcomes": {
+   "landed": 300
+  },
+  "violations": {
+   "lateral_position": 50,
+   "vertical_speed": 3,
+   "angular_rate": 1,
+   "lateral_speed": 1
+  },
+  "cep50_m": 0.85220774558254,
+  "cep95_m": 12.178139124341284,
+  "miss_max_m": 22.291306523487506,
+  "fuel_used_mean_kg": 5087.987565506744,
+  "fuel_plan_mean_kg": 4757.802339755618,
+  "fuel_excess_mean_kg": 330.18522575112763,
+  "fuel_excess_p95_kg": 440.64494894653336,
+  "solves_total": 300,
+  "solves_failed": 0,
+  "solve_wall_ms": {
+   "p50": 387.1978124989255,
+   "p95": 561.8641895989641,
+   "p99": 740.2632604081009,
+   "max": 778.4396249990095
+  },
+  "resolve_wall_ms": {
+   "p50": NaN,
+   "p95": NaN,
+   "p99": NaN,
+   "max": NaN
+  },
+  "resolves_over_budget": 0,
+  "limits": {
+   "lateral_position": 5.0,
+   "vertical_speed": 2.5,
+   "lateral_speed": 1.0,
+   "tilt": 0.08726646259971647,
+   "angular_rate": 0.08726646259971647
+  },
+  "lateral_position": {
+   "mean": 2.7654771316991424,
+   "p50": 0.85220774558254,
+   "p99": 17.992684604240583,
+   "max": 22.291306523487506
+  },
+  "vertical_speed": {
+   "mean": 1.2420302570751698,
+   "p50": 1.2093404407689436,
+   "p99": 1.5154778028034057,
+   "max": 7.171506582526817
+  },
+  "lateral_speed": {
+   "mean": 0.2355902986501584,
+   "p50": 0.09914412030375769,
+   "p99": 0.7833964974169552,
+   "max": 1.1146928033137748
+  },
+  "tilt": {
+   "mean": 0.005813432464408391,
+   "p50": 0.004459106584921135,
+   "p99": 0.019302991756561465,
+   "max": 0.06854532400231685
+  },
+  "angular_rate": {
+   "mean": 0.0031363630321113727,
+   "p50": 0.002185017000750961,
+   "p99": 0.01664872230585823,
+   "max": 0.12537449175356236
+  },
+  "max_tilt": {
+   "mean": 0.3631056314960184,
+   "p50": 0.36340621977192283,
+   "p99": 0.4700366937985742,
+   "max": 0.48792185010627664
+  },
+  "max_rate": {
+   "mean": 0.21079794677695393,
+   "p50": 0.21247198886608246,
+   "p99": 0.2776796560689713,
+   "max": 0.2829293201965
+  },
+  "max_position_error": {
+   "mean": 9.400122936188922,
+   "p50": 8.890535111036025,
+   "p99": 21.51178451764477,
+   "max": 26.39722576158343
+  },
+  "scale": 1.5,
+  "mode": "oneshot",
+  "failure_drivers": [
+   [
+    "wind_y",
+    1.072320839399797
+   ],
+   [
+    "wind_x",
+    0.9827159266143066
+   ],
+   [
+    "vel_z",
+    0.5169558139268555
+   ],
+   [
+    "cda_normal",
+    0.4034351405399974
+   ],
+   [
+    "nav_vel_y",
+    0.39462120115381516
+   ],
+   [
+    "pos_z",
+    0.3743865579562514
+   ],
+   [
+    "inertia_y",
+    0.3538652852258412
+   ],
+   [
+    "nav_pos_y",
+    0.32739137271215757
+   ],
+   [
+    "att_z",
+    0.302480326244329
+   ],
+   [
+    "pos_y",
+    0.28559006130814424
+   ]
+  ],
+  "failures": [
+   {
+    "index": 3,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.547418794759367,
+    "vertical_speed": 1.226457763453969,
+    "lateral_speed": 0.46100747150747,
+    "tilt": 0.009539685125990311,
+    "angular_rate": 0.0008884867660099805
+   },
+   {
+    "index": 6,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.420698731312335,
+    "vertical_speed": 1.1452363566145594,
+    "lateral_speed": 0.5288060667551678,
+    "tilt": 0.005145777215879561,
+    "angular_rate": 0.0022123496415654203
+   },
+   {
+    "index": 12,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 15.802881929589732,
+    "vertical_speed": 7.171506582526817,
+    "lateral_speed": 0.9309912464468778,
+    "tilt": 0.06854532400231685,
+    "angular_rate": 0.12537449175356236
+   },
+   {
+    "index": 34,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 22.291306523487506,
+    "vertical_speed": 0.746199870200717,
+    "lateral_speed": 0.46744262856756286,
+    "tilt": 0.011881899107683625,
+    "angular_rate": 0.0037043742930846207
+   },
+   {
+    "index": 40,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.408724071861174,
+    "vertical_speed": 1.173558544473888,
+    "lateral_speed": 0.6463660004816878,
+    "tilt": 0.0037215131998338848,
+    "angular_rate": 0.002543389919241445
+   },
+   {
+    "index": 44,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.777314031242314,
+    "vertical_speed": 0.9455676746545091,
+    "lateral_speed": 0.5622577575814705,
+    "tilt": 0.007451570343331942,
+    "angular_rate": 0.0023769273057267404
+   },
+   {
+    "index": 68,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.411247738581276,
+    "vertical_speed": 1.031465949485272,
+    "lateral_speed": 0.5340436844232842,
+    "tilt": 0.005827422961784117,
+    "angular_rate": 0.003253027114816747
+   },
+   {
+    "index": 69,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.419588840884448,
+    "vertical_speed": 1.16447466215109,
+    "lateral_speed": 0.5884476271536068,
+    "tilt": 0.01242704523186579,
+    "angular_rate": 0.0010055987651906746
+   },
+   {
+    "index": 78,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.582436248610079,
+    "vertical_speed": 1.0927717376053465,
+    "lateral_speed": 0.44885609933226256,
+    "tilt": 0.012895541048031733,
+    "angular_rate": 0.004047767524820459
+   },
+   {
+    "index": 93,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed",
+    "lateral_position": 15.366465164065948,
+    "vertical_speed": 6.032192666550339,
+    "lateral_speed": 1.1146928033137748,
+    "tilt": 0.029628973286408292,
+    "angular_rate": 0.06856675474642736
+   },
+   {
+    "index": 98,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.239118778235223,
+    "vertical_speed": 1.1358793326012084,
+    "lateral_speed": 0.4481633607418468,
+    "tilt": 0.018669077312342124,
+    "angular_rate": 0.0020004705156243595
+   },
+   {
+    "index": 99,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.323685315304349,
+    "vertical_speed": 0.8585052423103078,
+    "lateral_speed": 0.34243479383922465,
+    "tilt": 0.011040338864475361,
+    "angular_rate": 0.0023976636784022193
+   },
+   {
+    "index": 100,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.854731407373645,
+    "vertical_speed": 1.0813131694875013,
+    "lateral_speed": 0.598665716518023,
+    "tilt": 0.009073622781833055,
+    "angular_rate": 0.002632455267239077
+   },
+   {
+    "index": 108,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.385932953594954,
+    "vertical_speed": 0.7763760633101612,
+    "lateral_speed": 0.4184640519267786,
+    "tilt": 0.007263052129901601,
+    "angular_rate": 0.009184208616827328
+   },
+   {
+    "index": 110,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.609526861935052,
+    "vertical_speed": 1.213991420988112,
+    "lateral_speed": 0.6010565119671102,
+    "tilt": 0.009163860365345854,
+    "angular_rate": 0.0018608976857711643
+   },
+   {
+    "index": 119,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 15.431267930549948,
+    "vertical_speed": 1.073186897524481,
+    "lateral_speed": 0.49662444927601146,
+    "tilt": 0.008157705688716281,
+    "angular_rate": 0.0008083310930104939
+   },
+   {
+    "index": 130,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.036914867085967,
+    "vertical_speed": 0.6973365186496956,
+    "lateral_speed": 0.6065712256881298,
+    "tilt": 0.010422640220590092,
+    "angular_rate": 0.004251741103113256
+   },
+   {
+    "index": 137,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.258241121025659,
+    "vertical_speed": 1.1376944826467383,
+    "lateral_speed": 0.423932264837277,
+    "tilt": 0.014828175443851522,
+    "angular_rate": 0.0015288590777844434
+   },
+   {
+    "index": 141,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.354746009515539,
+    "vertical_speed": 1.1931618645133477,
+    "lateral_speed": 0.4157070927408234,
+    "tilt": 0.010964979096440796,
+    "angular_rate": 0.0012090289640526851
+   },
+   {
+    "index": 142,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 17.334633132642704,
+    "vertical_speed": 0.8506239922496455,
+    "lateral_speed": 0.48098982141719043,
+    "tilt": 0.011596050848566405,
+    "angular_rate": 0.004055084965633292
+   },
+   {
+    "index": 144,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.633666456551225,
+    "vertical_speed": 1.0203053503918549,
+    "lateral_speed": 0.5398445509506664,
+    "tilt": 0.01200353385521738,
+    "angular_rate": 0.0011242608030788807
+   },
+   {
+    "index": 150,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.288567666240807,
+    "vertical_speed": 0.8853580099923498,
+    "lateral_speed": 0.41173870036705784,
+    "tilt": 0.007633824638517183,
+    "angular_rate": 0.007155829423781156
+   },
+   {
+    "index": 153,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.605116509314271,
+    "vertical_speed": 0.9604610995080071,
+    "lateral_speed": 0.5700621073981028,
+    "tilt": 0.005199248274693998,
+    "angular_rate": 0.0021741947951853446
+   },
+   {
+    "index": 167,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.8562908457738185,
+    "vertical_speed": 1.2865723346978382,
+    "lateral_speed": 0.441718824617185,
+    "tilt": 0.005483475678852251,
+    "angular_rate": 0.0016908731719425176
+   },
+   {
+    "index": 176,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 17.99123836747165,
+    "vertical_speed": 1.0717317640619455,
+    "lateral_speed": 0.43769539431332805,
+    "tilt": 0.017194922697320463,
+    "angular_rate": 0.002665642091748494
+   },
+   {
+    "index": 177,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 14.608964232382633,
+    "vertical_speed": 2.502375067220785,
+    "lateral_speed": 0.47459052540286345,
+    "tilt": 0.013506018369421564,
+    "angular_rate": 0.02005720400956513
+   },
+   {
+    "index": 179,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.284864169040073,
+    "vertical_speed": 1.2121562948250204,
+    "lateral_speed": 0.473662029584662,
+    "tilt": 0.011402541711526363,
+    "angular_rate": 0.0016124731501299015
+   },
+   {
+    "index": 180,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.082856155606016,
+    "vertical_speed": 1.0000599723511883,
+    "lateral_speed": 0.5496222629866603,
+    "tilt": 0.002682891223547062,
+    "angular_rate": 0.0024489793946302837
+   },
+   {
+    "index": 186,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.475314431807293,
+    "vertical_speed": 1.0996578952902627,
+    "lateral_speed": 0.5562958833239341,
+    "tilt": 0.005544370949210575,
+    "angular_rate": 0.001025146066321658
+   },
+   {
+    "index": 194,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 14.838387498929686,
+    "vertical_speed": 1.060182300459814,
+    "lateral_speed": 0.1618529008282319,
+    "tilt": 0.024362733615538,
+    "angular_rate": 0.011268407101056055
+   },
+   {
+    "index": 195,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.786492010096866,
+    "vertical_speed": 1.1336344991608414,
+    "lateral_speed": 0.8013614942338179,
+    "tilt": 0.005495082553272732,
+    "angular_rate": 0.01661429319774001
+   },
+   {
+    "index": 209,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 20.69119264481007,
+    "vertical_speed": 1.194947351963158,
+    "lateral_speed": 0.5573443755191383,
+    "tilt": 0.004212927155295697,
+    "angular_rate": 0.0007907809585124201
+   },
+   {
+    "index": 222,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.052545274233516,
+    "vertical_speed": 0.6258122764043431,
+    "lateral_speed": 0.5121119427848574,
+    "tilt": 0.0065819242986890755,
+    "angular_rate": 0.003609239856808679
+   },
+   {
+    "index": 226,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.287788370594371,
+    "vertical_speed": 1.2403600189703372,
+    "lateral_speed": 0.3444432774700523,
+    "tilt": 0.01022807500527911,
+    "angular_rate": 0.0031271316146173076
+   },
+   {
+    "index": 234,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.007737470063592,
+    "vertical_speed": 1.2286663482765594,
+    "lateral_speed": 0.7222417592307578,
+    "tilt": 0.004312283847057689,
+    "angular_rate": 0.0017534325638710495
+   },
+   {
+    "index": 241,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.37567995950558,
+    "vertical_speed": 1.1377192365625135,
+    "lateral_speed": 0.4611125821384798,
+    "tilt": 0.008820992317368747,
+    "angular_rate": 0.0019484687204518803
+   },
+   {
+    "index": 246,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.061012979868329,
+    "vertical_speed": 1.0040790332148262,
+    "lateral_speed": 0.541707538809616,
+    "tilt": 0.01063189500646364,
+    "angular_rate": 0.0032993666984003052
+   },
+   {
+    "index": 247,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.749425449334726,
+    "vertical_speed": 1.2664761300956007,
+    "lateral_speed": 0.45252019427291196,
+    "tilt": 0.007616496447269576,
+    "angular_rate": 0.0010618034899215253
+   },
+   {
+    "index": 248,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.165870249907597,
+    "vertical_speed": 0.8609788421057959,
+    "lateral_speed": 0.4149120690219738,
+    "tilt": 0.007862095613613465,
+    "angular_rate": 0.0015458607602867273
+   },
+   {
+    "index": 251,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.435525508590797,
+    "vertical_speed": 1.2831250763952853,
+    "lateral_speed": 0.5767641116339343,
+    "tilt": 0.007151591234192044,
+    "angular_rate": 0.0029741852959866834
+   },
+   {
+    "index": 259,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 18.135862044365382,
+    "vertical_speed": 1.2717367381869131,
+    "lateral_speed": 0.28080438597228574,
+    "tilt": 0.012185867517245914,
+    "angular_rate": 0.002046098852577303
+   },
+   {
+    "index": 261,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.818038909351552,
+    "vertical_speed": 1.1886292907774016,
+    "lateral_speed": 0.6261417534797094,
+    "tilt": 0.004589406884889635,
+    "angular_rate": 0.0015426553035334401
+   },
+   {
+    "index": 263,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.81843625212945,
+    "vertical_speed": 1.2212298079856672,
+    "lateral_speed": 0.4392335122870082,
+    "tilt": 0.014315528146133981,
+    "angular_rate": 0.00041644407245079165
+   },
+   {
+    "index": 265,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 16.076990195910035,
+    "vertical_speed": 1.1826517389891806,
+    "lateral_speed": 0.48842317872541074,
+    "tilt": 0.009952699012778062,
+    "angular_rate": 0.0013869514784332095
+   },
+   {
+    "index": 268,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.566338989497416,
+    "vertical_speed": 1.0823110990196072,
+    "lateral_speed": 0.49950364590562385,
+    "tilt": 0.0157827778546618,
+    "angular_rate": 0.0009175727687418763
+   },
+   {
+    "index": 273,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.628027900558966,
+    "vertical_speed": 0.9464620973062509,
+    "lateral_speed": 0.4146513388655961,
+    "tilt": 0.007431231271024666,
+    "angular_rate": 0.0022590894659053513
+   },
+   {
+    "index": 276,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.730149219247117,
+    "vertical_speed": 0.9289663768168581,
+    "lateral_speed": 0.49166123214445023,
+    "tilt": 0.007647578468618263,
+    "angular_rate": 0.0026918773351705125
+   },
+   {
+    "index": 279,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 15.357763852731475,
+    "vertical_speed": 1.0602310278172449,
+    "lateral_speed": 0.11783457080003426,
+    "tilt": 0.019251883252935486,
+    "angular_rate": 0.0032467682819899454
+   },
+   {
+    "index": 280,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.149409137369344,
+    "vertical_speed": 1.248515805364916,
+    "lateral_speed": 0.5329875620070313,
+    "tilt": 0.007938632321110006,
+    "angular_rate": 0.001155490620540193
+   },
+   {
+    "index": 297,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.644346858275354,
+    "vertical_speed": 1.0777994741732355,
+    "lateral_speed": 0.5560671888740932,
+    "tilt": 0.005662047666259005,
+    "angular_rate": 0.0016875223874500188
+   }
+  ]
+ },
+ {
+  "runs": 300,
+  "successes": 300,
+  "success_rate": 1.0,
+  "success_rate_ci95": [
+   0.9873565700022643,
+   0.9999999999999999
+  ],
+  "outcomes": {
+   "landed": 300
+  },
+  "violations": {},
+  "cep50_m": 0.7464448876067955,
+  "cep95_m": 1.4971166991956573,
+  "miss_max_m": 2.9853591326770177,
+  "fuel_used_mean_kg": 5076.785351405342,
+  "fuel_plan_mean_kg": 4757.802339755618,
+  "fuel_excess_mean_kg": 318.98301164972526,
+  "fuel_excess_p95_kg": 434.84844548234184,
+  "solves_total": 2979,
+  "solves_failed": 29,
+  "solve_wall_ms": {
+   "p50": 152.81370899901958,
+   "p95": 390.34932920258143,
+   "p99": 516.8689574991729,
+   "max": 771.4438750008412
+  },
+  "resolve_wall_ms": {
+   "p50": 149.60787500240258,
+   "p95": 260.9302747001493,
+   "p99": 367.06009871966626,
+   "max": 401.7760829992767
+  },
+  "resolves_over_budget": 0,
+  "limits": {
+   "lateral_position": 5.0,
+   "vertical_speed": 2.5,
+   "lateral_speed": 1.0,
+   "tilt": 0.08726646259971647,
+   "angular_rate": 0.08726646259971647
+  },
+  "lateral_position": {
+   "mean": 0.7753217314288892,
+   "p50": 0.7464448876067955,
+   "p99": 1.8648634444373287,
+   "max": 2.9853591326770177
+  },
+  "vertical_speed": {
+   "mean": 1.2856764242335115,
+   "p50": 1.2615930085579508,
+   "p99": 1.6346625714203238,
+   "max": 1.7564289073254487
+  },
+  "lateral_speed": {
+   "mean": 0.07484698100693322,
+   "p50": 0.06916872165404828,
+   "p99": 0.18296525345196582,
+   "max": 0.3637159888386823
+  },
+  "tilt": {
+   "mean": 0.005137280143394524,
+   "p50": 0.004132946857461693,
+   "p99": 0.016207461193347948,
+   "max": 0.02765459133791048
+  },
+  "angular_rate": {
+   "mean": 0.0029712277939550683,
+   "p50": 0.00254805867447944,
+   "p99": 0.009936594127972482,
+   "max": 0.02166585410081729
+  },
+  "max_tilt": {
+   "mean": 0.36007906161197933,
+   "p50": 0.3574828217934377,
+   "p99": 0.47101054690653127,
+   "max": 0.4933709427037789
+  },
+  "max_rate": {
+   "mean": 0.211455903074419,
+   "p50": 0.21247198886608246,
+   "p99": 0.28073131378669164,
+   "max": 0.3074515317517306
+  },
+  "max_position_error": {
+   "mean": 8.001837192872348,
+   "p50": 7.718571424152915,
+   "p99": 15.619940412783816,
+   "max": 19.121556206481717
+  },
+  "scale": 1.5,
+  "mode": "reguide",
+  "failure_drivers": [],
+  "failures": []
+ },
+ {
+  "runs": 300,
+  "successes": 185,
+  "success_rate": 0.6166666666666667,
+  "success_rate_ci95": [
+   0.5605020926949223,
+   0.6698811069722727
+  ],
+  "outcomes": {
+   "landed": 300
+  },
+  "violations": {
+   "lateral_position": 115,
+   "vertical_speed": 18,
+   "tilt": 1,
+   "angular_rate": 3,
+   "lateral_speed": 1
+  },
+  "cep50_m": 1.8018990817161185,
+  "cep95_m": 22.79297948342872,
+  "miss_max_m": 39.315810489940155,
+  "fuel_used_mean_kg": 5092.962204148038,
+  "fuel_plan_mean_kg": 4757.8910895065555,
+  "fuel_excess_mean_kg": 335.07111464148215,
+  "fuel_excess_p95_kg": 619.0692208234713,
+  "solves_total": 300,
+  "solves_failed": 0,
+  "solve_wall_ms": {
+   "p50": 387.0950000000448,
+   "p95": 566.9650774008917,
+   "p99": 751.243254668916,
+   "max": 766.9508750004752
+  },
+  "resolve_wall_ms": {
+   "p50": NaN,
+   "p95": NaN,
+   "p99": NaN,
+   "max": NaN
+  },
+  "resolves_over_budget": 0,
+  "limits": {
+   "lateral_position": 5.0,
+   "vertical_speed": 2.5,
+   "lateral_speed": 1.0,
+   "tilt": 0.08726646259971647,
+   "angular_rate": 0.08726646259971647
+  },
+  "lateral_position": {
+   "mean": 6.220589173648688,
+   "p50": 1.8018990817161185,
+   "p99": 31.521994616342546,
+   "max": 39.315810489940155
+  },
+  "vertical_speed": {
+   "mean": 1.4238339434863168,
+   "p50": 1.196147958111763,
+   "p99": 6.44773697355642,
+   "max": 11.814670538454255
+  },
+  "lateral_speed": {
+   "mean": 0.3015397871227206,
+   "p50": 0.2554466814764075,
+   "p99": 0.9141042672026154,
+   "max": 1.1533013003107273
+  },
+  "tilt": {
+   "mean": 0.010463020539436157,
+   "p50": 0.007803267053393303,
+   "p99": 0.057287750537190325,
+   "max": 0.1493881556943537
+  },
+  "angular_rate": {
+   "mean": 0.006881315741747069,
+   "p50": 0.0030195839510843104,
+   "p99": 0.07331917285450552,
+   "max": 0.1499595918252009
+  },
+  "max_tilt": {
+   "mean": 0.3684883972633169,
+   "p50": 0.365980685493112,
+   "p99": 0.5182748111618922,
+   "max": 0.538745543326076
+  },
+  "max_rate": {
+   "mean": 0.21294131972578578,
+   "p50": 0.21324605731110424,
+   "p99": 0.29590298079322036,
+   "max": 0.30480981862630174
+  },
+  "max_position_error": {
+   "mean": 13.565628507448519,
+   "p50": 12.469403451432935,
+   "p99": 34.334513833884245,
+   "max": 42.24153716381674
+  },
+  "scale": 2.0,
+  "mode": "oneshot",
+  "failure_drivers": [
+   [
+    "wind_y",
+    0.9320389132743154
+   ],
+   [
+    "wind_x",
+    0.7911136955289133
+   ],
+   [
+    "cp",
+    0.34272358471977943
+   ],
+   [
+    "cda_normal",
+    0.29188011753093307
+   ],
+   [
+    "misalign_y",
+    0.25502945852547765
+   ],
+   [
+    "vel_z",
+    0.23470239040327628
+   ],
+   [
+    "nav_pos_y",
+    0.2328543349640674
+   ],
+   [
+    "rate_z",
+    0.22850599363771285
+   ],
+   [
+    "inertia_z",
+    0.21469225174718215
+   ],
+   [
+    "vel_y",
+    0.2117131509143043
+   ]
+  ],
+  "failures": [
+   {
+    "index": 3,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 15.869282865421903,
+    "vertical_speed": 1.107600933209431,
+    "lateral_speed": 0.3164406609753652,
+    "tilt": 0.016277665808311314,
+    "angular_rate": 0.001296709680636748
+   },
+   {
+    "index": 5,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 12.078926955667423,
+    "vertical_speed": 3.2033632762875612,
+    "lateral_speed": 0.7850104857998479,
+    "tilt": 0.014330610682150701,
+    "angular_rate": 0.0379525850083881
+   },
+   {
+    "index": 6,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 14.655784897634812,
+    "vertical_speed": 1.172832601134152,
+    "lateral_speed": 0.2583869092791688,
+    "tilt": 0.014262822765403712,
+    "angular_rate": 0.005506453286820521
+   },
+   {
+    "index": 10,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.988060631993296,
+    "vertical_speed": 1.1320744821269366,
+    "lateral_speed": 0.4171816176777485,
+    "tilt": 0.006061811989698378,
+    "angular_rate": 0.002962868260780036
+   },
+   {
+    "index": 12,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,tilt,angular_rate",
+    "lateral_position": 27.228082025566835,
+    "vertical_speed": 11.814670538454255,
+    "lateral_speed": 0.31010005904847215,
+    "tilt": 0.1493881556943537,
+    "angular_rate": 0.13287939725455378
+   },
+   {
+    "index": 13,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.553628945946594,
+    "vertical_speed": 1.3134153263285564,
+    "lateral_speed": 0.4743036625191216,
+    "tilt": 0.021982470490566477,
+    "angular_rate": 0.003029043088632846
+   },
+   {
+    "index": 22,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.210222393335243,
+    "vertical_speed": 1.2293903342241668,
+    "lateral_speed": 0.49499873624904067,
+    "tilt": 0.012987648683840123,
+    "angular_rate": 0.0014480896924535587
+   },
+   {
+    "index": 27,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.02806066901084,
+    "vertical_speed": 1.9888745706817477,
+    "lateral_speed": 0.7272784119962423,
+    "tilt": 0.00847856465062394,
+    "angular_rate": 0.02983084842414187
+   },
+   {
+    "index": 28,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.770101103236044,
+    "vertical_speed": 1.1418014674389136,
+    "lateral_speed": 0.41551379365281293,
+    "tilt": 0.01333111550157517,
+    "angular_rate": 0.00197691036810418
+   },
+   {
+    "index": 34,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 35.25705835352158,
+    "vertical_speed": 3.9737887742928755,
+    "lateral_speed": 0.8295967230511022,
+    "tilt": 0.034796330151999295,
+    "angular_rate": 0.07039482172448411
+   },
+   {
+    "index": 37,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.126816774541526,
+    "vertical_speed": 1.0132308624782793,
+    "lateral_speed": 0.6383385334732505,
+    "tilt": 0.011358573905488402,
+    "angular_rate": 0.0015808865364529887
+   },
+   {
+    "index": 39,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.919228379612521,
+    "vertical_speed": 0.8700754355788995,
+    "lateral_speed": 0.4579011088945532,
+    "tilt": 0.014480427837803529,
+    "angular_rate": 0.004306869309440005
+   },
+   {
+    "index": 40,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 15.336473717460418,
+    "vertical_speed": 1.2384771463847914,
+    "lateral_speed": 0.6009438782628632,
+    "tilt": 0.0046452919766617265,
+    "angular_rate": 0.0010282300033346364
+   },
+   {
+    "index": 41,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.32143963191511,
+    "vertical_speed": 1.1639495520431447,
+    "lateral_speed": 0.565202179313716,
+    "tilt": 0.006250888821254242,
+    "angular_rate": 0.001818433584908743
+   },
+   {
+    "index": 43,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.05594603225824,
+    "vertical_speed": 1.0881733284133308,
+    "lateral_speed": 0.4441068446491435,
+    "tilt": 0.0005930541176379396,
+    "angular_rate": 0.002472047815376589
+   },
+   {
+    "index": 44,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 18.56094400032441,
+    "vertical_speed": 0.13613097870325466,
+    "lateral_speed": 0.5527609543953222,
+    "tilt": 0.008853598891217545,
+    "angular_rate": 0.002836156451378932
+   },
+   {
+    "index": 45,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.72976024159407,
+    "vertical_speed": 1.089866785943487,
+    "lateral_speed": 0.33522510897548863,
+    "tilt": 0.013682497362152546,
+    "angular_rate": 0.0016673792068978327
+   },
+   {
+    "index": 54,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.578135251816832,
+    "vertical_speed": 1.1280344366815698,
+    "lateral_speed": 0.44251480231504453,
+    "tilt": 0.009852502533688948,
+    "angular_rate": 0.004603328883628115
+   },
+   {
+    "index": 60,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.281137647144872,
+    "vertical_speed": 1.1722754271636895,
+    "lateral_speed": 0.6319365980309273,
+    "tilt": 0.013113149503503166,
+    "angular_rate": 0.0004846866631259048
+   },
+   {
+    "index": 64,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 10.495048629773533,
+    "vertical_speed": 3.1342126670999577,
+    "lateral_speed": 0.8242432066179605,
+    "tilt": 0.009592873931994662,
+    "angular_rate": 0.035720121341885375
+   },
+   {
+    "index": 68,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 22.597613882973494,
+    "vertical_speed": 0.9616273377022303,
+    "lateral_speed": 0.41914783315503334,
+    "tilt": 0.009955501831720817,
+    "angular_rate": 0.004194730237189925
+   },
+   {
+    "index": 69,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.414504844699943,
+    "vertical_speed": 1.0518774439310417,
+    "lateral_speed": 0.4710148625500162,
+    "tilt": 0.020947677674494288,
+    "angular_rate": 0.0010934635667508054
+   },
+   {
+    "index": 71,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.5969379010972,
+    "vertical_speed": 1.1772949187309885,
+    "lateral_speed": 0.4284404107445628,
+    "tilt": 0.010608895965392927,
+    "angular_rate": 0.0015298105808698138
+   },
+   {
+    "index": 72,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.456222928923413,
+    "vertical_speed": 0.9430621124086804,
+    "lateral_speed": 0.5755230117278815,
+    "tilt": 0.008469624245321286,
+    "angular_rate": 0.003249157888730913
+   },
+   {
+    "index": 73,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 12.549788047657833,
+    "vertical_speed": 2.5657787849324962,
+    "lateral_speed": 0.4815504484066169,
+    "tilt": 0.003749566951714252,
+    "angular_rate": 0.016786047394096434
+   },
+   {
+    "index": 78,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 14.335581139220615,
+    "vertical_speed": 0.994104600196686,
+    "lateral_speed": 0.3560919900268795,
+    "tilt": 0.019393286855849973,
+    "angular_rate": 0.004680467536908023
+   },
+   {
+    "index": 82,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.906956362422718,
+    "vertical_speed": 0.6782578811048026,
+    "lateral_speed": 0.564442014907181,
+    "tilt": 0.005747661634758382,
+    "angular_rate": 0.004793317318895657
+   },
+   {
+    "index": 87,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.266835906653416,
+    "vertical_speed": 1.4091350069265363,
+    "lateral_speed": 0.4803442919789086,
+    "tilt": 0.005760689180884229,
+    "angular_rate": 0.0019542037305181805
+   },
+   {
+    "index": 91,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.523330229617625,
+    "vertical_speed": 1.2564142461884542,
+    "lateral_speed": 0.40770225656497994,
+    "tilt": 0.01065752235552325,
+    "angular_rate": 0.002304458905574767
+   },
+   {
+    "index": 92,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.826074776074876,
+    "vertical_speed": 1.0778341976036845,
+    "lateral_speed": 0.5245769188758861,
+    "tilt": 0.005810482473812616,
+    "angular_rate": 0.0028025613901379127
+   },
+   {
+    "index": 93,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 24.228165627122277,
+    "vertical_speed": 10.248442736290592,
+    "lateral_speed": 0.8675789388650382,
+    "tilt": 0.07197295075929712,
+    "angular_rate": 0.09178884056891187
+   },
+   {
+    "index": 95,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.963375966375368,
+    "vertical_speed": 1.2129599200585761,
+    "lateral_speed": 0.6040710833965262,
+    "tilt": 0.006398115996654996,
+    "angular_rate": 0.0017604200192289964
+   },
+   {
+    "index": 98,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 22.09225947960749,
+    "vertical_speed": 1.1724920968134669,
+    "lateral_speed": 0.31021623055907194,
+    "tilt": 0.028865579727029668,
+    "angular_rate": 0.0034152685792400253
+   },
+   {
+    "index": 99,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 15.309674633505665,
+    "vertical_speed": 0.6058399881165024,
+    "lateral_speed": 0.1410907429591258,
+    "tilt": 0.015608079159570376,
+    "angular_rate": 0.004261927534295228
+   },
+   {
+    "index": 100,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 22.7383208503042,
+    "vertical_speed": 1.2189887773634425,
+    "lateral_speed": 0.5763792770245896,
+    "tilt": 0.017006305655041704,
+    "angular_rate": 0.002951303492221188
+   },
+   {
+    "index": 108,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 23.831493512794353,
+    "vertical_speed": 4.211324616615278,
+    "lateral_speed": 0.48289498655095636,
+    "tilt": 0.015234469807525599,
+    "angular_rate": 0.06415038914234754
+   },
+   {
+    "index": 109,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.721479193187669,
+    "vertical_speed": 0.6319867257897186,
+    "lateral_speed": 0.41930551243743136,
+    "tilt": 0.010831202822403655,
+    "angular_rate": 0.0020898780452457306
+   },
+   {
+    "index": 110,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 21.437578704501,
+    "vertical_speed": 1.1533416953749573,
+    "lateral_speed": 0.5567091411100371,
+    "tilt": 0.017522510118367876,
+    "angular_rate": 0.003010418548027678
+   },
+   {
+    "index": 113,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.799463655248517,
+    "vertical_speed": 1.4089085410848443,
+    "lateral_speed": 0.6060624398843782,
+    "tilt": 0.003215455658437353,
+    "angular_rate": 0.0006639247957523324
+   },
+   {
+    "index": 116,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.819251848351218,
+    "vertical_speed": 1.1822354328597218,
+    "lateral_speed": 0.380563036418845,
+    "tilt": 0.008147648209091007,
+    "angular_rate": 0.004532982232686928
+   },
+   {
+    "index": 118,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.830933743891155,
+    "vertical_speed": 1.1465460635775848,
+    "lateral_speed": 0.1942051219814375,
+    "tilt": 0.029990149771756562,
+    "angular_rate": 0.0012522856903018247
+   },
+   {
+    "index": 119,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 27.483372477405894,
+    "vertical_speed": 1.0968418845833263,
+    "lateral_speed": 0.37749716702648295,
+    "tilt": 0.013089182116666558,
+    "angular_rate": 0.002191165270169429
+   },
+   {
+    "index": 124,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.583418289457249,
+    "vertical_speed": 1.049681638213239,
+    "lateral_speed": 0.5776956459598257,
+    "tilt": 0.0046808727498874984,
+    "angular_rate": 0.0008203004437922926
+   },
+   {
+    "index": 127,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 11.006549512726727,
+    "vertical_speed": 6.436343896766799,
+    "lateral_speed": 0.9244048631489694,
+    "tilt": 0.019791923986062446,
+    "angular_rate": 0.0547537905086911
+   },
+   {
+    "index": 130,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 17.957571588522896,
+    "vertical_speed": 5.296532413114043,
+    "lateral_speed": 0.7155713189351776,
+    "tilt": 0.025015222547256914,
+    "angular_rate": 0.07133177647883611
+   },
+   {
+    "index": 132,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.469276935024249,
+    "vertical_speed": 1.1216504048959597,
+    "lateral_speed": 0.6541436515062203,
+    "tilt": 0.009284524445445188,
+    "angular_rate": 0.0037014798274103244
+   },
+   {
+    "index": 137,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 18.91941858021331,
+    "vertical_speed": 1.1166604257964885,
+    "lateral_speed": 0.18012544835736174,
+    "tilt": 0.02598094191668411,
+    "angular_rate": 0.004718794300573229
+   },
+   {
+    "index": 139,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.974964737465012,
+    "vertical_speed": 1.048034731581352,
+    "lateral_speed": 0.3968154713458458,
+    "tilt": 0.016911693780980425,
+    "angular_rate": 0.0038131882059301682
+   },
+   {
+    "index": 141,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 17.528917589875967,
+    "vertical_speed": 1.1959746796121198,
+    "lateral_speed": 0.2625909462065476,
+    "tilt": 0.016983074722064912,
+    "angular_rate": 0.0013791797649739931
+   },
+   {
+    "index": 142,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 31.48426669980542,
+    "vertical_speed": 1.3334970957802068,
+    "lateral_speed": 0.2562692178233607,
+    "tilt": 0.020994785802711087,
+    "angular_rate": 0.008931557680824294
+   },
+   {
+    "index": 144,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 26.098306849196256,
+    "vertical_speed": 0.8586553351535157,
+    "lateral_speed": 0.35050601160934053,
+    "tilt": 0.021832359780506534,
+    "angular_rate": 0.0038698357585857236
+   },
+   {
+    "index": 146,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 11.333021440710736,
+    "vertical_speed": 2.56597499579829,
+    "lateral_speed": 0.987139345594762,
+    "tilt": 0.007876623011950091,
+    "angular_rate": 0.017407373002145364
+   },
+   {
+    "index": 150,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 15.659923463067992,
+    "vertical_speed": 1.040313473848945,
+    "lateral_speed": 0.24699364966772772,
+    "tilt": 0.014605321493980862,
+    "angular_rate": 0.00942576087917999
+   },
+   {
+    "index": 151,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.415337644090769,
+    "vertical_speed": 1.3586043902131584,
+    "lateral_speed": 0.5524558950488664,
+    "tilt": 0.001819573338204356,
+    "angular_rate": 0.0017037981361513958
+   },
+   {
+    "index": 153,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 17.27684575787185,
+    "vertical_speed": 0.7722819957000248,
+    "lateral_speed": 0.6087618679867013,
+    "tilt": 0.0074119248500238875,
+    "angular_rate": 0.002194545516938577
+   },
+   {
+    "index": 154,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.060518695982165,
+    "vertical_speed": 1.2149842205428443,
+    "lateral_speed": 0.4952378887023687,
+    "tilt": 0.015402882641990693,
+    "angular_rate": 0.0020147424324476393
+   },
+   {
+    "index": 157,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.554377202860865,
+    "vertical_speed": 1.101550835971936,
+    "lateral_speed": 0.4867343669314667,
+    "tilt": 0.005653271142964045,
+    "angular_rate": 0.002023016887732979
+   },
+   {
+    "index": 161,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.036920406520396,
+    "vertical_speed": 1.2521775957876795,
+    "lateral_speed": 0.18763071943566623,
+    "tilt": 0.034628422040884496,
+    "angular_rate": 0.0025654527954165674
+   },
+   {
+    "index": 162,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.824531792820002,
+    "vertical_speed": 1.1411599647882675,
+    "lateral_speed": 0.7807596623164891,
+    "tilt": 0.0025105469264952787,
+    "angular_rate": 0.006291258755673851
+   },
+   {
+    "index": 164,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.583910393181394,
+    "vertical_speed": 1.1254182478019075,
+    "lateral_speed": 0.37689999994691326,
+    "tilt": 0.019053346444731903,
+    "angular_rate": 0.0007022508877597718
+   },
+   {
+    "index": 167,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.639897023188135,
+    "vertical_speed": 1.2851666627710785,
+    "lateral_speed": 0.36931550106076366,
+    "tilt": 0.008393006942889773,
+    "angular_rate": 0.0017096462397734648
+   },
+   {
+    "index": 170,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 12.137014442319657,
+    "vertical_speed": 3.462957619747006,
+    "lateral_speed": 0.2333267591349386,
+    "tilt": 0.010566036689734297,
+    "angular_rate": 0.05777909684502719
+   },
+   {
+    "index": 174,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.357857926401777,
+    "vertical_speed": 1.0482503168363724,
+    "lateral_speed": 0.4449425217502557,
+    "tilt": 0.018162569240144474,
+    "angular_rate": 0.002147276455266189
+   },
+   {
+    "index": 176,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 31.001874941041816,
+    "vertical_speed": 1.1264458952917082,
+    "lateral_speed": 0.19733866756490803,
+    "tilt": 0.028564259435142365,
+    "angular_rate": 0.003754148959058214
+   },
+   {
+    "index": 177,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 27.74143827346382,
+    "vertical_speed": 5.455834591145629,
+    "lateral_speed": 0.3773140673923943,
+    "tilt": 0.02704990103637139,
+    "angular_rate": 0.056375305005237374
+   },
+   {
+    "index": 179,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 14.12913470447889,
+    "vertical_speed": 1.2864284671647386,
+    "lateral_speed": 0.3478935889096474,
+    "tilt": 0.02138459934480739,
+    "angular_rate": 0.0017022690029652608
+   },
+   {
+    "index": 180,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.380673632717802,
+    "vertical_speed": 0.9704197768365018,
+    "lateral_speed": 0.5587447108851246,
+    "tilt": 0.002803624321365187,
+    "angular_rate": 0.0022883987592174685
+   },
+   {
+    "index": 181,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.347762651207864,
+    "vertical_speed": 1.2382084151770332,
+    "lateral_speed": 0.5148266732146196,
+    "tilt": 0.006982941003087911,
+    "angular_rate": 0.0017787934576891967
+   },
+   {
+    "index": 182,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.355848781987532,
+    "vertical_speed": 1.0485677532770072,
+    "lateral_speed": 0.5750406637863961,
+    "tilt": 0.014171286091999098,
+    "angular_rate": 0.0012389345261579006
+   },
+   {
+    "index": 186,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 18.594171486922082,
+    "vertical_speed": 1.0852076335191532,
+    "lateral_speed": 0.4534577779771946,
+    "tilt": 0.01048067143356883,
+    "angular_rate": 0.0015806481400594268
+   },
+   {
+    "index": 188,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.7934916487639,
+    "vertical_speed": 1.0994591669399787,
+    "lateral_speed": 0.5146815802012994,
+    "tilt": 0.012060146144783356,
+    "angular_rate": 0.002910878194303099
+   },
+   {
+    "index": 189,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.490947475209087,
+    "vertical_speed": 1.1866737887630066,
+    "lateral_speed": 0.5128898934440473,
+    "tilt": 0.008796342491429073,
+    "angular_rate": 0.0036248471477545816
+   },
+   {
+    "index": 191,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.01115378614774,
+    "vertical_speed": 1.1801818341421553,
+    "lateral_speed": 0.5089518173054,
+    "tilt": 0.011873399272833735,
+    "angular_rate": 0.0017305248299206294
+   },
+   {
+    "index": 194,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 29.513885535624006,
+    "vertical_speed": 1.148954548162821,
+    "lateral_speed": 0.5264575126044466,
+    "tilt": 0.05713941518141161,
+    "angular_rate": 0.01102400296020142
+   },
+   {
+    "index": 195,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed,angular_rate",
+    "lateral_position": 13.568677337631287,
+    "vertical_speed": 7.575651575729924,
+    "lateral_speed": 1.1533013003107273,
+    "tilt": 0.07491067866773388,
+    "angular_rate": 0.1499595918252009
+   },
+   {
+    "index": 200,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.246284926386808,
+    "vertical_speed": 0.6761531192164036,
+    "lateral_speed": 0.6806654000844672,
+    "tilt": 0.007208233237523086,
+    "angular_rate": 0.0030719394144727006
+   },
+   {
+    "index": 201,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.0726952875689,
+    "vertical_speed": 0.9991632143245269,
+    "lateral_speed": 0.3260561312763226,
+    "tilt": 0.003923857765730666,
+    "angular_rate": 0.0012398611914820662
+   },
+   {
+    "index": 204,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.1696334044581,
+    "vertical_speed": 1.2531964969822245,
+    "lateral_speed": 0.3219807948154446,
+    "tilt": 0.023593712966503252,
+    "angular_rate": 0.0031814923485777007
+   },
+   {
+    "index": 207,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.479427408351214,
+    "vertical_speed": 2.0939595910628404,
+    "lateral_speed": 0.8741880039859765,
+    "tilt": 0.00693685294544524,
+    "angular_rate": 0.022769083794531166
+   },
+   {
+    "index": 209,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 36.68012867990466,
+    "vertical_speed": 1.2747617286496578,
+    "lateral_speed": 0.387386605782857,
+    "tilt": 0.011484573421721486,
+    "angular_rate": 0.0017147848682493951
+   },
+   {
+    "index": 212,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.952303911137789,
+    "vertical_speed": 1.1584635328369293,
+    "lateral_speed": 0.6932370063256026,
+    "tilt": 0.01755009021703252,
+    "angular_rate": 0.00392681322839244
+   },
+   {
+    "index": 215,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.994037707143107,
+    "vertical_speed": 1.0356856514847157,
+    "lateral_speed": 0.5222054282930079,
+    "tilt": 0.004538775323117102,
+    "angular_rate": 0.00550710449543175
+   },
+   {
+    "index": 220,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.700698882055016,
+    "vertical_speed": 0.8400389316955087,
+    "lateral_speed": 0.358845592091255,
+    "tilt": 0.006043079132705745,
+    "angular_rate": 0.007627552771497735
+   },
+   {
+    "index": 221,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.321573877808412,
+    "vertical_speed": 2.130402171444384,
+    "lateral_speed": 0.654191890363519,
+    "tilt": 0.008923130643724568,
+    "angular_rate": 0.03497150977165731
+   },
+   {
+    "index": 222,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 19.722664183927662,
+    "vertical_speed": 3.603035658515778,
+    "lateral_speed": 0.3684622081614925,
+    "tilt": 0.01146716995086939,
+    "angular_rate": 0.028474299840460997
+   },
+   {
+    "index": 226,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.962659099055255,
+    "vertical_speed": 1.1667285908635123,
+    "lateral_speed": 0.14279066704104726,
+    "tilt": 0.020315408858603213,
+    "angular_rate": 0.0017519535958164867
+   },
+   {
+    "index": 228,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 8.87306361046629,
+    "vertical_speed": 3.5422231618143347,
+    "lateral_speed": 0.5331831167308057,
+    "tilt": 0.017880617848314215,
+    "angular_rate": 0.05357643335142942
+   },
+   {
+    "index": 230,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 10.999153751788784,
+    "vertical_speed": 4.680284200492316,
+    "lateral_speed": 0.869826768713647,
+    "tilt": 0.027712138058532076,
+    "angular_rate": 0.07313261055436018
+   },
+   {
+    "index": 234,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 22.02452680858767,
+    "vertical_speed": 1.2593981067837883,
+    "lateral_speed": 0.6601242895248453,
+    "tilt": 0.008620786645505122,
+    "angular_rate": 0.001141224859355235
+   },
+   {
+    "index": 236,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.2227920574976,
+    "vertical_speed": 1.0370178892178052,
+    "lateral_speed": 0.3502011019568816,
+    "tilt": 0.010383769932698315,
+    "angular_rate": 0.0016379629443356092
+   },
+   {
+    "index": 240,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.311238585710965,
+    "vertical_speed": 1.081171151662592,
+    "lateral_speed": 0.5468756778991518,
+    "tilt": 0.00919442368278904,
+    "angular_rate": 0.006444839581045322
+   },
+   {
+    "index": 241,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 20.416822003894318,
+    "vertical_speed": 1.0800082392503163,
+    "lateral_speed": 0.2546241451294542,
+    "tilt": 0.01796783256622163,
+    "angular_rate": 0.00053086634034189
+   },
+   {
+    "index": 243,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.955666526175856,
+    "vertical_speed": 1.1308172856350116,
+    "lateral_speed": 0.5320713546360478,
+    "tilt": 0.014146462528688574,
+    "angular_rate": 0.0010650743515716844
+   },
+   {
+    "index": 244,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.7359646862263,
+    "vertical_speed": 0.44636670361444136,
+    "lateral_speed": 0.6815717399930749,
+    "tilt": 0.0030824429472749468,
+    "angular_rate": 0.005122657289971213
+   },
+   {
+    "index": 246,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 18.210376434502834,
+    "vertical_speed": 1.033688521887637,
+    "lateral_speed": 0.46210032941462803,
+    "tilt": 0.016625136568196846,
+    "angular_rate": 0.005256481391174044
+   },
+   {
+    "index": 247,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.2462490229109,
+    "vertical_speed": 1.3422665285564033,
+    "lateral_speed": 0.3710951346638258,
+    "tilt": 0.011772175137741467,
+    "angular_rate": 0.003929667453662489
+   },
+   {
+    "index": 248,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 22.13606358036178,
+    "vertical_speed": 4.867371462535466,
+    "lateral_speed": 0.5231011055496848,
+    "tilt": 0.025678459949485706,
+    "angular_rate": 0.04574526809586048
+   },
+   {
+    "index": 251,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 14.00012180446741,
+    "vertical_speed": 1.281300827760019,
+    "lateral_speed": 0.6333969090669792,
+    "tilt": 0.011989369185672932,
+    "angular_rate": 0.003227546204074793
+   },
+   {
+    "index": 259,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 39.315810489940155,
+    "vertical_speed": 1.3103280146885457,
+    "lateral_speed": 0.13800911517956782,
+    "tilt": 0.030078088940343743,
+    "angular_rate": 0.002052717084132355
+   },
+   {
+    "index": 261,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 19.35063793119664,
+    "vertical_speed": 1.2791610674468636,
+    "lateral_speed": 0.5675919052582324,
+    "tilt": 0.011896662675279453,
+    "angular_rate": 0.0009546578115588807
+   },
+   {
+    "index": 263,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 14.309148881193915,
+    "vertical_speed": 1.1889308492977109,
+    "lateral_speed": 0.41703495353333386,
+    "tilt": 0.020084275877325048,
+    "angular_rate": 0.005309361944621844
+   },
+   {
+    "index": 265,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 29.740961371603998,
+    "vertical_speed": 1.173719894686174,
+    "lateral_speed": 0.3012919847798746,
+    "tilt": 0.020739802167329846,
+    "angular_rate": 0.000517151895034762
+   },
+   {
+    "index": 268,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 18.559024795137912,
+    "vertical_speed": 1.153498418417371,
+    "lateral_speed": 0.1814486911151603,
+    "tilt": 0.030039737266193047,
+    "angular_rate": 0.004392219404385495
+   },
+   {
+    "index": 270,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.636325158622723,
+    "vertical_speed": 1.186397701981875,
+    "lateral_speed": 0.43725554660633364,
+    "tilt": 0.005727725691828914,
+    "angular_rate": 0.002705128042022562
+   },
+   {
+    "index": 271,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.314508337048407,
+    "vertical_speed": 0.9891213362808543,
+    "lateral_speed": 0.388698833628346,
+    "tilt": 0.013245599134626482,
+    "angular_rate": 0.007778144617754287
+   },
+   {
+    "index": 272,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.292342162263736,
+    "vertical_speed": 1.1514235097225325,
+    "lateral_speed": 0.4235503516805761,
+    "tilt": 0.009174689039309132,
+    "angular_rate": 0.003965031503310262
+   },
+   {
+    "index": 273,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 21.837160185942302,
+    "vertical_speed": 3.029122996298047,
+    "lateral_speed": 0.3836774915720345,
+    "tilt": 0.012635017603352838,
+    "angular_rate": 0.032538901159530356
+   },
+   {
+    "index": 275,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.445032422872192,
+    "vertical_speed": 1.2322529488829854,
+    "lateral_speed": 0.4691706371841036,
+    "tilt": 0.008179383892116868,
+    "angular_rate": 0.0014583638892561339
+   },
+   {
+    "index": 276,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 24.662766848604257,
+    "vertical_speed": 0.6585210760259644,
+    "lateral_speed": 0.4018365251381038,
+    "tilt": 0.011905231682470352,
+    "angular_rate": 0.0030979196968781105
+   },
+   {
+    "index": 278,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.893842073698307,
+    "vertical_speed": 1.272545311389072,
+    "lateral_speed": 0.6240462914699014,
+    "tilt": 0.00946339200313067,
+    "angular_rate": 0.0017730709110864672
+   },
+   {
+    "index": 279,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 27.247561674816673,
+    "vertical_speed": 1.0647892226958295,
+    "lateral_speed": 0.29598570201690627,
+    "tilt": 0.03413176223824994,
+    "angular_rate": 0.005634665514071784
+   },
+   {
+    "index": 280,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.442469042372643,
+    "vertical_speed": 1.064232494507277,
+    "lateral_speed": 0.4223929630823999,
+    "tilt": 0.01357242364924622,
+    "angular_rate": 0.003201017305585529
+   },
+   {
+    "index": 286,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.424170115963363,
+    "vertical_speed": 1.2397849820027675,
+    "lateral_speed": 0.3687604187752113,
+    "tilt": 0.019190129731038983,
+    "angular_rate": 0.0030212752556321265
+   },
+   {
+    "index": 292,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.398842522967524,
+    "vertical_speed": 1.098199374559674,
+    "lateral_speed": 0.28646032307642116,
+    "tilt": 0.0053526208157141765,
+    "angular_rate": 0.0023896313826915687
+   },
+   {
+    "index": 297,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 14.92669923609482,
+    "vertical_speed": 1.0497973732262391,
+    "lateral_speed": 0.3983620068071131,
+    "tilt": 0.010402841501992638,
+    "angular_rate": 0.002273746481330215
+   }
+  ]
+ },
+ {
+  "runs": 300,
+  "successes": 299,
+  "success_rate": 0.9966666666666667,
+  "success_rate_ci95": [
+   0.9813628354450568,
+   0.9994113574238592
+  ],
+  "outcomes": {
+   "landed": 300
+  },
+  "violations": {
+   "lateral_position": 1
+  },
+  "cep50_m": 1.0390471352167037,
+  "cep95_m": 2.3823570092141977,
+  "miss_max_m": 6.005218200392031,
+  "fuel_used_mean_kg": 5088.400852542643,
+  "fuel_plan_mean_kg": 4757.8910895065555,
+  "fuel_excess_mean_kg": 330.5097630360868,
+  "fuel_excess_p95_kg": 493.58772972681294,
+  "solves_total": 2987,
+  "solves_failed": 36,
+  "solve_wall_ms": {
+   "p50": 158.79620800114935,
+   "p95": 393.64472859961097,
+   "p99": 511.07713138066134,
+   "max": 778.3825000005891
+  },
+  "resolve_wall_ms": {
+   "p50": 155.0811250017432,
+   "p95": 291.05984120178607,
+   "p99": 375.0488763801694,
+   "max": 423.5036249992845
+  },
+  "resolves_over_budget": 0,
+  "limits": {
+   "lateral_position": 5.0,
+   "vertical_speed": 2.5,
+   "lateral_speed": 1.0,
+   "tilt": 0.08726646259971647,
+   "angular_rate": 0.08726646259971647
+  },
+  "lateral_position": {
+   "mean": 1.1333873765916322,
+   "p50": 1.0390471352167037,
+   "p99": 3.192701501793099,
+   "max": 6.005218200392031
+  },
+  "vertical_speed": {
+   "mean": 1.2846676040380192,
+   "p50": 1.2527850024619585,
+   "p99": 1.7873243597810542,
+   "max": 1.9377570079541644
+  },
+  "lateral_speed": {
+   "mean": 0.1005316801193371,
+   "p50": 0.08750514845888932,
+   "p99": 0.29958556713214496,
+   "max": 0.4631017485333984
+  },
+  "tilt": {
+   "mean": 0.008612022603323447,
+   "p50": 0.006452404209366773,
+   "p99": 0.032238595821844636,
+   "max": 0.06077515379943462
+  },
+  "angular_rate": {
+   "mean": 0.004057748100887584,
+   "p50": 0.003387511278188359,
+   "p99": 0.01350502008196194,
+   "max": 0.01983876448317578
+  },
+  "max_tilt": {
+   "mean": 0.3646226619992763,
+   "p50": 0.3603783794393993,
+   "p99": 0.5039720180413134,
+   "max": 0.5327539319144619
+  },
+  "max_rate": {
+   "mean": 0.21350759422506607,
+   "p50": 0.2144553444943957,
+   "p99": 0.2998799356992415,
+   "max": 0.30480981862630174
+  },
+  "max_position_error": {
+   "mean": 10.627374808111496,
+   "p50": 10.281631153911416,
+   "p99": 20.825726019144216,
+   "max": 25.473181104481966
+  },
+  "scale": 2.0,
+  "mode": "reguide",
+  "failure_drivers": [
+   [
+    "wind_y",
+    3.790752872356524
+   ],
+   [
+    "mass",
+    3.1807210469393294
+   ],
+   [
+    "nav_vel_y",
+    2.1648601128724385
+   ],
+   [
+    "nav_att_y",
+    1.8159178627313102
+   ],
+   [
+    "nav_gyro_x",
+    1.7221540474092003
+   ],
+   [
+    "pos_y",
+    1.6560771366191545
+   ],
+   [
+    "vel_z",
+    1.5031877326751486
+   ],
+   [
+    "att_z",
+    1.4150741896670889
+   ],
+   [
+    "inertia_y",
+    1.3650986078485698
+   ],
+   [
+    "cg_y",
+    1.3428175077172526
+   ]
+  ],
+  "failures": [
+   {
+    "index": 279,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.005218200392031,
+    "vertical_speed": 1.024560238936059,
+    "lateral_speed": 0.2755858481869358,
+    "tilt": 0.03117726250841647,
+    "angular_rate": 0.009060212693029491
+   }
+  ]
+ },
+ {
+  "runs": 300,
+  "successes": 146,
+  "success_rate": 0.4866666666666667,
+  "success_rate_ci95": [
+   0.43063348243848176,
+   0.5430370090281246
+  ],
+  "outcomes": {
+   "landed": 299,
+   "no_touchdown": 1
+  },
+  "violations": {
+   "lateral_position": 153,
+   "vertical_speed": 32,
+   "angular_rate": 15,
+   "lateral_speed": 9,
+   "tilt": 4,
+   "no_touchdown": 1
+  },
+  "cep50_m": 5.689148277999753,
+  "cep95_m": 34.09741790164778,
+  "miss_max_m": 82.90722227310918,
+  "fuel_used_mean_kg": 5111.417698360916,
+  "fuel_plan_mean_kg": 4757.3545151341195,
+  "fuel_excess_mean_kg": 354.063183226796,
+  "fuel_excess_p95_kg": 832.7430078886725,
+  "solves_total": 300,
+  "solves_failed": 0,
+  "solve_wall_ms": {
+   "p50": 389.88270799927705,
+   "p95": 563.7764333483575,
+   "p99": 747.7026590816968,
+   "max": 779.4102499974542
+  },
+  "resolve_wall_ms": {
+   "p50": NaN,
+   "p95": NaN,
+   "p99": NaN,
+   "max": NaN
+  },
+  "resolves_over_budget": 0,
+  "limits": {
+   "lateral_position": 5.0,
+   "vertical_speed": 2.5,
+   "lateral_speed": 1.0,
+   "tilt": 0.08726646259971647,
+   "angular_rate": 0.08726646259971647
+  },
+  "lateral_position": {
+   "mean": 10.602706972459382,
+   "p50": 5.689148277999753,
+   "p99": 53.511362469748484,
+   "max": 82.90722227310918
+  },
+  "vertical_speed": {
+   "mean": 1.7706340388911852,
+   "p50": 1.1890280009196421,
+   "p99": 10.175341598164346,
+   "max": 15.177243693409851
+  },
+  "lateral_speed": {
+   "mean": 0.3648308298471115,
+   "p50": 0.2977063094760839,
+   "p99": 1.137318144643416,
+   "max": 1.769418716742472
+  },
+  "tilt": {
+   "mean": 0.016804380419521207,
+   "p50": 0.010948735543995936,
+   "p99": 0.09202267070663442,
+   "max": 0.20602035795102014
+  },
+  "angular_rate": {
+   "mean": 0.013026670700816355,
+   "p50": 0.0038290674655812027,
+   "p99": 0.13106635739047337,
+   "max": 0.17067040719052232
+  },
+  "max_tilt": {
+   "mean": 0.3738529947610826,
+   "p50": 0.36904196230075836,
+   "p99": 0.540332142546398,
+   "max": 0.5752241701996915
+  },
+  "max_rate": {
+   "mean": 0.21567733940473996,
+   "p50": 0.2144867802941903,
+   "p99": 0.3081949390390298,
+   "max": 0.33005251000298946
+  },
+  "max_position_error": {
+   "mean": 18.27377707844925,
+   "p50": 16.568736396135563,
+   "p99": 54.423518159570754,
+   "max": 88.44677896482317
+  },
+  "scale": 2.5,
+  "mode": "oneshot",
+  "failure_drivers": [
+   [
+    "wind_y",
+    0.8699914230640602
+   ],
+   [
+    "wind_x",
+    0.683391505546033
+   ],
+   [
+    "cda_normal",
+    0.3201712752655028
+   ],
+   [
+    "cg_x",
+    0.265210033631033
+   ],
+   [
+    "pos_x",
+    0.22844880427899358
+   ],
+   [
+    "cp",
+    0.2234013778706689
+   ],
+   [
+    "cda_axial",
+    0.2187646148550128
+   ],
+   [
+    "nav_pos_z",
+    0.21251158741883608
+   ],
+   [
+    "inertia_y",
+    0.20167840396643372
+   ],
+   [
+    "att_z",
+    0.19617867191408797
+   ]
+  ],
+  "failures": [
+   {
+    "index": 2,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.203402706824694,
+    "vertical_speed": 1.1536864784943357,
+    "lateral_speed": 0.505405207380953,
+    "tilt": 0.04972893472349111,
+    "angular_rate": 0.010956373905715256
+   },
+   {
+    "index": 3,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 26.962114339156372,
+    "vertical_speed": 1.0508194052092001,
+    "lateral_speed": 0.23714482022760477,
+    "tilt": 0.024718515341377374,
+    "angular_rate": 0.0017318131514500632
+   },
+   {
+    "index": 5,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 20.61089763435228,
+    "vertical_speed": 6.745766210735968,
+    "lateral_speed": 0.8447586683606468,
+    "tilt": 0.03900960144773731,
+    "angular_rate": 0.08844119168661473
+   },
+   {
+    "index": 6,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 24.428878662970767,
+    "vertical_speed": 1.176250543772395,
+    "lateral_speed": 0.2492262225209437,
+    "tilt": 0.026507090416699016,
+    "angular_rate": 0.005986945681094518
+   },
+   {
+    "index": 7,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.561166836472959,
+    "vertical_speed": 1.1236592299098533,
+    "lateral_speed": 0.3250686640110265,
+    "tilt": 0.009683477008069716,
+    "angular_rate": 0.0014658843909339735
+   },
+   {
+    "index": 10,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 15.987177000011846,
+    "vertical_speed": 1.0640645855227355,
+    "lateral_speed": 0.25143789173356385,
+    "tilt": 0.013058200431930187,
+    "angular_rate": 0.005317897826860802
+   },
+   {
+    "index": 12,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed,tilt,angular_rate",
+    "lateral_position": 39.65692804585513,
+    "vertical_speed": 15.177243693409851,
+    "lateral_speed": 1.769418716742472,
+    "tilt": 0.20602035795102014,
+    "angular_rate": 0.11560151765279478
+   },
+   {
+    "index": 13,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 17.40415650845689,
+    "vertical_speed": 1.2623288210029304,
+    "lateral_speed": 0.5311015223106038,
+    "tilt": 0.0343850370385777,
+    "angular_rate": 0.003028765696628231
+   },
+   {
+    "index": 14,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.213484655122645,
+    "vertical_speed": 1.1502581581994507,
+    "lateral_speed": 0.38955524381677614,
+    "tilt": 0.009060433762382362,
+    "angular_rate": 0.002244800115135549
+   },
+   {
+    "index": 17,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.570343427782879,
+    "vertical_speed": 1.1797217180565964,
+    "lateral_speed": 0.28823140466478336,
+    "tilt": 0.017929050284129125,
+    "angular_rate": 0.0027051098378027202
+   },
+   {
+    "index": 20,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.784060191314092,
+    "vertical_speed": 1.1003388632438968,
+    "lateral_speed": 0.5327637880783992,
+    "tilt": 0.00969025848490912,
+    "angular_rate": 0.0018711375602596643
+   },
+   {
+    "index": 22,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 16.036885280008438,
+    "vertical_speed": 1.1885761035655231,
+    "lateral_speed": 0.3403780567169203,
+    "tilt": 0.025624625428770288,
+    "angular_rate": 0.0027138706372120728
+   },
+   {
+    "index": 27,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed,angular_rate",
+    "lateral_position": 14.588680435825218,
+    "vertical_speed": 6.037018337095165,
+    "lateral_speed": 1.1368517978962283,
+    "tilt": 0.049149106869208675,
+    "angular_rate": 0.13128961820182342
+   },
+   {
+    "index": 28,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 20.073082269877006,
+    "vertical_speed": 1.1295851071062455,
+    "lateral_speed": 0.24053849702612962,
+    "tilt": 0.02586968176788583,
+    "angular_rate": 0.0014389532534981194
+   },
+   {
+    "index": 34,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 47.43018164090735,
+    "vertical_speed": 5.717459759073646,
+    "lateral_speed": 0.803197127426703,
+    "tilt": 0.0627211221456015,
+    "angular_rate": 0.10969462564110023
+   },
+   {
+    "index": 36,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.959447085876886,
+    "vertical_speed": 1.1105654619409449,
+    "lateral_speed": 0.5252678177387098,
+    "tilt": 0.008019871739528246,
+    "angular_rate": 0.005301126398859563
+   },
+   {
+    "index": 37,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 16.957080213759266,
+    "vertical_speed": 0.9622316957408568,
+    "lateral_speed": 0.5755202630336022,
+    "tilt": 0.01808806712680151,
+    "angular_rate": 0.003941191526857341
+   },
+   {
+    "index": 39,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 17.475381693558727,
+    "vertical_speed": 0.7871886446852817,
+    "lateral_speed": 0.49394852348346024,
+    "tilt": 0.018440704503103287,
+    "angular_rate": 0.0046588000528818615
+   },
+   {
+    "index": 40,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 23.766344446317003,
+    "vertical_speed": 1.3013431354006746,
+    "lateral_speed": 0.5753555511392215,
+    "tilt": 0.005104622449917029,
+    "angular_rate": 0.001191490937451426
+   },
+   {
+    "index": 41,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.43850847962796,
+    "vertical_speed": 1.1305932865276482,
+    "lateral_speed": 0.520657787232395,
+    "tilt": 0.008945011099154215,
+    "angular_rate": 0.002029927054270681
+   },
+   {
+    "index": 43,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 16.82462605561045,
+    "vertical_speed": 1.075573288803055,
+    "lateral_speed": 0.373861171395093,
+    "tilt": 0.0013766739159134776,
+    "angular_rate": 0.0018325099265609796
+   },
+   {
+    "index": 44,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 26.539234241553764,
+    "vertical_speed": 4.8265570901444805,
+    "lateral_speed": 0.9973287878922279,
+    "tilt": 0.03462436702276347,
+    "angular_rate": 0.09429063871572455
+   },
+   {
+    "index": 45,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 18.714611582882423,
+    "vertical_speed": 1.0571745277567028,
+    "lateral_speed": 0.12994955588150972,
+    "tilt": 0.022645724832694617,
+    "angular_rate": 0.0024727920197490905
+   },
+   {
+    "index": 47,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed",
+    "lateral_position": 8.937958182688812,
+    "vertical_speed": 5.899543380892958,
+    "lateral_speed": 1.0636495763171994,
+    "tilt": 0.03331671672367325,
+    "angular_rate": 0.07918924600883324
+   },
+   {
+    "index": 54,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 19.194508914731763,
+    "vertical_speed": 1.0556875167633852,
+    "lateral_speed": 0.2571585884620837,
+    "tilt": 0.01798944929440275,
+    "angular_rate": 0.01018848352735216
+   },
+   {
+    "index": 57,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 10.699089975493905,
+    "vertical_speed": 3.4399872894587364,
+    "lateral_speed": 0.7345621178862954,
+    "tilt": 0.016288582285905618,
+    "angular_rate": 0.036388088814574414
+   },
+   {
+    "index": 59,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.249043906176478,
+    "vertical_speed": 1.2871646503928298,
+    "lateral_speed": 0.4107594143071044,
+    "tilt": 0.010125494784064314,
+    "angular_rate": 0.005813309030994668
+   },
+   {
+    "index": 60,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.269547140453838,
+    "vertical_speed": 1.1240890557536163,
+    "lateral_speed": 0.6039946767846639,
+    "tilt": 0.017661286188520062,
+    "angular_rate": 0.0006249351577126338
+   },
+   {
+    "index": 62,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.920435033586694,
+    "vertical_speed": 1.2651404540775457,
+    "lateral_speed": 0.45112789289915384,
+    "tilt": 0.008065071779588186,
+    "angular_rate": 0.0016629960184618316
+   },
+   {
+    "index": 64,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed,angular_rate",
+    "lateral_position": 16.630758683869704,
+    "vertical_speed": 7.382631934100916,
+    "lateral_speed": 1.0149193511159567,
+    "tilt": 0.0465770310679176,
+    "angular_rate": 0.09555440663542537
+   },
+   {
+    "index": 65,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.774035958578963,
+    "vertical_speed": 1.240472024430903,
+    "lateral_speed": 0.5180013597600751,
+    "tilt": 0.013431661462747732,
+    "angular_rate": 0.004430514977332241
+   },
+   {
+    "index": 66,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.230628186113991,
+    "vertical_speed": 1.1298052511155237,
+    "lateral_speed": 0.21267381182663772,
+    "tilt": 0.045073528621410654,
+    "angular_rate": 0.0032369317918023227
+   },
+   {
+    "index": 68,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 32.86547880502758,
+    "vertical_speed": 0.9320948597993676,
+    "lateral_speed": 0.2834166246737152,
+    "tilt": 0.015694936778658207,
+    "angular_rate": 0.005662717997154062
+   },
+   {
+    "index": 69,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 22.92181938915797,
+    "vertical_speed": 0.9987612176360099,
+    "lateral_speed": 0.21598818090409222,
+    "tilt": 0.03659828045071775,
+    "angular_rate": 0.003895871637760293
+   },
+   {
+    "index": 71,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 17.143095172996528,
+    "vertical_speed": 1.1970475407656578,
+    "lateral_speed": 0.2912415984054983,
+    "tilt": 0.016191211751565432,
+    "angular_rate": 0.0013476207674373447
+   },
+   {
+    "index": 72,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.085323982450674,
+    "vertical_speed": 0.6744105069490021,
+    "lateral_speed": 0.6152742261249182,
+    "tilt": 0.009537492738267058,
+    "angular_rate": 0.005139544430793235
+   },
+   {
+    "index": 73,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 20.50103168762743,
+    "vertical_speed": 5.083329382900771,
+    "lateral_speed": 0.2866926257663595,
+    "tilt": 0.003938564914401275,
+    "angular_rate": 0.04066806799988516
+   },
+   {
+    "index": 78,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 20.51754096378421,
+    "vertical_speed": 0.9397043421361131,
+    "lateral_speed": 0.29056397645464016,
+    "tilt": 0.025266246581953637,
+    "angular_rate": 0.004545920099541953
+   },
+   {
+    "index": 82,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.650620860172472,
+    "vertical_speed": 2.357064849365128,
+    "lateral_speed": 0.5588628256707157,
+    "tilt": 0.005741530172374899,
+    "angular_rate": 0.018963164293358
+   },
+   {
+    "index": 84,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.509898419048452,
+    "vertical_speed": 1.3439920730347603,
+    "lateral_speed": 0.4645391606389074,
+    "tilt": 0.0076227838358720575,
+    "angular_rate": 0.002263735521465977
+   },
+   {
+    "index": 85,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.803477925206734,
+    "vertical_speed": 1.226703742952355,
+    "lateral_speed": 0.44011675560209207,
+    "tilt": 0.014472332769757226,
+    "angular_rate": 0.004875439737991146
+   },
+   {
+    "index": 87,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.661464326567193,
+    "vertical_speed": 1.4348735737946186,
+    "lateral_speed": 0.4208893070845925,
+    "tilt": 0.008576213321838184,
+    "angular_rate": 0.005589439710873342
+   },
+   {
+    "index": 91,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.815360713321013,
+    "vertical_speed": 1.1078884351840503,
+    "lateral_speed": 0.2946780586331447,
+    "tilt": 0.01640220910476107,
+    "angular_rate": 0.0036021278761698117
+   },
+   {
+    "index": 92,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 16.730117373449335,
+    "vertical_speed": 3.6631958236059927,
+    "lateral_speed": 0.7193970685674664,
+    "tilt": 0.015057633592331653,
+    "angular_rate": 0.0310225790655423
+   },
+   {
+    "index": 93,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,tilt,angular_rate",
+    "lateral_position": 32.3598770874227,
+    "vertical_speed": 13.22783236494269,
+    "lateral_speed": 0.32367830824699684,
+    "tilt": 0.10476584657285543,
+    "angular_rate": 0.0885885197671982
+   },
+   {
+    "index": 94,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.406045352972519,
+    "vertical_speed": 0.8348701687834141,
+    "lateral_speed": 0.4965708146153926,
+    "tilt": 0.01239542863316747,
+    "angular_rate": 0.0164805025581679
+   },
+   {
+    "index": 95,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.283911340080833,
+    "vertical_speed": 1.1932387556092932,
+    "lateral_speed": 0.5532389694307412,
+    "tilt": 0.006130220181309278,
+    "angular_rate": 0.003047419855270921
+   },
+   {
+    "index": 98,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 34.8979529586369,
+    "vertical_speed": 1.1885805962225415,
+    "lateral_speed": 0.41531531866085736,
+    "tilt": 0.03218066884024982,
+    "angular_rate": 0.009115797674520434
+   },
+   {
+    "index": 99,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 23.037782825129916,
+    "vertical_speed": 1.7648496553160826,
+    "lateral_speed": 0.17002067477126853,
+    "tilt": 0.018846277998916795,
+    "angular_rate": 0.018906209920000125
+   },
+   {
+    "index": 100,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 44.79690190371022,
+    "vertical_speed": 1.3635792501521182,
+    "lateral_speed": 0.39339437506292035,
+    "tilt": 0.021265502310765894,
+    "angular_rate": 0.004849583027865083
+   },
+   {
+    "index": 101,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.776351069107258,
+    "vertical_speed": 1.156817221914378,
+    "lateral_speed": 0.43162334636339195,
+    "tilt": 0.01508261101493638,
+    "angular_rate": 0.002564980204012491
+   },
+   {
+    "index": 103,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.992917970893247,
+    "vertical_speed": 1.2166584367423152,
+    "lateral_speed": 0.37718482669906234,
+    "tilt": 0.014010267223370908,
+    "angular_rate": 0.0035941930033096085
+   },
+   {
+    "index": 108,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 37.52518579399607,
+    "vertical_speed": 6.80102151706023,
+    "lateral_speed": 0.4048578096733548,
+    "tilt": 0.03868087145890961,
+    "angular_rate": 0.10429665710969803
+   },
+   {
+    "index": 109,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 20.67053989647457,
+    "vertical_speed": 4.748720436807384,
+    "lateral_speed": 0.9555904245559601,
+    "tilt": 0.036471584911789125,
+    "angular_rate": 0.10164881216786789
+   },
+   {
+    "index": 110,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 31.93679209057892,
+    "vertical_speed": 1.1027111072699047,
+    "lateral_speed": 0.558270809045275,
+    "tilt": 0.02072184693563839,
+    "angular_rate": 0.0019446707291597594
+   },
+   {
+    "index": 113,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.414641426647641,
+    "vertical_speed": 1.4249544059514858,
+    "lateral_speed": 0.5827318330799153,
+    "tilt": 0.0015269707506002223,
+    "angular_rate": 0.003440435872843994
+   },
+   {
+    "index": 116,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 16.42211921035443,
+    "vertical_speed": 1.159104449304333,
+    "lateral_speed": 0.24258973113818644,
+    "tilt": 0.015244408866095611,
+    "angular_rate": 0.0011099348751575015
+   },
+   {
+    "index": 117,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.308849797727044,
+    "vertical_speed": 0.37427074439202584,
+    "lateral_speed": 0.6444505314493353,
+    "tilt": 0.0025469914057951832,
+    "angular_rate": 0.0035791950397257456
+   },
+   {
+    "index": 118,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 17.374406014794797,
+    "vertical_speed": 1.0751013495818404,
+    "lateral_speed": 0.24248841133920782,
+    "tilt": 0.04615323741111588,
+    "angular_rate": 0.00529430642653623
+   },
+   {
+    "index": 119,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 41.22774126636834,
+    "vertical_speed": 1.0684418112712275,
+    "lateral_speed": 0.2325634674475046,
+    "tilt": 0.018049348622992012,
+    "angular_rate": 0.002268942059114727
+   },
+   {
+    "index": 123,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.696127734590082,
+    "vertical_speed": 1.0317387533233455,
+    "lateral_speed": 0.34429355370303866,
+    "tilt": 0.015373512330047545,
+    "angular_rate": 0.0022867308566542036
+   },
+   {
+    "index": 124,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.754760455943105,
+    "vertical_speed": 1.1354929415866508,
+    "lateral_speed": 0.5602710297486341,
+    "tilt": 0.004239281889970249,
+    "angular_rate": 0.0019682882277918257
+   },
+   {
+    "index": 127,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 16.543598013032177,
+    "vertical_speed": 10.16002937032127,
+    "lateral_speed": 0.8001407022615927,
+    "tilt": 0.044642846034028676,
+    "angular_rate": 0.06815289706753125
+   },
+   {
+    "index": 130,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 25.879515755389647,
+    "vertical_speed": 8.289115259972347,
+    "lateral_speed": 0.5952104579463126,
+    "tilt": 0.053885500993016214,
+    "angular_rate": 0.10447348741701859
+   },
+   {
+    "index": 132,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 16.348908160919375,
+    "vertical_speed": 1.0733793987281368,
+    "lateral_speed": 0.5990520586277317,
+    "tilt": 0.014038997644476922,
+    "angular_rate": 0.0027681344501267395
+   },
+   {
+    "index": 135,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.062509304228008,
+    "vertical_speed": 1.1730106856485518,
+    "lateral_speed": 0.41585477051236097,
+    "tilt": 0.011014494053907562,
+    "angular_rate": 0.00243372608867961
+   },
+   {
+    "index": 137,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 29.405577780434317,
+    "vertical_speed": 1.1396785347075482,
+    "lateral_speed": 0.12228860517086623,
+    "tilt": 0.040692780888087206,
+    "angular_rate": 0.006273206358226146
+   },
+   {
+    "index": 139,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 18.49094008329303,
+    "vertical_speed": 0.9651980314312333,
+    "lateral_speed": 0.2647080351385061,
+    "tilt": 0.02661587299847714,
+    "angular_rate": 0.005358236305383341
+   },
+   {
+    "index": 141,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 28.353053314264137,
+    "vertical_speed": 1.1839235031448756,
+    "lateral_speed": 0.15388557190157007,
+    "tilt": 0.02423361808513811,
+    "angular_rate": 0.0017558171071783233
+   },
+   {
+    "index": 142,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 57.9336577343691,
+    "vertical_speed": 1.200081749850283,
+    "lateral_speed": 0.14598540311613015,
+    "tilt": 0.04320986880613409,
+    "angular_rate": 0.004054930334804399
+   },
+   {
+    "index": 144,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 39.849263014742675,
+    "vertical_speed": 2.1474647630868477,
+    "lateral_speed": 0.2306122493861811,
+    "tilt": 0.03254845675704947,
+    "angular_rate": 0.012552788842908974
+   },
+   {
+    "index": 146,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed",
+    "lateral_position": 17.327932511229694,
+    "vertical_speed": 6.6956698231472425,
+    "lateral_speed": 1.1128066701267427,
+    "tilt": 0.01940883645408436,
+    "angular_rate": 0.05076972535024335
+   },
+   {
+    "index": 150,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 25.08157187002372,
+    "vertical_speed": 1.1470316876093805,
+    "lateral_speed": 0.16565456429535866,
+    "tilt": 0.027757657155709613,
+    "angular_rate": 0.009730710256258454
+   },
+   {
+    "index": 151,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.578201481522482,
+    "vertical_speed": 1.2318216800706632,
+    "lateral_speed": 0.5417816427330301,
+    "tilt": 0.0026530598447422884,
+    "angular_rate": 0.002854040630412339
+   },
+   {
+    "index": 153,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 24.894428877485886,
+    "vertical_speed": 0.9375474376693462,
+    "lateral_speed": 0.7567329670334623,
+    "tilt": 0.007197058481850564,
+    "angular_rate": 0.009415222192654376
+   },
+   {
+    "index": 154,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.271526083058218,
+    "vertical_speed": 1.1083189850996464,
+    "lateral_speed": 0.38536901639089743,
+    "tilt": 0.022028777245689787,
+    "angular_rate": 0.0016882916985761789
+   },
+   {
+    "index": 157,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.990706302360083,
+    "vertical_speed": 1.10072698013086,
+    "lateral_speed": 0.4297692748582105,
+    "tilt": 0.00856228049805918,
+    "angular_rate": 0.0020675730371536604
+   },
+   {
+    "index": 161,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 21.373790654032643,
+    "vertical_speed": 1.2379532006836114,
+    "lateral_speed": 0.19334525248181922,
+    "tilt": 0.05121362396666681,
+    "angular_rate": 0.005999029143431463
+   },
+   {
+    "index": 162,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 17.767571257647244,
+    "vertical_speed": 1.2132552971315544,
+    "lateral_speed": 0.8174736388473864,
+    "tilt": 0.00181507446036126,
+    "angular_rate": 0.0022747104085380212
+   },
+   {
+    "index": 164,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 16.065106865936247,
+    "vertical_speed": 1.1332310780093562,
+    "lateral_speed": 0.23820147222206128,
+    "tilt": 0.026452267121159733,
+    "angular_rate": 0.002494566612865027
+   },
+   {
+    "index": 165,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.613051792747369,
+    "vertical_speed": 1.1873106658820833,
+    "lateral_speed": 0.5216333050504584,
+    "tilt": 0.008298486740206529,
+    "angular_rate": 0.002834158054971544
+   },
+   {
+    "index": 167,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 19.572276434736366,
+    "vertical_speed": 1.2813150456542348,
+    "lateral_speed": 0.2694609876792555,
+    "tilt": 0.011160221533652212,
+    "angular_rate": 0.0008859082751594627
+   },
+   {
+    "index": 169,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.838306310888905,
+    "vertical_speed": 1.331580779485491,
+    "lateral_speed": 0.41518446786143326,
+    "tilt": 0.033109303832380525,
+    "angular_rate": 0.006143846345196716
+   },
+   {
+    "index": 170,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 19.73371486398731,
+    "vertical_speed": 4.789233778393876,
+    "lateral_speed": 0.08892369308564271,
+    "tilt": 0.017253891170125612,
+    "angular_rate": 0.08563636477259454
+   },
+   {
+    "index": 174,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.710155381460579,
+    "vertical_speed": 0.19754151946560355,
+    "lateral_speed": 0.3494764988761915,
+    "tilt": 0.024163381951641597,
+    "angular_rate": 0.008298919467879062
+   },
+   {
+    "index": 175,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.493810218578935,
+    "vertical_speed": 1.074585881415272,
+    "lateral_speed": 0.4613005370505104,
+    "tilt": 0.007084481826883367,
+    "angular_rate": 0.002009738130368668
+   },
+   {
+    "index": 176,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 45.77057132582743,
+    "vertical_speed": 1.1270137906147875,
+    "lateral_speed": 0.21736782729506082,
+    "tilt": 0.043953190660949465,
+    "angular_rate": 0.0025642077566864034
+   },
+   {
+    "index": 177,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 48.19429763966639,
+    "vertical_speed": 6.835791509056663,
+    "lateral_speed": 0.5461714011682621,
+    "tilt": 0.041457945032902246,
+    "angular_rate": 0.06860224926398903
+   },
+   {
+    "index": 179,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 23.476080469011226,
+    "vertical_speed": 1.3149466182440452,
+    "lateral_speed": 0.17759205901207661,
+    "tilt": 0.025787929694630552,
+    "angular_rate": 0.002511819655288351
+   },
+   {
+    "index": 180,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 19.79838686877751,
+    "vertical_speed": 4.555726678929098,
+    "lateral_speed": 0.7745337739808204,
+    "tilt": 0.022152385132150627,
+    "angular_rate": 0.07957064988478905
+   },
+   {
+    "index": 181,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 17.51884982385057,
+    "vertical_speed": 1.2006704337809824,
+    "lateral_speed": 0.5107066880390638,
+    "tilt": 0.010603238798506701,
+    "angular_rate": 0.0021352028703776568
+   },
+   {
+    "index": 182,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 21.358977783717393,
+    "vertical_speed": 1.06953487601797,
+    "lateral_speed": 0.4537865354828528,
+    "tilt": 0.019617419970817018,
+    "angular_rate": 0.004035261462548252
+   },
+   {
+    "index": 186,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 28.23374092571173,
+    "vertical_speed": 1.0836100582669614,
+    "lateral_speed": 0.2973243764859984,
+    "tilt": 0.017289751263069426,
+    "angular_rate": 0.005166881204717262
+   },
+   {
+    "index": 188,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 18.909741395878363,
+    "vertical_speed": 1.1643129852250778,
+    "lateral_speed": 0.4686263955702631,
+    "tilt": 0.017953895104825215,
+    "angular_rate": 0.00403775400907704
+   },
+   {
+    "index": 189,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.598824000702525,
+    "vertical_speed": 1.0624329709256575,
+    "lateral_speed": 0.4182263661462792,
+    "tilt": 0.013983429441946582,
+    "angular_rate": 0.004801311952856054
+   },
+   {
+    "index": 191,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.885590580349147,
+    "vertical_speed": 1.1486813983202842,
+    "lateral_speed": 0.38854934798629664,
+    "tilt": 0.016801754645705394,
+    "angular_rate": 0.0031052309189566157
+   },
+   {
+    "index": 192,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.730643858543884,
+    "vertical_speed": 1.0018919755080047,
+    "lateral_speed": 0.9419601315075857,
+    "tilt": 0.008343705076861207,
+    "angular_rate": 0.003067225911543714
+   },
+   {
+    "index": 194,
+    "outcome": "landed",
+    "violations": "lateral_position,tilt",
+    "lateral_position": 54.360300694245765,
+    "vertical_speed": 1.2093693972682393,
+    "lateral_speed": 0.6670437789894711,
+    "tilt": 0.09176260589303831,
+    "angular_rate": 0.015530479518901755
+   },
+   {
+    "index": 195,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,tilt,angular_rate",
+    "lateral_position": 19.759051628230168,
+    "vertical_speed": 10.925640762475787,
+    "lateral_speed": 0.6521140573229681,
+    "tilt": 0.14305236613777575,
+    "angular_rate": 0.1696960610023999
+   },
+   {
+    "index": 199,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.45855077353466,
+    "vertical_speed": 0.9928746222425353,
+    "lateral_speed": 0.6522091066033415,
+    "tilt": 0.018444950127720693,
+    "angular_rate": 0.005369578692904492
+   },
+   {
+    "index": 200,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed",
+    "lateral_position": 15.08299566453978,
+    "vertical_speed": 4.408170028992021,
+    "lateral_speed": 1.1060132651553773,
+    "tilt": 0.0190782838705323,
+    "angular_rate": 0.05807391033997891
+   },
+   {
+    "index": 201,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 15.462219223276614,
+    "vertical_speed": 0.7168748603338404,
+    "lateral_speed": 0.19070370836905334,
+    "tilt": 0.008964195679562949,
+    "angular_rate": 0.004055261720679518
+   },
+   {
+    "index": 203,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.191729995647373,
+    "vertical_speed": 1.4539244086881375,
+    "lateral_speed": 0.4119800032654641,
+    "tilt": 0.014347854813759392,
+    "angular_rate": 0.005785849520231365
+   },
+   {
+    "index": 204,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 16.703318420014728,
+    "vertical_speed": 1.3103727280675872,
+    "lateral_speed": 0.1542299899213775,
+    "tilt": 0.03103240913445929,
+    "angular_rate": 0.0013909519701826587
+   },
+   {
+    "index": 207,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed",
+    "lateral_position": 18.752572587494456,
+    "vertical_speed": 6.127831369165862,
+    "lateral_speed": 1.1601691352556334,
+    "tilt": 0.03659173083653982,
+    "angular_rate": 0.08426453351436661
+   },
+   {
+    "index": 209,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 82.90722227310918,
+    "vertical_speed": 1.3323088323926555,
+    "lateral_speed": 0.16047988960857565,
+    "tilt": 0.02356295854709955,
+    "angular_rate": 0.001502719770387738
+   },
+   {
+    "index": 212,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.294027376308094,
+    "vertical_speed": 1.068496115846989,
+    "lateral_speed": 0.6252909088449915,
+    "tilt": 0.02608764765811687,
+    "angular_rate": 0.006367851247767751
+   },
+   {
+    "index": 215,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 19.50137935234354,
+    "vertical_speed": 1.0606605889229008,
+    "lateral_speed": 0.4342736040989009,
+    "tilt": 0.007955975545779896,
+    "angular_rate": 0.007847148570048507
+   },
+   {
+    "index": 220,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 14.747018201092143,
+    "vertical_speed": 1.2058154022967424,
+    "lateral_speed": 0.5506055842298537,
+    "tilt": 0.00862497645028049,
+    "angular_rate": 0.012650571159906851
+   },
+   {
+    "index": 221,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 9.926582123786464,
+    "vertical_speed": 6.982606873739022,
+    "lateral_speed": 0.882336448656918,
+    "tilt": 0.06098547769874418,
+    "angular_rate": 0.1310618010473846
+   },
+   {
+    "index": 222,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 29.113054835491717,
+    "vertical_speed": 5.89645534663302,
+    "lateral_speed": 0.2374999456083629,
+    "tilt": 0.018280338467207228,
+    "angular_rate": 0.052445055962026484
+   },
+   {
+    "index": 223,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.486210118614798,
+    "vertical_speed": 1.128553616908121,
+    "lateral_speed": 0.5352738248426621,
+    "tilt": 0.0019774063514777004,
+    "angular_rate": 0.004808300097815682
+   },
+   {
+    "index": 225,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.802521536839185,
+    "vertical_speed": 0.8887718807774108,
+    "lateral_speed": 0.45821815521772885,
+    "tilt": 0.00974937885456242,
+    "angular_rate": 0.00669533847092829
+   },
+   {
+    "index": 226,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 24.122086432102908,
+    "vertical_speed": 1.1713479735796442,
+    "lateral_speed": 0.19795330726105864,
+    "tilt": 0.032978312890365236,
+    "angular_rate": 0.0027251549039873095
+   },
+   {
+    "index": 228,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 15.154955702990165,
+    "vertical_speed": 7.829292217993021,
+    "lateral_speed": 0.7264878668653911,
+    "tilt": 0.05256976146977494,
+    "angular_rate": 0.11427005028597777
+   },
+   {
+    "index": 230,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 18.250086904413532,
+    "vertical_speed": 9.099768008773138,
+    "lateral_speed": 0.697480628909465,
+    "tilt": 0.08232464583146128,
+    "angular_rate": 0.11974715949867147
+   },
+   {
+    "index": 234,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 34.00846956198236,
+    "vertical_speed": 1.2953604739228475,
+    "lateral_speed": 0.6483965173465246,
+    "tilt": 0.013686762121208666,
+    "angular_rate": 0.003857890201246204
+   },
+   {
+    "index": 235,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 5.6117295459171626,
+    "vertical_speed": 3.731364765024484,
+    "lateral_speed": 0.27997046271882237,
+    "tilt": 0.011807577102538668,
+    "angular_rate": 0.07950903246366771
+   },
+   {
+    "index": 236,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.83349135773624,
+    "vertical_speed": 0.9669327574761233,
+    "lateral_speed": 0.30874546667649244,
+    "tilt": 0.012327122584389194,
+    "angular_rate": 0.0025036348147402195
+   },
+   {
+    "index": 240,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 18.501181969101964,
+    "vertical_speed": 1.1752601974768224,
+    "lateral_speed": 0.41306821105988967,
+    "tilt": 0.017439520385908736,
+    "angular_rate": 0.004489826483919351
+   },
+   {
+    "index": 241,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 33.69513141542557,
+    "vertical_speed": 1.0478460488575931,
+    "lateral_speed": 0.16568482562952747,
+    "tilt": 0.03287552146285018,
+    "angular_rate": 0.0009649383758949171
+   },
+   {
+    "index": 243,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 14.669932934372781,
+    "vertical_speed": 0.9637496120642514,
+    "lateral_speed": 0.42901344594584145,
+    "tilt": 0.020111602191726693,
+    "angular_rate": 0.0034131932505141135
+   },
+   {
+    "index": 244,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 14.273640914432272,
+    "vertical_speed": 4.588664170026478,
+    "lateral_speed": 0.6835233053776669,
+    "tilt": 0.010294385185749561,
+    "angular_rate": 0.04779255393904458
+   },
+   {
+    "index": 246,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 27.836100302937528,
+    "vertical_speed": 1.0739668070059816,
+    "lateral_speed": 0.3992603027381768,
+    "tilt": 0.022421544465276742,
+    "angular_rate": 0.008245199804688715
+   },
+   {
+    "index": 247,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 22.01796599334241,
+    "vertical_speed": 1.3545719030143233,
+    "lateral_speed": 0.2792443231596958,
+    "tilt": 0.017632777214749887,
+    "angular_rate": 0.0016051488632005493
+   },
+   {
+    "index": 248,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 31.469126199044712,
+    "vertical_speed": 7.979441969713742,
+    "lateral_speed": 0.3097129495326488,
+    "tilt": 0.0515337140914301,
+    "angular_rate": 0.06795523601530912
+   },
+   {
+    "index": 249,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.508270282796397,
+    "vertical_speed": 1.235344263078814,
+    "lateral_speed": 0.6296540099423423,
+    "tilt": 0.010161165247350199,
+    "angular_rate": 0.004567495282648833
+   },
+   {
+    "index": 251,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 22.158173943209515,
+    "vertical_speed": 1.2631855716129405,
+    "lateral_speed": 0.47175293184508443,
+    "tilt": 0.011632325085084877,
+    "angular_rate": 0.008946337449733542
+   },
+   {
+    "index": 253,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed",
+    "lateral_position": 11.592163080224676,
+    "vertical_speed": 3.1264658269501044,
+    "lateral_speed": 1.0539880713123766,
+    "tilt": 0.008520546213726722,
+    "angular_rate": 0.06368166496621883
+   },
+   {
+    "index": 259,
+    "outcome": "no_touchdown",
+    "violations": "no_touchdown",
+    "lateral_position": 105.6388974133814,
+    "vertical_speed": 1.3044615554562942,
+    "lateral_speed": 0.5371418089640513,
+    "tilt": 0.04265649602970258,
+    "angular_rate": 0.006188328470555636
+   },
+   {
+    "index": 260,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.160061917688125,
+    "vertical_speed": 1.204264022577478,
+    "lateral_speed": 0.4812550429659093,
+    "tilt": 0.009117409765377539,
+    "angular_rate": 0.003086550910571108
+   },
+   {
+    "index": 261,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 29.915260941055152,
+    "vertical_speed": 1.3186095808693732,
+    "lateral_speed": 0.5634534306669856,
+    "tilt": 0.013368076095683813,
+    "angular_rate": 0.0037661197313020043
+   },
+   {
+    "index": 263,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 24.068884557607365,
+    "vertical_speed": 1.1739133524952894,
+    "lateral_speed": 0.17111886230747228,
+    "tilt": 0.02087489016995441,
+    "angular_rate": 0.004433807487515455
+   },
+   {
+    "index": 265,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 53.4940371998608,
+    "vertical_speed": 1.1241724188559623,
+    "lateral_speed": 0.2807355916258435,
+    "tilt": 0.03474118301400146,
+    "angular_rate": 0.0003609497809201063
+   },
+   {
+    "index": 266,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.889143129732975,
+    "vertical_speed": 0.8718339930665567,
+    "lateral_speed": 0.4933503231810563,
+    "tilt": 0.005539143273536882,
+    "angular_rate": 0.0020255885801114663
+   },
+   {
+    "index": 267,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.881657977680579,
+    "vertical_speed": 1.0387115054256426,
+    "lateral_speed": 0.24812158532701245,
+    "tilt": 0.009210641408727604,
+    "angular_rate": 0.0041090025477550285
+   },
+   {
+    "index": 268,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 31.563245154020745,
+    "vertical_speed": 1.1841849884113897,
+    "lateral_speed": 0.10567793865255018,
+    "tilt": 0.05227120880144875,
+    "angular_rate": 0.002393340848467362
+   },
+   {
+    "index": 270,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 14.44881938104434,
+    "vertical_speed": 1.0596755628732315,
+    "lateral_speed": 0.3373894649551132,
+    "tilt": 0.010728795155549984,
+    "angular_rate": 0.003462732315034299
+   },
+   {
+    "index": 271,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 14.443830624309731,
+    "vertical_speed": 0.986531071276683,
+    "lateral_speed": 0.25983310512010926,
+    "tilt": 0.023087987351551438,
+    "angular_rate": 0.007262639372288694
+   },
+   {
+    "index": 272,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 15.962910574504889,
+    "vertical_speed": 1.1524927004960104,
+    "lateral_speed": 0.2830716888854517,
+    "tilt": 0.014329934609117261,
+    "angular_rate": 0.0026681342611990237
+   },
+   {
+    "index": 273,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 31.20948744929204,
+    "vertical_speed": 5.984971820263813,
+    "lateral_speed": 0.3530304292876588,
+    "tilt": 0.03043070656660126,
+    "angular_rate": 0.06927837417106665
+   },
+   {
+    "index": 275,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 16.841252584666982,
+    "vertical_speed": 1.3147948604224997,
+    "lateral_speed": 0.3669639117161346,
+    "tilt": 0.010955558377616133,
+    "angular_rate": 0.0013609399173057733
+   },
+   {
+    "index": 276,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 35.995740399428115,
+    "vertical_speed": 1.922866811194375,
+    "lateral_speed": 0.3016637777005859,
+    "tilt": 0.016972984191252347,
+    "angular_rate": 0.0091476582970177
+   },
+   {
+    "index": 277,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.650552580028732,
+    "vertical_speed": 1.259947794716605,
+    "lateral_speed": 0.6888502352488867,
+    "tilt": 0.004316472506266751,
+    "angular_rate": 0.003066081249787393
+   },
+   {
+    "index": 278,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 15.21602561057049,
+    "vertical_speed": 1.3298946802224805,
+    "lateral_speed": 0.6013946170475287,
+    "tilt": 0.01492887358931227,
+    "angular_rate": 0.0016967305885240535
+   },
+   {
+    "index": 279,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 40.257043741395016,
+    "vertical_speed": 1.0572473935328033,
+    "lateral_speed": 0.8198626787982942,
+    "tilt": 0.05306706855024135,
+    "angular_rate": 0.009341878802904604
+   },
+   {
+    "index": 280,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 17.871352328120324,
+    "vertical_speed": 0.9431834309552678,
+    "lateral_speed": 0.2977063094760839,
+    "tilt": 0.021245835778590592,
+    "angular_rate": 0.004568688264311359
+   },
+   {
+    "index": 283,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.629737095834879,
+    "vertical_speed": 1.2619932816630348,
+    "lateral_speed": 0.2900698470268617,
+    "tilt": 0.02081343755808437,
+    "angular_rate": 0.003400146925616513
+   },
+   {
+    "index": 284,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.8147664615754,
+    "vertical_speed": 1.1060278617524029,
+    "lateral_speed": 0.6855429050732857,
+    "tilt": 0.008322784918108176,
+    "angular_rate": 0.0012772007717281582
+   },
+   {
+    "index": 285,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.030152844604533,
+    "vertical_speed": 1.1987708422272516,
+    "lateral_speed": 0.6026759399366248,
+    "tilt": 0.008652260895457202,
+    "angular_rate": 0.0008889555347359421
+   },
+   {
+    "index": 286,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.955411122776427,
+    "vertical_speed": 1.129870204832359,
+    "lateral_speed": 0.16074504578042723,
+    "tilt": 0.030451837669894097,
+    "angular_rate": 0.004548289876580535
+   },
+   {
+    "index": 289,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed,angular_rate",
+    "lateral_position": 5.689148277999753,
+    "vertical_speed": 6.736737234990049,
+    "lateral_speed": 1.545945915778677,
+    "tilt": 0.06995295349662765,
+    "angular_rate": 0.17067040719052232
+   },
+   {
+    "index": 292,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 15.19355126916745,
+    "vertical_speed": 0.956130457618678,
+    "lateral_speed": 0.16559526732665342,
+    "tilt": 0.007248410559802487,
+    "angular_rate": 0.003438756102501429
+   },
+   {
+    "index": 297,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 24.450675951938564,
+    "vertical_speed": 1.0265360352493929,
+    "lateral_speed": 0.20084503878666377,
+    "tilt": 0.02199715994093466,
+    "angular_rate": 0.004200714351998343
+   }
+  ]
+ },
+ {
+  "runs": 300,
+  "successes": 295,
+  "success_rate": 0.9833333333333333,
+  "success_rate_ci95": [
+   0.9615840563782944,
+   0.9928606279572277
+  ],
+  "outcomes": {
+   "landed": 300
+  },
+  "violations": {
+   "lateral_position": 5,
+   "lateral_speed": 1
+  },
+  "cep50_m": 1.3824643738019302,
+  "cep95_m": 3.800211501894012,
+  "miss_max_m": 9.488974517400017,
+  "fuel_used_mean_kg": 5101.863560046284,
+  "fuel_plan_mean_kg": 4758.238542635434,
+  "fuel_excess_mean_kg": 343.62501741084947,
+  "fuel_excess_p95_kg": 538.1998378820034,
+  "solves_total": 3006,
+  "solves_failed": 39,
+  "solve_wall_ms": {
+   "p50": 170.61622949950106,
+   "p95": 393.1462917526005,
+   "p99": 511.40185174881447,
+   "max": 778.2078329983051
+  },
+  "resolve_wall_ms": {
+   "p50": 161.1155830014468,
+   "p95": 299.6011145014563,
+   "p99": 378.6776142507733,
+   "max": 416.59775000152877
+  },
+  "resolves_over_budget": 0,
+  "limits": {
+   "lateral_position": 5.0,
+   "vertical_speed": 2.5,
+   "lateral_speed": 1.0,
+   "tilt": 0.08726646259971647,
+   "angular_rate": 0.08726646259971647
+  },
+  "lateral_position": {
+   "mean": 1.5925998737736757,
+   "p50": 1.3824643738019302,
+   "p99": 5.646718639977559,
+   "max": 9.488974517400017
+  },
+  "vertical_speed": {
+   "mean": 1.2804859702820048,
+   "p50": 1.2392017208336212,
+   "p99": 1.9218935081509914,
+   "max": 2.1368382291283425
+  },
+  "lateral_speed": {
+   "mean": 0.13982863717562743,
+   "p50": 0.11304099161170238,
+   "p99": 0.5169389618357827,
+   "max": 1.1992124288233297
+  },
+  "tilt": {
+   "mean": 0.013381511083293015,
+   "p50": 0.009620060838041306,
+   "p99": 0.05238400438712207,
+   "max": 0.06665932005201866
+  },
+  "angular_rate": {
+   "mean": 0.005479875363063585,
+   "p50": 0.004377034211720957,
+   "p99": 0.01889961237454876,
+   "max": 0.047198711984165295
+  },
+  "max_tilt": {
+   "mean": 0.36894767091443575,
+   "p50": 0.3604023781374669,
+   "p99": 0.5046632432895702,
+   "max": 0.5796523915934068
+  },
+  "max_rate": {
+   "mean": 0.2172783632981211,
+   "p50": 0.21553984805032547,
+   "p99": 0.31028324491168596,
+   "max": 0.33005251000298946
+  },
+  "max_position_error": {
+   "mean": 13.352676580251776,
+   "p50": 12.818244706397419,
+   "p99": 26.189041264873847,
+   "max": 31.836298322273343
+  },
+  "scale": 2.5,
+  "mode": "reguide",
+  "failure_drivers": [
+   [
+    "wind_x",
+    1.9022713917021108
+   ],
+   [
+    "nav_pos_y",
+    1.5009882181330205
+   ],
+   [
+    "wind_y",
+    1.3129672378064599
+   ],
+   [
+    "pos_z",
+    1.1059302283631367
+   ],
+   [
+    "vel_z",
+    1.1059142291380866
+   ],
+   [
+    "mass",
+    1.0617245423582455
+   ],
+   [
+    "nav_att_y",
+    1.052189184141119
+   ],
+   [
+    "gust_sigma",
+    1.0363049820288726
+   ],
+   [
+    "density",
+    0.9769589195717896
+   ],
+   [
+    "nav_pos_z",
+    0.8697546448469621
+   ]
+  ],
+  "failures": [
+   {
+    "index": 34,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.643086085095796,
+    "vertical_speed": 1.4726229685266137,
+    "lateral_speed": 0.4415798187427661,
+    "tilt": 0.052358380336787066,
+    "angular_rate": 0.010991949202506726
+   },
+   {
+    "index": 144,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.335828264122131,
+    "vertical_speed": 1.1952254970882554,
+    "lateral_speed": 0.07180811328120437,
+    "tilt": 0.039128300180683126,
+    "angular_rate": 0.0045250638771113915
+   },
+   {
+    "index": 176,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.006341573272433,
+    "vertical_speed": 0.799186157848845,
+    "lateral_speed": 0.2431933414043064,
+    "tilt": 0.041751786981046445,
+    "angular_rate": 0.012951508522821406
+   },
+   {
+    "index": 194,
+    "outcome": "landed",
+    "violations": "lateral_position,lateral_speed",
+    "lateral_position": 8.322172694810451,
+    "vertical_speed": 1.7832434787883404,
+    "lateral_speed": 1.1992124288233297,
+    "tilt": 0.06665932005201866,
+    "angular_rate": 0.047198711984165295
+   },
+   {
+    "index": 279,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.488974517400017,
+    "vertical_speed": 0.9648419648845604,
+    "lateral_speed": 0.6871879166702517,
+    "tilt": 0.044928521509601735,
+    "angular_rate": 0.012858549056838241
+   }
+  ]
+ },
+ {
+  "runs": 300,
+  "successes": 103,
+  "success_rate": 0.3433333333333333,
+  "success_rate_ci95": [
+   0.291887036388584,
+   0.3987412383440398
+  ],
+  "outcomes": {
+   "landed": 296,
+   "no_touchdown": 4
+  },
+  "violations": {
+   "lateral_position": 192,
+   "vertical_speed": 49,
+   "angular_rate": 24,
+   "lateral_speed": 7,
+   "tilt": 9,
+   "no_touchdown": 4
+  },
+  "cep50_m": 9.657288667346897,
+  "cep95_m": 44.79372656972997,
+  "miss_max_m": 117.78122090953049,
+  "fuel_used_mean_kg": 5133.260492959185,
+  "fuel_plan_mean_kg": 4757.5409089204295,
+  "fuel_excess_mean_kg": 375.7195840387568,
+  "fuel_excess_p95_kg": 1085.4324414887724,
+  "solves_total": 300,
+  "solves_failed": 0,
+  "solve_wall_ms": {
+   "p50": 390.74012449964357,
+   "p95": 577.7349437512385,
+   "p99": 744.3815883394562,
+   "max": 780.6921249975858
+  },
+  "resolve_wall_ms": {
+   "p50": NaN,
+   "p95": NaN,
+   "p99": NaN,
+   "max": NaN
+  },
+  "resolves_over_budget": 0,
+  "limits": {
+   "lateral_position": 5.0,
+   "vertical_speed": 2.5,
+   "lateral_speed": 1.0,
+   "tilt": 0.08726646259971647,
+   "angular_rate": 0.08726646259971647
+  },
+  "lateral_position": {
+   "mean": 15.586696387101576,
+   "p50": 9.657288667346897,
+   "p99": 68.512362288311,
+   "max": 117.78122090953049
+  },
+  "vertical_speed": {
+   "mean": 2.2183306258183735,
+   "p50": 1.2177946932795827,
+   "p99": 13.07350668185994,
+   "max": 18.64455254382244
+  },
+  "lateral_speed": {
+   "mean": 0.40898353217686123,
+   "p50": 0.3702680870243907,
+   "p99": 1.223845662441208,
+   "max": 3.76751891482548
+  },
+  "tilt": {
+   "mean": 0.02459689620106029,
+   "p50": 0.015592689428143866,
+   "p99": 0.13165488512513293,
+   "max": 0.2568879773542937
+  },
+  "angular_rate": {
+   "mean": 0.019095208254873527,
+   "p50": 0.00484427539475097,
+   "p99": 0.1560660411411158,
+   "max": 0.18326973983736966
+  },
+  "max_tilt": {
+   "mean": 0.3776938044738845,
+   "p50": 0.3712198294030308,
+   "p99": 0.5475964360569447,
+   "max": 0.5831688516270004
+  },
+  "max_rate": {
+   "mean": 0.21777833534764626,
+   "p50": 0.21509887819114393,
+   "p99": 0.314437297265171,
+   "max": 0.3359824202064554
+  },
+  "max_position_error": {
+   "mean": 23.3759311755704,
+   "p50": 20.15901523761019,
+   "p99": 68.6461398933655,
+   "max": 117.77318998595071
+  },
+  "scale": 3.0,
+  "mode": "oneshot",
+  "failure_drivers": [
+   [
+    "wind_y",
+    0.7580320676369084
+   ],
+   [
+    "wind_x",
+    0.6418604815653156
+   ],
+   [
+    "cda_normal",
+    0.3096613749979329
+   ],
+   [
+    "nav_att_y",
+    0.2913402343143809
+   ],
+   [
+    "rate_z",
+    0.2877108664073923
+   ],
+   [
+    "gust_sigma",
+    0.2773073207504675
+   ],
+   [
+    "pos_x",
+    0.2504618976279543
+   ],
+   [
+    "nav_gyro_z",
+    0.24014694563585098
+   ],
+   [
+    "nav_gyro_x",
+    0.2189927161740529
+   ],
+   [
+    "cg_y",
+    0.21057491451244892
+   ]
+  ],
+  "failures": [
+   {
+    "index": 1,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.541484127078538,
+    "vertical_speed": 1.2951723301160887,
+    "lateral_speed": 0.4648742757832434,
+    "tilt": 0.00900350454467283,
+    "angular_rate": 0.0050676777485101345
+   },
+   {
+    "index": 2,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 17.831888946315583,
+    "vertical_speed": 1.0196517181108833,
+    "lateral_speed": 0.8756257617211896,
+    "tilt": 0.07278930741364824,
+    "angular_rate": 0.014419121308255577
+   },
+   {
+    "index": 3,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 40.085667164906376,
+    "vertical_speed": 0.9847178724729205,
+    "lateral_speed": 0.303107567341165,
+    "tilt": 0.0341664254990718,
+    "angular_rate": 0.0026476663184949057
+   },
+   {
+    "index": 5,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 29.976416613632452,
+    "vertical_speed": 8.900585196160561,
+    "lateral_speed": 0.7000277280196557,
+    "tilt": 0.06146698042570586,
+    "angular_rate": 0.10448370131070957
+   },
+   {
+    "index": 6,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 38.034304742653866,
+    "vertical_speed": 1.1300922536483646,
+    "lateral_speed": 0.2738282881439846,
+    "tilt": 0.03583701458662903,
+    "angular_rate": 0.013948891463181831
+   },
+   {
+    "index": 7,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.591613181893145,
+    "vertical_speed": 1.1418382164242837,
+    "lateral_speed": 0.22549691721879053,
+    "tilt": 0.01312792372761708,
+    "angular_rate": 0.001314685769201328
+   },
+   {
+    "index": 10,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 23.935692874556466,
+    "vertical_speed": 1.028509641823052,
+    "lateral_speed": 0.13218937872341172,
+    "tilt": 0.017393219171674933,
+    "angular_rate": 0.003313835818702743
+   },
+   {
+    "index": 12,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed,tilt,angular_rate",
+    "lateral_position": 59.616586620377674,
+    "vertical_speed": 18.64455254382244,
+    "lateral_speed": 3.76751891482548,
+    "tilt": 0.2568879773542937,
+    "angular_rate": 0.09077184548304801
+   },
+   {
+    "index": 13,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 28.684885188331254,
+    "vertical_speed": 1.1956385116076647,
+    "lateral_speed": 0.5253353621704281,
+    "tilt": 0.04352689522764284,
+    "angular_rate": 0.0016160739941696283
+   },
+   {
+    "index": 14,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.594158843210472,
+    "vertical_speed": 0.9923064757001199,
+    "lateral_speed": 0.3301657131880395,
+    "tilt": 0.0128654489179308,
+    "angular_rate": 0.0029669802630157447
+   },
+   {
+    "index": 17,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.470013655332298,
+    "vertical_speed": 1.0718586556516703,
+    "lateral_speed": 0.13289808879358556,
+    "tilt": 0.027403794675705445,
+    "angular_rate": 0.0032162086103485667
+   },
+   {
+    "index": 18,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.347775437668025,
+    "vertical_speed": 1.1887988571256594,
+    "lateral_speed": 0.5385047186778777,
+    "tilt": 0.0031864237185928396,
+    "angular_rate": 0.005127417405855713
+   },
+   {
+    "index": 19,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.383708394426625,
+    "vertical_speed": 2.137180543684911,
+    "lateral_speed": 0.6180233147702743,
+    "tilt": 0.008032670768104766,
+    "angular_rate": 0.018481766522501455
+   },
+   {
+    "index": 20,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.09747086051904,
+    "vertical_speed": 1.043411792564971,
+    "lateral_speed": 0.5413678712987176,
+    "tilt": 0.011953183617116569,
+    "angular_rate": 0.004103840789785112
+   },
+   {
+    "index": 21,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.8527444098339245,
+    "vertical_speed": 1.4145552473866818,
+    "lateral_speed": 0.44128185239359563,
+    "tilt": 0.01866867818228817,
+    "angular_rate": 0.004033596999748059
+   },
+   {
+    "index": 22,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 23.703303308041797,
+    "vertical_speed": 1.1450478500046468,
+    "lateral_speed": 0.25197189982161433,
+    "tilt": 0.03566363462541279,
+    "angular_rate": 0.0020084418460348074
+   },
+   {
+    "index": 24,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 7.848824504451569,
+    "vertical_speed": 3.180339017447453,
+    "lateral_speed": 0.32656898334015955,
+    "tilt": 0.009311915202344034,
+    "angular_rate": 0.07065450778294062
+   },
+   {
+    "index": 25,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.0913436762370194,
+    "vertical_speed": 1.3872184306546738,
+    "lateral_speed": 0.6978530981972993,
+    "tilt": 0.0071926165787810125,
+    "angular_rate": 0.003922660597465191
+   },
+   {
+    "index": 27,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,tilt,angular_rate",
+    "lateral_position": 18.45783655498844,
+    "vertical_speed": 8.358244108751455,
+    "lateral_speed": 0.9553631404719479,
+    "tilt": 0.0880733218539919,
+    "angular_rate": 0.15880782248270245
+   },
+   {
+    "index": 28,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 29.659327657645964,
+    "vertical_speed": 1.1017485538704506,
+    "lateral_speed": 0.13517084083429093,
+    "tilt": 0.029619733078154853,
+    "angular_rate": 0.002179193068720164
+   },
+   {
+    "index": 29,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.405998420184245,
+    "vertical_speed": 1.3138345095294326,
+    "lateral_speed": 0.8592251892129423,
+    "tilt": 0.005852640818881632,
+    "angular_rate": 0.0036412461701080174
+   },
+   {
+    "index": 31,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.133959026887663,
+    "vertical_speed": 1.3307752769582037,
+    "lateral_speed": 0.18942862109642505,
+    "tilt": 0.021217037738236497,
+    "angular_rate": 0.004417315687869235
+   },
+   {
+    "index": 34,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 59.69655767923561,
+    "vertical_speed": 6.577787765455776,
+    "lateral_speed": 0.6316205850636434,
+    "tilt": 0.08605035908585251,
+    "angular_rate": 0.12849622960842805
+   },
+   {
+    "index": 36,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.040187687920634,
+    "vertical_speed": 1.0675263961729347,
+    "lateral_speed": 0.5286129519396469,
+    "tilt": 0.011064249132915325,
+    "angular_rate": 0.0046677241429818675
+   },
+   {
+    "index": 37,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 23.91707609660557,
+    "vertical_speed": 0.9068914665568202,
+    "lateral_speed": 0.48521001829773003,
+    "tilt": 0.02654663114225831,
+    "angular_rate": 0.0030933835232329603
+   },
+   {
+    "index": 39,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 23.98948670199194,
+    "vertical_speed": 1.393016478920911,
+    "lateral_speed": 0.5322785434192226,
+    "tilt": 0.025630367010330578,
+    "angular_rate": 0.00796361566164027
+   },
+   {
+    "index": 40,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 32.93022144372097,
+    "vertical_speed": 1.3039730783268029,
+    "lateral_speed": 0.4988032068467403,
+    "tilt": 0.008205145298154245,
+    "angular_rate": 0.001909818348473263
+   },
+   {
+    "index": 41,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 15.82871815761819,
+    "vertical_speed": 1.1104093471479715,
+    "lateral_speed": 0.5119673798319676,
+    "tilt": 0.009315637394469696,
+    "angular_rate": 0.0032233502194782553
+   },
+   {
+    "index": 43,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 23.928710861947,
+    "vertical_speed": 1.0871814424310797,
+    "lateral_speed": 0.2660102261358021,
+    "tilt": 0.003502135627523508,
+    "angular_rate": 0.0018677974985642956
+   },
+   {
+    "index": 44,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 33.63629463045354,
+    "vertical_speed": 7.093971825679396,
+    "lateral_speed": 0.9540895625377466,
+    "tilt": 0.0684479574748129,
+    "angular_rate": 0.12889817190487565
+   },
+   {
+    "index": 45,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 27.605136810769668,
+    "vertical_speed": 1.0473317291124038,
+    "lateral_speed": 0.12371034317601588,
+    "tilt": 0.032767040969669765,
+    "angular_rate": 0.0026468865999771784
+   },
+   {
+    "index": 47,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 13.178133288100296,
+    "vertical_speed": 9.537114085150616,
+    "lateral_speed": 0.8724129466101052,
+    "tilt": 0.07231989789115015,
+    "angular_rate": 0.1006301375813836
+   },
+   {
+    "index": 50,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.621507028428433,
+    "vertical_speed": 0.9175128693730625,
+    "lateral_speed": 0.25102578060030056,
+    "tilt": 0.04255271593547807,
+    "angular_rate": 0.008531441363724673
+   },
+   {
+    "index": 53,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 7.2350954090912305,
+    "vertical_speed": 2.510852885396609,
+    "lateral_speed": 0.9877335234592209,
+    "tilt": 0.0041713455169191446,
+    "angular_rate": 0.022636104711886217
+   },
+   {
+    "index": 54,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 27.244833116143877,
+    "vertical_speed": 1.013776593541628,
+    "lateral_speed": 0.2989868833504143,
+    "tilt": 0.03157206739542625,
+    "angular_rate": 0.013172500790532605
+   },
+   {
+    "index": 57,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 15.282611028484121,
+    "vertical_speed": 7.044330938931484,
+    "lateral_speed": 0.6993817569113644,
+    "tilt": 0.04082188551169362,
+    "angular_rate": 0.06665720893987145
+   },
+   {
+    "index": 59,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.83322273760745,
+    "vertical_speed": 1.1779580092914734,
+    "lateral_speed": 0.4209321386345036,
+    "tilt": 0.016003381151433755,
+    "angular_rate": 0.00907443315465986
+   },
+   {
+    "index": 60,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 18.076768754429633,
+    "vertical_speed": 1.1275061337933956,
+    "lateral_speed": 0.563952553004366,
+    "tilt": 0.021038788621415675,
+    "angular_rate": 0.005333025246165536
+   },
+   {
+    "index": 62,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.706869419002672,
+    "vertical_speed": 1.2367406969401673,
+    "lateral_speed": 0.4083470149252309,
+    "tilt": 0.009005423212784674,
+    "angular_rate": 0.0022926440776917354
+   },
+   {
+    "index": 64,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 22.49622325317781,
+    "vertical_speed": 10.012973542892848,
+    "lateral_speed": 0.7385890579400584,
+    "tilt": 0.08418488226052732,
+    "angular_rate": 0.11052472635866342
+   },
+   {
+    "index": 65,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.364835265025713,
+    "vertical_speed": 1.2659370302972202,
+    "lateral_speed": 0.44693149108255836,
+    "tilt": 0.018432577191206858,
+    "angular_rate": 0.0009861049779518604
+   },
+   {
+    "index": 66,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 19.031233756059258,
+    "vertical_speed": 1.0527498076218713,
+    "lateral_speed": 0.36827668573330885,
+    "tilt": 0.060450760049092285,
+    "angular_rate": 0.0032544818382030088
+   },
+   {
+    "index": 68,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 43.13703065690901,
+    "vertical_speed": 0.9154861025387431,
+    "lateral_speed": 0.14176569016914442,
+    "tilt": 0.022905032167600238,
+    "angular_rate": 0.007106194888896682
+   },
+   {
+    "index": 69,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 34.8049591065875,
+    "vertical_speed": 0.9507888922256519,
+    "lateral_speed": 0.2727140620690348,
+    "tilt": 0.04325889197319575,
+    "angular_rate": 0.015131658591068428
+   },
+   {
+    "index": 70,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.232397487279678,
+    "vertical_speed": 1.4168927902345798,
+    "lateral_speed": 0.48199683485502204,
+    "tilt": 0.006262367694187981,
+    "angular_rate": 0.002106173546765978
+   },
+   {
+    "index": 71,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 25.568430603391676,
+    "vertical_speed": 1.2116777719833591,
+    "lateral_speed": 0.1874945154469486,
+    "tilt": 0.024218171642855824,
+    "angular_rate": 0.0027124676854911605
+   },
+   {
+    "index": 72,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 14.415330002600845,
+    "vertical_speed": 2.469490050193803,
+    "lateral_speed": 0.6917502672042866,
+    "tilt": 0.0004461017486444948,
+    "angular_rate": 0.03443112392023284
+   },
+   {
+    "index": 73,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 29.118084366521796,
+    "vertical_speed": 6.735124638274059,
+    "lateral_speed": 0.16999490462353542,
+    "tilt": 0.009351100664234483,
+    "angular_rate": 0.05634987986041643
+   },
+   {
+    "index": 76,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.212331438102321,
+    "vertical_speed": 0.96477364257146,
+    "lateral_speed": 0.45051802800675217,
+    "tilt": 0.0029618852896050483,
+    "angular_rate": 0.0019129420584280228
+   },
+   {
+    "index": 77,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.51274890807255,
+    "vertical_speed": 1.097125853914546,
+    "lateral_speed": 0.1029454016693762,
+    "tilt": 0.03395912833290964,
+    "angular_rate": 0.005884200442114979
+   },
+   {
+    "index": 78,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 26.062753920766955,
+    "vertical_speed": 0.9249982223776306,
+    "lateral_speed": 0.3345757633562213,
+    "tilt": 0.03036141793162391,
+    "angular_rate": 0.009271672889565211
+   },
+   {
+    "index": 82,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 20.733397633858672,
+    "vertical_speed": 4.335534322223697,
+    "lateral_speed": 0.5993597345578258,
+    "tilt": 0.0050478294942046835,
+    "angular_rate": 0.049945618639121996
+   },
+   {
+    "index": 83,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.2900067442818415,
+    "vertical_speed": 1.175059346053328,
+    "lateral_speed": 0.26940457428330683,
+    "tilt": 0.011366201060857024,
+    "angular_rate": 0.0038582439465180067
+   },
+   {
+    "index": 84,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.018486567245375,
+    "vertical_speed": 1.2308698855522777,
+    "lateral_speed": 0.3092899950593114,
+    "tilt": 0.017347355931182022,
+    "angular_rate": 0.0030632065520120326
+   },
+   {
+    "index": 85,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.273078048955496,
+    "vertical_speed": 1.2169980706249035,
+    "lateral_speed": 0.4240960645747221,
+    "tilt": 0.019300554888659754,
+    "angular_rate": 0.0049931860117000725
+   },
+   {
+    "index": 87,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 17.84004604734223,
+    "vertical_speed": 1.408896051003148,
+    "lateral_speed": 0.46182967025010513,
+    "tilt": 0.007175239048118877,
+    "angular_rate": 0.006910448409700406
+   },
+   {
+    "index": 88,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.279062802427963,
+    "vertical_speed": 1.0552520840673205,
+    "lateral_speed": 0.6911975271148457,
+    "tilt": 0.013384634522235388,
+    "angular_rate": 0.006982677779266156
+   },
+   {
+    "index": 91,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 16.315829854733046,
+    "vertical_speed": 1.019724179176027,
+    "lateral_speed": 0.15252158335071148,
+    "tilt": 0.02376570391593579,
+    "angular_rate": 0.004658784377918508
+   },
+   {
+    "index": 92,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 22.1880732107963,
+    "vertical_speed": 6.490742460132621,
+    "lateral_speed": 0.714420840647435,
+    "tilt": 0.032856452777121854,
+    "angular_rate": 0.055223063556474696
+   },
+   {
+    "index": 93,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,tilt",
+    "lateral_position": 39.8864972186277,
+    "vertical_speed": 15.757625496810252,
+    "lateral_speed": 0.28937768906038075,
+    "tilt": 0.13078061519614811,
+    "angular_rate": 0.08297524341031975
+   },
+   {
+    "index": 94,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.473482186303006,
+    "vertical_speed": 0.649790255006668,
+    "lateral_speed": 0.7200623842508228,
+    "tilt": 0.02284625541245387,
+    "angular_rate": 0.007177792579077148
+   },
+   {
+    "index": 95,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 17.789332213955944,
+    "vertical_speed": 1.1811995174417222,
+    "lateral_speed": 0.5747282268566771,
+    "tilt": 0.008531222202129079,
+    "angular_rate": 0.003219432626470681
+   },
+   {
+    "index": 98,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 53.401599090693935,
+    "vertical_speed": 1.2139055964311551,
+    "lateral_speed": 0.34230835326134795,
+    "tilt": 0.045982190935738076,
+    "angular_rate": 0.0021352389895640815
+   },
+   {
+    "index": 99,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 30.538010926947845,
+    "vertical_speed": 3.95788742157864,
+    "lateral_speed": 0.6101642058104171,
+    "tilt": 0.0204211420392617,
+    "angular_rate": 0.057992098083671825
+   },
+   {
+    "index": 100,
+    "outcome": "no_touchdown",
+    "violations": "no_touchdown",
+    "lateral_position": 123.67576893453955,
+    "vertical_speed": 1.435757587269424,
+    "lateral_speed": 0.36881339314156747,
+    "tilt": 0.034600849108235285,
+    "angular_rate": 0.0008470179257002543
+   },
+   {
+    "index": 101,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.030368126576613,
+    "vertical_speed": 1.2807976468350062,
+    "lateral_speed": 0.36384819107518857,
+    "tilt": 0.018323487171584746,
+    "angular_rate": 0.004639619181698982
+   },
+   {
+    "index": 102,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.951459246698294,
+    "vertical_speed": 0.9297989505343508,
+    "lateral_speed": 0.39417775180765263,
+    "tilt": 0.023137344053953034,
+    "angular_rate": 0.0072063177493498064
+   },
+   {
+    "index": 103,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 16.24635763371723,
+    "vertical_speed": 1.2564018672639112,
+    "lateral_speed": 0.2835810778370813,
+    "tilt": 0.024563317507079595,
+    "angular_rate": 0.003905497702615938
+   },
+   {
+    "index": 104,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.376673629791988,
+    "vertical_speed": 1.305998253058357,
+    "lateral_speed": 0.05075422750415917,
+    "tilt": 0.01849763690412204,
+    "angular_rate": 0.00531340803956356
+   },
+   {
+    "index": 108,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 56.48227261022613,
+    "vertical_speed": 8.62266001708356,
+    "lateral_speed": 0.22101966433786543,
+    "tilt": 0.06296722737395541,
+    "angular_rate": 0.12418207593350564
+   },
+   {
+    "index": 109,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 28.247886488351355,
+    "vertical_speed": 7.633166257137023,
+    "lateral_speed": 0.8903074781585667,
+    "tilt": 0.08252819362393539,
+    "angular_rate": 0.14635139212270867
+   },
+   {
+    "index": 110,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 43.06111121380452,
+    "vertical_speed": 1.058589718694645,
+    "lateral_speed": 0.3986983107720454,
+    "tilt": 0.019653789311900108,
+    "angular_rate": 0.0072292873983592605
+   },
+   {
+    "index": 113,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 18.890928199341513,
+    "vertical_speed": 1.4367296574101647,
+    "lateral_speed": 0.495077865207755,
+    "tilt": 0.006234963624564386,
+    "angular_rate": 0.002673117910436932
+   },
+   {
+    "index": 114,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.996243489484163,
+    "vertical_speed": 0.6674297519461094,
+    "lateral_speed": 0.755065433314028,
+    "tilt": 0.0034410919356610624,
+    "angular_rate": 0.0025747939578260304
+   },
+   {
+    "index": 115,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.577626120707357,
+    "vertical_speed": 1.1459271581489887,
+    "lateral_speed": 0.24836985770516018,
+    "tilt": 0.011008139592753945,
+    "angular_rate": 0.0011678626943594389
+   },
+   {
+    "index": 116,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 23.631827607885125,
+    "vertical_speed": 1.075238224640836,
+    "lateral_speed": 0.04648962473341029,
+    "tilt": 0.022933182741447452,
+    "angular_rate": 0.006777254711714747
+   },
+   {
+    "index": 117,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 13.585339546625509,
+    "vertical_speed": 1.919276960014949,
+    "lateral_speed": 0.6019666293372637,
+    "tilt": 0.0024939379384571517,
+    "angular_rate": 0.015681961161120677
+   },
+   {
+    "index": 118,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 26.003271173840016,
+    "vertical_speed": 1.0192130820410645,
+    "lateral_speed": 0.5627707227305215,
+    "tilt": 0.06865878360578846,
+    "angular_rate": 0.001818787982495248
+   },
+   {
+    "index": 119,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 60.8232521139037,
+    "vertical_speed": 1.0972911338058973,
+    "lateral_speed": 0.16795460313603042,
+    "tilt": 0.031100837631617282,
+    "angular_rate": 0.005763604089603867
+   },
+   {
+    "index": 121,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.669052720404707,
+    "vertical_speed": 0.5875004843864776,
+    "lateral_speed": 0.32934350870869755,
+    "tilt": 0.009298904420378624,
+    "angular_rate": 0.004421472401603706
+   },
+   {
+    "index": 122,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.888249347844523,
+    "vertical_speed": 1.1085438678595374,
+    "lateral_speed": 0.805807375103829,
+    "tilt": 0.03177421148305514,
+    "angular_rate": 0.00281780320102207
+   },
+   {
+    "index": 123,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.606517555567454,
+    "vertical_speed": 0.7213638745751046,
+    "lateral_speed": 0.3343016473296507,
+    "tilt": 0.02061897401117858,
+    "angular_rate": 0.0008229210603020508
+   },
+   {
+    "index": 124,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 16.09878477378321,
+    "vertical_speed": 1.1913793847518543,
+    "lateral_speed": 0.5616999571679095,
+    "tilt": 0.006110654177227429,
+    "angular_rate": 0.005218877331332861
+   },
+   {
+    "index": 126,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.324287219567406,
+    "vertical_speed": 1.0994799592112539,
+    "lateral_speed": 0.32164700896489407,
+    "tilt": 0.005995564598969846,
+    "angular_rate": 0.004226512668688711
+   },
+   {
+    "index": 127,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 21.628445885570795,
+    "vertical_speed": 13.049010204808209,
+    "lateral_speed": 0.6179009171435312,
+    "tilt": 0.06448202625076413,
+    "angular_rate": 0.06843544937364607
+   },
+   {
+    "index": 128,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.200098357033579,
+    "vertical_speed": 1.0678065992356796,
+    "lateral_speed": 0.7421806983681701,
+    "tilt": 0.008395927667124293,
+    "angular_rate": 0.004186455868603552
+   },
+   {
+    "index": 129,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.166480828243502,
+    "vertical_speed": 0.8218498532746267,
+    "lateral_speed": 0.6092513258114896,
+    "tilt": 0.0026138998246438196,
+    "angular_rate": 0.007910760736919356
+   },
+   {
+    "index": 130,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 33.745019734606686,
+    "vertical_speed": 10.599740219057528,
+    "lateral_speed": 0.2871333013886874,
+    "tilt": 0.08583712028082119,
+    "angular_rate": 0.12023487724235127
+   },
+   {
+    "index": 132,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 23.68796537520692,
+    "vertical_speed": 1.0383963691979299,
+    "lateral_speed": 0.5983310401460561,
+    "tilt": 0.017859873250745416,
+    "angular_rate": 0.003699345573146972
+   },
+   {
+    "index": 135,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.144887858898073,
+    "vertical_speed": 1.1251575509338556,
+    "lateral_speed": 0.3349709834542059,
+    "tilt": 0.015421705519547895,
+    "angular_rate": 0.002158989234340809
+   },
+   {
+    "index": 137,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 40.83661397085463,
+    "vertical_speed": 1.1784238662956064,
+    "lateral_speed": 0.49172671219244196,
+    "tilt": 0.05950902702182797,
+    "angular_rate": 0.006043947869299223
+   },
+   {
+    "index": 139,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 26.227431871461235,
+    "vertical_speed": 0.9076457290570739,
+    "lateral_speed": 0.2932640228759252,
+    "tilt": 0.036915896942930806,
+    "angular_rate": 0.008586913643737431
+   },
+   {
+    "index": 141,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 42.30895705280911,
+    "vertical_speed": 1.1473946781394528,
+    "lateral_speed": 0.1975147779909598,
+    "tilt": 0.0351641308268897,
+    "angular_rate": 0.0011469916539745175
+   },
+   {
+    "index": 142,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 117.78122090953049,
+    "vertical_speed": 1.3257937765921217,
+    "lateral_speed": 0.5244874698945783,
+    "tilt": 0.06257169289352359,
+    "angular_rate": 0.0033247605828924695
+   },
+   {
+    "index": 144,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 55.08994700550028,
+    "vertical_speed": 5.061084102859366,
+    "lateral_speed": 0.06018559377967187,
+    "tilt": 0.05575505198551496,
+    "angular_rate": 0.04576289888584618
+   },
+   {
+    "index": 146,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed",
+    "lateral_position": 22.914470441205452,
+    "vertical_speed": 9.295727862051063,
+    "lateral_speed": 1.0324261951340459,
+    "tilt": 0.03607886256342069,
+    "angular_rate": 0.06277339227042157
+   },
+   {
+    "index": 147,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.9170155740665535,
+    "vertical_speed": 0.6033829728245463,
+    "lateral_speed": 0.4238364529921762,
+    "tilt": 0.0067078782322984596,
+    "angular_rate": 0.002869059024711865
+   },
+   {
+    "index": 148,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 8.068273255145964,
+    "vertical_speed": 4.119754597575803,
+    "lateral_speed": 0.8563708153778671,
+    "tilt": 0.020108011962622907,
+    "angular_rate": 0.09312919929654902
+   },
+   {
+    "index": 150,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 36.76861258198022,
+    "vertical_speed": 1.227251016815652,
+    "lateral_speed": 0.35517438384196076,
+    "tilt": 0.04311600945728485,
+    "angular_rate": 0.004830531469510172
+   },
+   {
+    "index": 151,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 16.884709230167566,
+    "vertical_speed": 1.172727571995146,
+    "lateral_speed": 0.5021604764084228,
+    "tilt": 0.0035404061589174762,
+    "angular_rate": 0.0034452603221099506
+   },
+   {
+    "index": 153,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed",
+    "lateral_position": 31.381460075716802,
+    "vertical_speed": 3.5824964624597984,
+    "lateral_speed": 1.1708583205836764,
+    "tilt": 0.017984428786009674,
+    "angular_rate": 0.06754392733378384
+   },
+   {
+    "index": 154,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 20.074483332058744,
+    "vertical_speed": 1.0477744238957674,
+    "lateral_speed": 0.2748804997376426,
+    "tilt": 0.030087899645252058,
+    "angular_rate": 0.0021700188493739246
+   },
+   {
+    "index": 157,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 17.75403512391225,
+    "vertical_speed": 1.1383655305074196,
+    "lateral_speed": 0.3880059720853752,
+    "tilt": 0.010484605355181038,
+    "angular_rate": 0.004443813013361675
+   },
+   {
+    "index": 158,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.76174462994702,
+    "vertical_speed": 1.1480147174488378,
+    "lateral_speed": 0.810942455994761,
+    "tilt": 0.011228459023601919,
+    "angular_rate": 0.003790280995072629
+   },
+   {
+    "index": 161,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 34.201229294683074,
+    "vertical_speed": 1.2390960503552417,
+    "lateral_speed": 0.2692893680074102,
+    "tilt": 0.0618783406921977,
+    "angular_rate": 0.016514035769341975
+   },
+   {
+    "index": 162,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 30.296459519099848,
+    "vertical_speed": 1.347422111686867,
+    "lateral_speed": 0.7385746719937426,
+    "tilt": 0.003913760165079081,
+    "angular_rate": 0.0019241708077413489
+   },
+   {
+    "index": 163,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.526077908571471,
+    "vertical_speed": 1.3333249483936345,
+    "lateral_speed": 0.7155340602837666,
+    "tilt": 0.004445365255209923,
+    "angular_rate": 0.004810538086653526
+   },
+   {
+    "index": 164,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 23.267725655040376,
+    "vertical_speed": 1.1429689641243754,
+    "lateral_speed": 0.13580930069201136,
+    "tilt": 0.035977769291141985,
+    "angular_rate": 0.004554344294317753
+   },
+   {
+    "index": 165,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.712896432792366,
+    "vertical_speed": 1.2854675408715515,
+    "lateral_speed": 0.33499044290340246,
+    "tilt": 0.014412790028957933,
+    "angular_rate": 0.005145142879519617
+   },
+   {
+    "index": 167,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 26.65872553187225,
+    "vertical_speed": 1.277984728875974,
+    "lateral_speed": 0.1951139346121327,
+    "tilt": 0.013412014003029563,
+    "angular_rate": 0.0028510834341043375
+   },
+   {
+    "index": 169,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 22.08639508307924,
+    "vertical_speed": 1.2980093350423096,
+    "lateral_speed": 0.3722594883154725,
+    "tilt": 0.044483554442316976,
+    "angular_rate": 0.004776789517955282
+   },
+   {
+    "index": 170,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 28.022348997871692,
+    "vertical_speed": 5.5970655591862934,
+    "lateral_speed": 0.18929330843152214,
+    "tilt": 0.020515572339612993,
+    "angular_rate": 0.10047438020067385
+   },
+   {
+    "index": 174,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 16.382464440826784,
+    "vertical_speed": 4.476840846286808,
+    "lateral_speed": 0.3644864811488907,
+    "tilt": 0.03570929849013136,
+    "angular_rate": 0.03568131407447951
+   },
+   {
+    "index": 175,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.360010777401849,
+    "vertical_speed": 1.3006995095961211,
+    "lateral_speed": 0.432588364781452,
+    "tilt": 0.006563086185088487,
+    "angular_rate": 0.00864634354585797
+   },
+   {
+    "index": 176,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 66.77073754762793,
+    "vertical_speed": 1.1240300925210023,
+    "lateral_speed": 0.7235611926597044,
+    "tilt": 0.0682601061757382,
+    "angular_rate": 0.006560899688120482
+   },
+   {
+    "index": 177,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 101.60323236128123,
+    "vertical_speed": 5.144989999680377,
+    "lateral_speed": 0.7698064319300073,
+    "tilt": 0.06721437265915213,
+    "angular_rate": 0.04550886408487723
+   },
+   {
+    "index": 178,
+    "outcome": "landed",
+    "violations": "vertical_speed,angular_rate",
+    "lateral_position": 2.6827373448514744,
+    "vertical_speed": 4.300778708091009,
+    "lateral_speed": 0.5372977093055443,
+    "tilt": 0.016010462354070634,
+    "angular_rate": 0.09737806554358916
+   },
+   {
+    "index": 179,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 40.55541882651318,
+    "vertical_speed": 1.3226044622208715,
+    "lateral_speed": 0.40606815741492563,
+    "tilt": 0.046242957453920784,
+    "angular_rate": 0.0027222997302635363
+   },
+   {
+    "index": 180,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 25.73608753978311,
+    "vertical_speed": 6.872541294399781,
+    "lateral_speed": 0.8135780613730803,
+    "tilt": 0.05001000183231538,
+    "angular_rate": 0.12223358889669425
+   },
+   {
+    "index": 181,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 25.14499170382998,
+    "vertical_speed": 1.1744266548973508,
+    "lateral_speed": 0.46818238282496466,
+    "tilt": 0.014220941726778104,
+    "angular_rate": 0.0025507377341629518
+   },
+   {
+    "index": 182,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 33.64648734687083,
+    "vertical_speed": 1.0982252997690993,
+    "lateral_speed": 0.4978526296954697,
+    "tilt": 0.03157269791455984,
+    "angular_rate": 0.007783914814064816
+   },
+   {
+    "index": 184,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.9455456823735195,
+    "vertical_speed": 1.1946128684121975,
+    "lateral_speed": 0.5069741132457316,
+    "tilt": 0.023237742477314704,
+    "angular_rate": 0.003731314016659057
+   },
+   {
+    "index": 186,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 38.48477599136037,
+    "vertical_speed": 1.0757697104848198,
+    "lateral_speed": 0.18501640360478896,
+    "tilt": 0.02620303705924039,
+    "angular_rate": 0.0016327161756796715
+   },
+   {
+    "index": 188,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 27.972507957862614,
+    "vertical_speed": 1.2361896159182082,
+    "lateral_speed": 0.5008459580001587,
+    "tilt": 0.026008259333568328,
+    "angular_rate": 0.004232280126427922
+   },
+   {
+    "index": 189,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 19.135481932338823,
+    "vertical_speed": 0.9983912615758609,
+    "lateral_speed": 0.34559996335031784,
+    "tilt": 0.018964307310287618,
+    "angular_rate": 0.004512716747352046
+   },
+   {
+    "index": 191,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 18.98654920924864,
+    "vertical_speed": 1.2365616227093712,
+    "lateral_speed": 0.27240658430810233,
+    "tilt": 0.023604023276660162,
+    "angular_rate": 0.003281993415384828
+   },
+   {
+    "index": 192,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 14.949542716729004,
+    "vertical_speed": 0.8184964863795832,
+    "lateral_speed": 0.9672313299280851,
+    "tilt": 0.005418746396400453,
+    "angular_rate": 0.003746633039138617
+   },
+   {
+    "index": 194,
+    "outcome": "landed",
+    "violations": "lateral_position,tilt",
+    "lateral_position": 116.54801391577708,
+    "vertical_speed": 1.2190755849242374,
+    "lateral_speed": 0.7048853140813035,
+    "tilt": 0.09670492550540703,
+    "angular_rate": 0.024753835584937354
+   },
+   {
+    "index": 195,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,tilt,angular_rate",
+    "lateral_position": 25.541985602598153,
+    "vertical_speed": 13.538939745842725,
+    "lateral_speed": 0.8713815800816771,
+    "tilt": 0.20041521531498221,
+    "angular_rate": 0.16633179759005545
+   },
+   {
+    "index": 196,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.2617441829302045,
+    "vertical_speed": 1.2989354371562762,
+    "lateral_speed": 0.1732038745842348,
+    "tilt": 0.014119309796346733,
+    "angular_rate": 0.005316150668039667
+   },
+   {
+    "index": 197,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.113274039564232,
+    "vertical_speed": 1.3053936425128134,
+    "lateral_speed": 0.1276248103462619,
+    "tilt": 0.015763673336739836,
+    "angular_rate": 0.001801089632863351
+   },
+   {
+    "index": 199,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 15.216917773819288,
+    "vertical_speed": 1.0735350031688873,
+    "lateral_speed": 0.5837483987316906,
+    "tilt": 0.027003037849659677,
+    "angular_rate": 0.005638426782170251
+   },
+   {
+    "index": 200,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed,angular_rate",
+    "lateral_position": 19.946703881852557,
+    "vertical_speed": 7.074123319912008,
+    "lateral_speed": 1.2095885316480186,
+    "tilt": 0.044660074860570484,
+    "angular_rate": 0.09246832704948181
+   },
+   {
+    "index": 201,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 21.554878864710805,
+    "vertical_speed": 3.275521136142438,
+    "lateral_speed": 0.5739597276631464,
+    "tilt": 0.019799230228353743,
+    "angular_rate": 0.07853152020420237
+   },
+   {
+    "index": 203,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 14.475125823775352,
+    "vertical_speed": 1.4775844774979117,
+    "lateral_speed": 0.3887467279238918,
+    "tilt": 0.01400548896881587,
+    "angular_rate": 0.0025030607473429884
+   },
+   {
+    "index": 204,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 25.567447905674783,
+    "vertical_speed": 1.3583910505091747,
+    "lateral_speed": 0.22081882065486974,
+    "tilt": 0.044866678989570426,
+    "angular_rate": 0.0038152778977607995
+   },
+   {
+    "index": 205,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.5785790427689195,
+    "vertical_speed": 1.4024421336232034,
+    "lateral_speed": 0.9829023827419447,
+    "tilt": 0.007165835887118129,
+    "angular_rate": 0.0023292838228462496
+   },
+   {
+    "index": 207,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed,angular_rate",
+    "lateral_position": 24.627456239303093,
+    "vertical_speed": 8.501270708688269,
+    "lateral_speed": 1.0435483435736892,
+    "tilt": 0.06937364244578019,
+    "angular_rate": 0.1088031810732809
+   },
+   {
+    "index": 209,
+    "outcome": "no_touchdown",
+    "violations": "no_touchdown",
+    "lateral_position": 175.86015503298322,
+    "vertical_speed": 1.301201472045973,
+    "lateral_speed": 0.2526166046668078,
+    "tilt": 0.034482165642374774,
+    "angular_rate": 0.0025915436508501363
+   },
+   {
+    "index": 210,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.460022846174532,
+    "vertical_speed": 1.1280224475328464,
+    "lateral_speed": 0.3558203327571584,
+    "tilt": 0.008820715890663694,
+    "angular_rate": 0.0023481437184573162
+   },
+   {
+    "index": 212,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 20.107581302233843,
+    "vertical_speed": 1.024191955255434,
+    "lateral_speed": 0.5179302149981184,
+    "tilt": 0.03602524869714976,
+    "angular_rate": 0.005977215891472833
+   },
+   {
+    "index": 214,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 5.676169666369572,
+    "vertical_speed": 5.475531120637675,
+    "lateral_speed": 0.4332397930736008,
+    "tilt": 0.02686033199802997,
+    "angular_rate": 0.050466349604933534
+   },
+   {
+    "index": 215,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 27.44274954976765,
+    "vertical_speed": 1.086109984032191,
+    "lateral_speed": 0.35270595811627065,
+    "tilt": 0.013075686135349946,
+    "angular_rate": 0.009803638043256511
+   },
+   {
+    "index": 220,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 21.633631323626222,
+    "vertical_speed": 4.472036365665403,
+    "lateral_speed": 0.3997389494373325,
+    "tilt": 0.024465072052192803,
+    "angular_rate": 0.056575866366786506
+   },
+   {
+    "index": 221,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,tilt,angular_rate",
+    "lateral_position": 12.7802300063132,
+    "vertical_speed": 9.775330982909484,
+    "lateral_speed": 0.4829763290275326,
+    "tilt": 0.10767512036257722,
+    "angular_rate": 0.14285072445783117
+   },
+   {
+    "index": 222,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 39.075571984182695,
+    "vertical_speed": 7.7345009797308695,
+    "lateral_speed": 0.26919056633039024,
+    "tilt": 0.02682063023691806,
+    "angular_rate": 0.06261020831635428
+   },
+   {
+    "index": 223,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.687435690257571,
+    "vertical_speed": 0.828264365958187,
+    "lateral_speed": 0.5448845410520621,
+    "tilt": 0.0021556228764171015,
+    "angular_rate": 0.006054330278852836
+   },
+   {
+    "index": 224,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.244151786108698,
+    "vertical_speed": 1.2453811300834976,
+    "lateral_speed": 0.419123627470401,
+    "tilt": 0.021964663462660187,
+    "angular_rate": 0.005927256916891524
+   },
+   {
+    "index": 225,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.822424441518086,
+    "vertical_speed": 0.1660348646536961,
+    "lateral_speed": 0.48636109545241707,
+    "tilt": 0.012216465545684065,
+    "angular_rate": 0.01284363385847119
+   },
+   {
+    "index": 226,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 35.968880418675774,
+    "vertical_speed": 1.1498360772350318,
+    "lateral_speed": 0.6458300726486305,
+    "tilt": 0.049391759421610344,
+    "angular_rate": 0.00816179698364612
+   },
+   {
+    "index": 228,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,tilt,angular_rate",
+    "lateral_position": 21.618845939773518,
+    "vertical_speed": 10.813622183870857,
+    "lateral_speed": 0.4891784277285724,
+    "tilt": 0.09179183897272282,
+    "angular_rate": 0.12372043222212785
+   },
+   {
+    "index": 230,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,tilt,angular_rate",
+    "lateral_position": 25.646797796655946,
+    "vertical_speed": 12.196566754147122,
+    "lateral_speed": 0.3272949318922708,
+    "tilt": 0.1265550768503051,
+    "angular_rate": 0.11665019114409748
+   },
+   {
+    "index": 233,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.451450111153412,
+    "vertical_speed": 1.1848539365306512,
+    "lateral_speed": 0.4575822775084458,
+    "tilt": 0.008836423631390734,
+    "angular_rate": 0.0033367150145348938
+   },
+   {
+    "index": 234,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 53.07294376142234,
+    "vertical_speed": 1.3045680821531285,
+    "lateral_speed": 0.40245031761368344,
+    "tilt": 0.022398550157415542,
+    "angular_rate": 0.004587011812587053
+   },
+   {
+    "index": 235,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 9.627141644436225,
+    "vertical_speed": 7.273304273188021,
+    "lateral_speed": 0.631723863139086,
+    "tilt": 0.05093127110154827,
+    "angular_rate": 0.1475867462203891
+   },
+   {
+    "index": 236,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 20.31853833208787,
+    "vertical_speed": 0.930560138239814,
+    "lateral_speed": 0.3371683588588826,
+    "tilt": 0.015024166336424153,
+    "angular_rate": 0.005807478317385605
+   },
+   {
+    "index": 240,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 27.6853107346846,
+    "vertical_speed": 1.2375608998994223,
+    "lateral_speed": 0.20625208661607317,
+    "tilt": 0.02897177497792767,
+    "angular_rate": 0.00502535677508518
+   },
+   {
+    "index": 241,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 49.9400587295452,
+    "vertical_speed": 1.0163623584479318,
+    "lateral_speed": 0.4550229770714906,
+    "tilt": 0.05122128827162276,
+    "angular_rate": 0.0013366918814062517
+   },
+   {
+    "index": 242,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,angular_rate",
+    "lateral_position": 6.660311699901842,
+    "vertical_speed": 4.052975224622572,
+    "lateral_speed": 0.2982065498280239,
+    "tilt": 0.0362312909793633,
+    "angular_rate": 0.0894602038150463
+   },
+   {
+    "index": 243,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 20.522808977087276,
+    "vertical_speed": 2.7848497451771568,
+    "lateral_speed": 0.8011515261960301,
+    "tilt": 0.02409548553763289,
+    "angular_rate": 0.0578538481427419
+   },
+   {
+    "index": 244,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 20.122855189533855,
+    "vertical_speed": 7.219740037578752,
+    "lateral_speed": 0.6814168215991078,
+    "tilt": 0.026344157524379973,
+    "angular_rate": 0.06830071314424722
+   },
+   {
+    "index": 246,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 38.2496585307505,
+    "vertical_speed": 1.091117267633944,
+    "lateral_speed": 0.3444705499240201,
+    "tilt": 0.02716263446033378,
+    "angular_rate": 0.011696900967010024
+   },
+   {
+    "index": 247,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 33.59566873833136,
+    "vertical_speed": 1.3339606360866314,
+    "lateral_speed": 0.16229285328998733,
+    "tilt": 0.024746262302244727,
+    "angular_rate": 0.005737971242614529
+   },
+   {
+    "index": 248,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 40.89917402211574,
+    "vertical_speed": 10.176365398675248,
+    "lateral_speed": 0.13646990799556316,
+    "tilt": 0.0758112102596347,
+    "angular_rate": 0.07491092722228142
+   },
+   {
+    "index": 249,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.251104530231844,
+    "vertical_speed": 1.1775239139657498,
+    "lateral_speed": 0.6398350624590843,
+    "tilt": 0.01427701770469206,
+    "angular_rate": 0.0026778953444231168
+   },
+   {
+    "index": 251,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 37.880272425435564,
+    "vertical_speed": 1.2004613654123812,
+    "lateral_speed": 0.22443547839806643,
+    "tilt": 0.0320891882155276,
+    "angular_rate": 0.006508156946001785
+   },
+   {
+    "index": 253,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,lateral_speed,angular_rate",
+    "lateral_position": 17.364305291405515,
+    "vertical_speed": 6.780255568862607,
+    "lateral_speed": 1.5758296842747608,
+    "tilt": 0.05169300723931793,
+    "angular_rate": 0.15592173685997962
+   },
+   {
+    "index": 259,
+    "outcome": "no_touchdown",
+    "violations": "no_touchdown",
+    "lateral_position": 190.79842137650058,
+    "vertical_speed": 1.2899983089000453,
+    "lateral_speed": 1.029613740079137,
+    "tilt": 0.06153583454361011,
+    "angular_rate": 0.008891075509874453
+   },
+   {
+    "index": 260,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.795845992700173,
+    "vertical_speed": 1.1615957089914066,
+    "lateral_speed": 0.43084260523841905,
+    "tilt": 0.010693245560723465,
+    "angular_rate": 0.005683244501642587
+   },
+   {
+    "index": 261,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 43.86897170952327,
+    "vertical_speed": 1.3742256002430595,
+    "lateral_speed": 0.4629499357992598,
+    "tilt": 0.016647194245780088,
+    "angular_rate": 0.002956637451434939
+   },
+   {
+    "index": 263,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 37.496037554829286,
+    "vertical_speed": 1.1344126983008744,
+    "lateral_speed": 0.17065227673961286,
+    "tilt": 0.03292109482895353,
+    "angular_rate": 0.004979857224382683
+   },
+   {
+    "index": 265,
+    "outcome": "no_touchdown",
+    "violations": "no_touchdown",
+    "lateral_position": 108.41758918368015,
+    "vertical_speed": 1.0474064651992412,
+    "lateral_speed": 0.5107002405197426,
+    "tilt": 0.05020057164741179,
+    "angular_rate": 0.000993216300508806
+   },
+   {
+    "index": 266,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 12.984516730111414,
+    "vertical_speed": 5.262563739687879,
+    "lateral_speed": 0.7668356706201606,
+    "tilt": 0.011675827828115994,
+    "angular_rate": 0.04806243000636353
+   },
+   {
+    "index": 267,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 15.384194312662762,
+    "vertical_speed": 0.9307172727466919,
+    "lateral_speed": 0.18758717921665208,
+    "tilt": 0.015815834112597627,
+    "angular_rate": 0.000827995738388502
+   },
+   {
+    "index": 268,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 57.3388704473848,
+    "vertical_speed": 1.2272591704154618,
+    "lateral_speed": 0.16496056655832336,
+    "tilt": 0.04605916944201171,
+    "angular_rate": 0.008112594548210417
+   },
+   {
+    "index": 269,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.110861967632281,
+    "vertical_speed": 1.8166688827620718,
+    "lateral_speed": 0.3628078059452261,
+    "tilt": 0.011529138843731562,
+    "angular_rate": 0.011352089067087836
+   },
+   {
+    "index": 270,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 21.802104926943997,
+    "vertical_speed": 0.9947790821409033,
+    "lateral_speed": 0.20559863101404738,
+    "tilt": 0.017748135482131878,
+    "angular_rate": 0.0032180181149249706
+   },
+   {
+    "index": 271,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 20.813112661613694,
+    "vertical_speed": 1.006505674196691,
+    "lateral_speed": 0.2566036062179753,
+    "tilt": 0.034439557259594376,
+    "angular_rate": 0.0026869757368079704
+   },
+   {
+    "index": 272,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 23.152701697171295,
+    "vertical_speed": 1.1658152270732816,
+    "lateral_speed": 0.07584848187577575,
+    "tilt": 0.022016546260666608,
+    "angular_rate": 0.0023428108695484236
+   },
+   {
+    "index": 273,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 40.6740554290882,
+    "vertical_speed": 7.972366702710746,
+    "lateral_speed": 0.21831864399913647,
+    "tilt": 0.049741127564364385,
+    "angular_rate": 0.08062953658211883
+   },
+   {
+    "index": 275,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 25.18575937153671,
+    "vertical_speed": 1.3630938481636987,
+    "lateral_speed": 0.18767211066349196,
+    "tilt": 0.016583070758206028,
+    "angular_rate": 0.0024614640063487935
+   },
+   {
+    "index": 276,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 47.56799115035005,
+    "vertical_speed": 3.9504752026737973,
+    "lateral_speed": 0.36697649464324844,
+    "tilt": 0.022005026497760274,
+    "angular_rate": 0.02775298299318621
+   },
+   {
+    "index": 277,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.084698096905852,
+    "vertical_speed": 1.0869766364876798,
+    "lateral_speed": 0.6986802493028088,
+    "tilt": 0.005823940503960209,
+    "angular_rate": 0.0029267574002648815
+   },
+   {
+    "index": 278,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 23.83047961685992,
+    "vertical_speed": 1.3722678405661193,
+    "lateral_speed": 0.4673236764083629,
+    "tilt": 0.018706647480748476,
+    "angular_rate": 0.0019605730007575864
+   },
+   {
+    "index": 279,
+    "outcome": "landed",
+    "violations": "lateral_position,lateral_speed",
+    "lateral_position": 55.49036958706804,
+    "vertical_speed": 1.0649682146644397,
+    "lateral_speed": 1.494731147511743,
+    "tilt": 0.0794808355942634,
+    "angular_rate": 0.017472242429001115
+   },
+   {
+    "index": 280,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 24.197779848778012,
+    "vertical_speed": 0.846897614362677,
+    "lateral_speed": 0.18795920026384064,
+    "tilt": 0.029344106455922617,
+    "angular_rate": 0.0015003297884036483
+   },
+   {
+    "index": 283,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 10.953985326708795,
+    "vertical_speed": 1.1833605895766883,
+    "lateral_speed": 0.15010788769113934,
+    "tilt": 0.029497393471130447,
+    "angular_rate": 0.004952690672059427
+   },
+   {
+    "index": 284,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 14.611734766693433,
+    "vertical_speed": 1.1624047607900663,
+    "lateral_speed": 0.6464062121939789,
+    "tilt": 0.011735932218792723,
+    "angular_rate": 0.0008204241054486771
+   },
+   {
+    "index": 285,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 12.582662130275784,
+    "vertical_speed": 1.1706657412893453,
+    "lateral_speed": 0.47205590014977705,
+    "tilt": 0.013882408462091931,
+    "angular_rate": 0.0036631103518236147
+   },
+   {
+    "index": 286,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 19.976597196916316,
+    "vertical_speed": 1.0869971566298,
+    "lateral_speed": 0.13912722249100967,
+    "tilt": 0.0420150308125319,
+    "angular_rate": 0.008638675864068704
+   },
+   {
+    "index": 289,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed,tilt,angular_rate",
+    "lateral_position": 9.091167261675112,
+    "vertical_speed": 10.439733753545053,
+    "lateral_speed": 0.8081593803800091,
+    "tilt": 0.14826601377584028,
+    "angular_rate": 0.18326973983736966
+   },
+   {
+    "index": 291,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.977070792853033,
+    "vertical_speed": 1.2249675205214645,
+    "lateral_speed": 0.4656573128956419,
+    "tilt": 0.01347526569387613,
+    "angular_rate": 0.0050141710455491335
+   },
+   {
+    "index": 292,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 21.143797949902936,
+    "vertical_speed": 0.533792413299851,
+    "lateral_speed": 0.1969640787066901,
+    "tilt": 0.004747174995656486,
+    "angular_rate": 0.009202405593845615
+   },
+   {
+    "index": 293,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.255757427477091,
+    "vertical_speed": 1.1030200447542162,
+    "lateral_speed": 0.5535079161431755,
+    "tilt": 0.0018436342854917572,
+    "angular_rate": 0.004858019319991767
+   },
+   {
+    "index": 296,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.462133834924511,
+    "vertical_speed": 1.3326018713894017,
+    "lateral_speed": 0.6549443006760437,
+    "tilt": 0.006648367221579916,
+    "angular_rate": 0.0023114892504423066
+   },
+   {
+    "index": 297,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 36.403826782700605,
+    "vertical_speed": 0.9929219957772383,
+    "lateral_speed": 0.5097911494426545,
+    "tilt": 0.04470196747441232,
+    "angular_rate": 0.003826079715742753
+   },
+   {
+    "index": 298,
+    "outcome": "landed",
+    "violations": "lateral_position,vertical_speed",
+    "lateral_position": 8.963411224143774,
+    "vertical_speed": 6.005381698782411,
+    "lateral_speed": 0.941728899368897,
+    "tilt": 0.026544705070485473,
+    "angular_rate": 0.06592679815532239
+   }
+  ]
+ },
+ {
+  "runs": 300,
+  "successes": 275,
+  "success_rate": 0.9166666666666666,
+  "success_rate_ci95": [
+   0.8798776190248736,
+   0.94291952264368
+  ],
+  "outcomes": {
+   "landed": 300
+  },
+  "violations": {
+   "lateral_position": 25,
+   "lateral_speed": 3
+  },
+  "cep50_m": 1.7419305078991647,
+  "cep95_m": 6.766599216028248,
+  "miss_max_m": 12.081996543164815,
+  "fuel_used_mean_kg": 5124.129362884855,
+  "fuel_plan_mean_kg": 4758.834744929801,
+  "fuel_excess_mean_kg": 365.29461795505495,
+  "fuel_excess_p95_kg": 615.7790884497348,
+  "solves_total": 3019,
+  "solves_failed": 49,
+  "solve_wall_ms": {
+   "p50": 181.62124999798834,
+   "p95": 395.1059252995037,
+   "p99": 508.6866360585566,
+   "max": 781.184082999971
+  },
+  "resolve_wall_ms": {
+   "p50": 175.911874997837,
+   "p95": 323.8757295010146,
+   "p99": 382.82540187916317,
+   "max": 419.4309999984398
+  },
+  "resolves_over_budget": 0,
+  "limits": {
+   "lateral_position": 5.0,
+   "vertical_speed": 2.5,
+   "lateral_speed": 1.0,
+   "tilt": 0.08726646259971647,
+   "angular_rate": 0.08726646259971647
+  },
+  "lateral_position": {
+   "mean": 2.2388484905000055,
+   "p50": 1.7419305078991647,
+   "p99": 9.33122226863581,
+   "max": 12.081996543164815
+  },
+  "vertical_speed": {
+   "mean": 1.2892977548131765,
+   "p50": 1.2409322181207987,
+   "p99": 2.0666716362298363,
+   "max": 2.2985939104639788
+  },
+  "lateral_speed": {
+   "mean": 0.20079306984844664,
+   "p50": 0.14406430862524267,
+   "p99": 0.98748867093859,
+   "max": 1.4708205986549754
+  },
+  "tilt": {
+   "mean": 0.01900212377818117,
+   "p50": 0.013231994303404267,
+   "p99": 0.07333657768096113,
+   "max": 0.07966662740788112
+  },
+  "angular_rate": {
+   "mean": 0.0073796459782773235,
+   "p50": 0.005618024089339159,
+   "p99": 0.032817160487064595,
+   "max": 0.08077380769285462
+  },
+  "max_tilt": {
+   "mean": 0.3720780636182808,
+   "p50": 0.3648589856268324,
+   "p99": 0.5351269414341152,
+   "max": 0.5492088791355739
+  },
+  "max_rate": {
+   "mean": 0.22159122624629826,
+   "p50": 0.2184512253981153,
+   "p99": 0.3344067981307923,
+   "max": 0.3847268372090807
+  },
+  "max_position_error": {
+   "mean": 16.11255736578157,
+   "p50": 15.621561463107195,
+   "p99": 31.241936886666856,
+   "max": 38.217937444683166
+  },
+  "scale": 3.0,
+  "mode": "reguide",
+  "failure_drivers": [
+   [
+    "wind_x",
+    1.2961704061282115
+   ],
+   [
+    "wind_y",
+    1.1181605542598638
+   ],
+   [
+    "cda_normal",
+    0.7153876776915363
+   ],
+   [
+    "cg_z",
+    0.672761175075744
+   ],
+   [
+    "vel_z",
+    0.6057494670801908
+   ],
+   [
+    "density",
+    0.5270643636771767
+   ],
+   [
+    "pos_z",
+    0.5041538734319165
+   ],
+   [
+    "inertia_y",
+    0.47575341650801223
+   ],
+   [
+    "mass",
+    0.46971514652806096
+   ],
+   [
+    "nav_att_x",
+    0.41742732737203814
+   ]
+  ],
+  "failures": [
+   {
+    "index": 2,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.226147481199786,
+    "vertical_speed": 1.2832175436992233,
+    "lateral_speed": 0.6278194448183244,
+    "tilt": 0.07029751090166389,
+    "angular_rate": 0.017507622189277528
+   },
+   {
+    "index": 3,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.968358494107547,
+    "vertical_speed": 1.2089847638081952,
+    "lateral_speed": 0.21763844543253968,
+    "tilt": 0.042230922519091975,
+    "angular_rate": 0.005893041716926672
+   },
+   {
+    "index": 12,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 11.561199702730349,
+    "vertical_speed": 0.7447104191140264,
+    "lateral_speed": 0.8242651222805564,
+    "tilt": 0.0706260374562973,
+    "angular_rate": 0.02318256279724892
+   },
+   {
+    "index": 34,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.887324052790708,
+    "vertical_speed": 1.446984938727493,
+    "lateral_speed": 0.8368513204958862,
+    "tilt": 0.0761423476724865,
+    "angular_rate": 0.01080033548833034
+   },
+   {
+    "index": 98,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.788966923450166,
+    "vertical_speed": 0.8478577612833347,
+    "lateral_speed": 0.986671412579406,
+    "tilt": 0.07348337056459268,
+    "angular_rate": 0.03281677518327465
+   },
+   {
+    "index": 99,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.3161068228075985,
+    "vertical_speed": 0.7624910624306923,
+    "lateral_speed": 0.5426123294146052,
+    "tilt": 0.03681988116464358,
+    "angular_rate": 0.014689045796098477
+   },
+   {
+    "index": 108,
+    "outcome": "landed",
+    "violations": "lateral_position,lateral_speed",
+    "lateral_position": 9.330073978454564,
+    "vertical_speed": 0.8426746189814276,
+    "lateral_speed": 1.0683972484978854,
+    "tilt": 0.06184866403001919,
+    "angular_rate": 0.03285530556226883
+   },
+   {
+    "index": 119,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.069411727599577,
+    "vertical_speed": 0.9937268431844336,
+    "lateral_speed": 0.213744026313876,
+    "tilt": 0.032543882107298604,
+    "angular_rate": 0.005427055350987672
+   },
+   {
+    "index": 137,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.4493400412088695,
+    "vertical_speed": 1.283580158945808,
+    "lateral_speed": 0.5359020707504958,
+    "tilt": 0.06279715330138076,
+    "angular_rate": 0.0031672837714894647
+   },
+   {
+    "index": 142,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.627443387656925,
+    "vertical_speed": 1.0151401920858167,
+    "lateral_speed": 0.92765401883139,
+    "tilt": 0.06661991387042371,
+    "angular_rate": 0.02314817384695532
+   },
+   {
+    "index": 144,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.018705478055122,
+    "vertical_speed": 1.1187410582246227,
+    "lateral_speed": 0.13440666204921903,
+    "tilt": 0.0593673990917782,
+    "angular_rate": 0.005672597800052375
+   },
+   {
+    "index": 161,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.498467082323602,
+    "vertical_speed": 1.2068962663308533,
+    "lateral_speed": 0.751988973865008,
+    "tilt": 0.06925080017744241,
+    "angular_rate": 0.017699359276575025
+   },
+   {
+    "index": 176,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 9.166860732326704,
+    "vertical_speed": 0.8605248723533724,
+    "lateral_speed": 0.4448868365932696,
+    "tilt": 0.05279048325131062,
+    "angular_rate": 0.004921278858711974
+   },
+   {
+    "index": 177,
+    "outcome": "landed",
+    "violations": "lateral_position,lateral_speed",
+    "lateral_position": 9.44490299657938,
+    "vertical_speed": 1.2268814137261514,
+    "lateral_speed": 1.1855845994503496,
+    "tilt": 0.03698047980100654,
+    "angular_rate": 0.08077380769285462
+   },
+   {
+    "index": 194,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.085108787519511,
+    "vertical_speed": 0.8718551415915652,
+    "lateral_speed": 0.9313557337291123,
+    "tilt": 0.07333509492456082,
+    "angular_rate": 0.006765728201164972
+   },
+   {
+    "index": 209,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.123781438424541,
+    "vertical_speed": 0.7005614004556303,
+    "lateral_speed": 0.18894403441616547,
+    "tilt": 0.02220219658477873,
+    "angular_rate": 0.014214170664654337
+   },
+   {
+    "index": 222,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.332524471931015,
+    "vertical_speed": 0.8818217595574607,
+    "lateral_speed": 0.1906488702246803,
+    "tilt": 0.030437843083435466,
+    "angular_rate": 0.014994505907202178
+   },
+   {
+    "index": 226,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.755980306655651,
+    "vertical_speed": 1.2496623991436973,
+    "lateral_speed": 0.6519407921364473,
+    "tilt": 0.04603473450264852,
+    "angular_rate": 0.010167200880485044
+   },
+   {
+    "index": 241,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.20146407003886,
+    "vertical_speed": 1.191962097092284,
+    "lateral_speed": 0.42599603297407584,
+    "tilt": 0.045179440977399406,
+    "angular_rate": 0.0053221581680748305
+   },
+   {
+    "index": 248,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.321039020350263,
+    "vertical_speed": 1.207622921018027,
+    "lateral_speed": 0.43265278858622663,
+    "tilt": 0.03786228130424899,
+    "angular_rate": 0.007756765229418128
+   },
+   {
+    "index": 259,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 8.407325751547868,
+    "vertical_speed": 0.7886615566403564,
+    "lateral_speed": 0.9319655590742049,
+    "tilt": 0.05682975820035763,
+    "angular_rate": 0.00869694876857802
+   },
+   {
+    "index": 265,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 7.232504279632246,
+    "vertical_speed": 1.0507243087964027,
+    "lateral_speed": 0.4539771950498146,
+    "tilt": 0.05402805177930911,
+    "angular_rate": 0.006970293190018017
+   },
+   {
+    "index": 268,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 5.594801765197424,
+    "vertical_speed": 0.8932644900008764,
+    "lateral_speed": 0.7098834958951498,
+    "tilt": 0.05979782111687961,
+    "angular_rate": 0.023649714017845765
+   },
+   {
+    "index": 276,
+    "outcome": "landed",
+    "violations": "lateral_position",
+    "lateral_position": 6.061287033501129,
+    "vertical_speed": 0.9261790008076652,
+    "lateral_speed": 0.30838200656812464,
+    "tilt": 0.033168901739847684,
+    "angular_rate": 0.015629077778798513
+   },
+   {
+    "index": 279,
+    "outcome": "landed",
+    "violations": "lateral_position,lateral_speed",
+    "lateral_position": 12.081996543164815,
+    "vertical_speed": 0.9311694908624711,
+    "lateral_speed": 1.4708205986549754,
+    "tilt": 0.07966662740788112,
+    "angular_rate": 0.020446300571745922
+   }
+  ]
+ }
+]
