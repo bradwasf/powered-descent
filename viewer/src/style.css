@@ -85,8 +85,8 @@ body.capture #controls, body.capture #legend { display: none; }
   #legend { display: none; }
 }
 
-/* Phones (portrait) and short landscape screens: compact panels, a scrollable option row,
-   ~36px touch targets, safe-area insets, and an option to hide the info panels. */
+/* Phones (portrait) and short landscape screens: compact panels, ~36px touch targets,
+   safe-area insets, and an option to hide the stats panel. */
 @media (max-width: 640px), (max-height: 500px) {
   :root { --gap: 8px; --inset-l: max(var(--gap), env(safe-area-inset-left));
     --inset-r: max(var(--gap), env(safe-area-inset-right));
@@ -95,11 +95,12 @@ body.capture #controls, body.capture #legend { display: none; }
   .panel { border-radius: 9px; }
   #title { top: var(--inset-t); left: var(--inset-l); width: auto; padding: 8px 10px; }
   h1 { font-size: 13.5px; }
-  .sub, .note, #legend { display: none; }
+  .sub, .note, #legend, #rate-field > span { display: none; }
   #title .field { flex-direction: row; align-items: center; gap: 8px; margin-top: 7px; }
   #title .field select { flex: 1; min-width: 0; }
   .meta { margin-top: 6px; font-size: 11px; }
-  select, button { min-height: 36px; }
+  select, button { min-height: 36px; padding: 6px 8px; font-size: 12px; }
+  #panels { min-height: 30px; padding: 4px 9px; margin: -3px 0; color: var(--muted); }
 
   #hud { padding: 8px 10px; }
   #hud dl { grid-template-columns: repeat(3, 1fr); gap: 6px 10px; }
@@ -110,29 +111,44 @@ body.capture #controls, body.capture #legend { display: none; }
   #result { margin-top: 8px; padding-top: 6px; font-size: 11px; }
 
   #controls { left: var(--inset-l); right: var(--inset-r); bottom: var(--inset-b); padding: 7px 8px;
-    gap: 8px 10px; }
-  #play { width: 60px; }
-  #clock { width: 48px; }
-  .opts { display: flex; align-items: center; gap: 10px; flex: 1 1 100%; overflow-x: auto;
-    scrollbar-width: none; overscroll-behavior-x: contain;
-    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 20px), transparent);
-    mask-image: linear-gradient(90deg, #000 calc(100% - 20px), transparent); padding-right: 16px; }
-  .opts::-webkit-scrollbar { display: none; }
+    gap: 8px; }
+  #play { width: 58px; }
+  #clock { width: 44px; }
+  .opts { display: flex; align-items: center; gap: 8px; }
   .opts > * { flex: none; }
   .mobile-only { display: inline-block; }
-  body.panels-hidden #title, body.panels-hidden #hud { display: none; }
+  body.panels-hidden #hud { display: none; }
 }
 
+.top-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+
+/* Portrait phones: stack the panels above and below the scene instead of floating them
+   over it, so the 3D view is never covered. */
 @media (max-width: 640px) {
-  #title { right: var(--inset-r); }
-  #hud { top: auto; left: var(--inset-l); right: var(--inset-r); width: auto;
-    bottom: calc(var(--inset-b) + var(--bar-h, 96px) + 8px); }
+  body { display: flex; flex-direction: column; }
+  #title, #hud, #controls { position: static; flex: none; width: auto; border-radius: 0; border: 0;
+    background: #0f131b; backdrop-filter: none; -webkit-backdrop-filter: none; }
+  canvas#view { position: static; order: 1; flex: 1 1 0; min-height: 0; width: 100%; height: auto; }
+  #title { order: 0; border-bottom: 1px solid var(--line);
+    padding: max(8px, env(safe-area-inset-top)) var(--inset-r) 8px var(--inset-l); }
+  #hud { order: 2; border-top: 1px solid var(--line); padding: 8px var(--inset-r) 8px var(--inset-l); }
+  #controls { order: 3; flex-wrap: wrap; border-top: 1px solid var(--line);
+    padding: 7px var(--inset-r) max(7px, env(safe-area-inset-bottom)) var(--inset-l); }
+  #scrub { flex: 1 1 0; min-width: 0; }
+  .opts { flex: 1 1 100%; flex-wrap: wrap; justify-content: space-between; row-gap: 6px; }
+  .opts .group[aria-label="Camera"] { order: -1; }
+  #panels { order: 1; }
+  #touch-hint { top: auto; }
 }
 
 @media (max-height: 500px) and (min-width: 641px) {
   #title { max-width: calc(100% - 300px - var(--inset-l) - var(--inset-r)); }
-  #hud { top: var(--inset-t); right: var(--inset-r); width: 276px; }
+  #hud { top: var(--inset-t); bottom: auto; right: var(--inset-r); width: 276px; }
   #controls { flex-wrap: nowrap; }
-  .opts { flex: 0 1 auto; }
+  .opts { flex: 0 1 auto; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain;
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 20px), transparent);
+    mask-image: linear-gradient(90deg, #000 calc(100% - 20px), transparent); padding-right: 16px; }
+  .opts::-webkit-scrollbar { display: none; }
   #scrub { flex-basis: 100px; min-width: 60px; }
+  body.panels-hidden #title { display: none; }
 }
