@@ -71,9 +71,68 @@ select:focus-visible, button:focus-visible, input:focus-visible { outline: 2px s
 .group button:last-child { border-radius: 0 6px 6px 0; }
 .group button.on { color: var(--text); background: rgba(127, 176, 255, 0.2); border-color: rgba(127, 176, 255, 0.45); position: relative; }
 
+.opts { display: contents; }
+.mobile-only { display: none; }
+#touch-hint { position: fixed; left: 50%; top: 36%; transform: translate(-50%, -50%); margin: 0;
+  padding: 7px 12px; border-radius: 999px; background: rgba(8, 10, 16, 0.72); color: var(--text);
+  font-size: 12px; pointer-events: none; border: 1px solid var(--line); }
+#touch-hint[hidden], body.capture #touch-hint { display: none; }
+
 body.capture #controls, body.capture #legend { display: none; }
-@media (max-width: 760px) {
+@media (max-width: 760px) and (min-width: 641px) {
   #title { width: auto; right: 16px; }
   #hud { top: auto; bottom: 150px; right: 16px; width: 200px; }
   #legend { display: none; }
+}
+
+/* Phones (portrait) and short landscape screens: compact panels, a scrollable option row,
+   ~36px touch targets, safe-area insets, and an option to hide the info panels. */
+@media (max-width: 640px), (max-height: 500px) {
+  :root { --gap: 8px; --inset-l: max(var(--gap), env(safe-area-inset-left));
+    --inset-r: max(var(--gap), env(safe-area-inset-right));
+    --inset-t: max(var(--gap), env(safe-area-inset-top));
+    --inset-b: max(var(--gap), env(safe-area-inset-bottom)); }
+  .panel { border-radius: 9px; }
+  #title { top: var(--inset-t); left: var(--inset-l); width: auto; padding: 8px 10px; }
+  h1 { font-size: 13.5px; }
+  .sub, .note, #legend { display: none; }
+  #title .field { flex-direction: row; align-items: center; gap: 8px; margin-top: 7px; }
+  #title .field select { flex: 1; min-width: 0; }
+  .meta { margin-top: 6px; font-size: 11px; }
+  select, button { min-height: 36px; }
+
+  #hud { padding: 8px 10px; }
+  #hud dl { grid-template-columns: repeat(3, 1fr); gap: 6px 10px; }
+  #hud dt { font-size: 9.5px; letter-spacing: 0.04em; }
+  #hud dd { font-size: 15px; }
+  #hud dd i { font-size: 10px; margin-left: 2px; }
+  .bar { margin-top: 8px; }
+  #result { margin-top: 8px; padding-top: 6px; font-size: 11px; }
+
+  #controls { left: var(--inset-l); right: var(--inset-r); bottom: var(--inset-b); padding: 7px 8px;
+    gap: 8px 10px; }
+  #play { width: 60px; }
+  #clock { width: 48px; }
+  .opts { display: flex; align-items: center; gap: 10px; flex: 1 1 100%; overflow-x: auto;
+    scrollbar-width: none; overscroll-behavior-x: contain;
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 20px), transparent);
+    mask-image: linear-gradient(90deg, #000 calc(100% - 20px), transparent); padding-right: 16px; }
+  .opts::-webkit-scrollbar { display: none; }
+  .opts > * { flex: none; }
+  .mobile-only { display: inline-block; }
+  body.panels-hidden #title, body.panels-hidden #hud { display: none; }
+}
+
+@media (max-width: 640px) {
+  #title { right: var(--inset-r); }
+  #hud { top: auto; left: var(--inset-l); right: var(--inset-r); width: auto;
+    bottom: calc(var(--inset-b) + var(--bar-h, 96px) + 8px); }
+}
+
+@media (max-height: 500px) and (min-width: 641px) {
+  #title { max-width: calc(100% - 300px - var(--inset-l) - var(--inset-r)); }
+  #hud { top: var(--inset-t); right: var(--inset-r); width: 276px; }
+  #controls { flex-wrap: nowrap; }
+  .opts { flex: 0 1 auto; }
+  #scrub { flex-basis: 100px; min-width: 60px; }
 }

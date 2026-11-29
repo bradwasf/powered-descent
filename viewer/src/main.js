@@ -18,24 +18,42 @@ const $ = (id) => document.getElementById(id);
 const toThree = (x, y, z, out) => out.set(x, z + CG_ABOVE_FEET, -y);
 
 const canvas = $("view");
+
+// Phones and tablets get a lighter profile: lower pixel-ratio cap, smaller shadow map,
+// half-resolution bloom, and a frame-time governor that steps resolution down if needed.
+const COARSE = window.matchMedia("(pointer: coarse)").matches;
+const LOW_POWER = COARSE || Math.min(window.screen.width, window.screen.height) < 700;
+const AUTOMATED = navigator.webdriver === true;
+const EMBEDDED = window.self !== window.top;
+let pixelRatio = Math.min(window.devicePixelRatio, LOW_POWER ? 1.5 : 2);
+
+// The scene is drawn through the composer, so canvas MSAA would be wasted; antialiasing
+// comes from a multisampled composer target instead.
 const renderer = new THREE.WebGLRenderer({
-  canvas, antialias: true, powerPreference: "high-performance", logarithmicDepthBuffer: true,
+  canvas, antialias: false, powerPreference: LOW_POWER ? "default" : "high-performance",
+  logarithmicDepthBuffer: true,
 });
-renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+renderer.setPixelRatio(pixelRatio);
 renderer.shadowMap.enabled = true;
-renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.shadowMap.type = LOW_POWER ? THREE.PCFShadowMap : THREE.PCFSoftShadowMap;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.05;
 
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(42, 1, 1, 30000);
-const world = createWorld(scene, data.vehicle);
+const world = createWorld(scene, data.vehicle, { shadowSize: LOW_POWER ? 1024 : 2048 });
 const rocket = createRocket(data.vehicle);
 scene.add(rocket.root);
 
-const composer = new EffectComposer(renderer);
+const composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(1, 1, {
+  type: THREE.HalfFloatType, samples: !LOW_POWER && pixelRatio >= 2 ? 2 : 4,
+}));
 composer.addPass(new RenderPass(scene, camera));
 const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.6, 0.55, 0.9);
+if (LOW_POWER) {
+  const setBloomSize = bloom.setSize.bind(bloom);
+  bloom.setSize = (w, h) => setBloomSize(Math.round(w / 2), Math.round(h / 2));
+}
 composer.addPass(bloom);
 composer.addPass(new OutputPass());
 
@@ -45,6 +63,7 @@ orbit.maxPolarAngle = Math.PI / 2 - 0.02;
 orbit.minDistance = 30;
 orbit.maxDistance = 6000;
 orbit.enabled = false;
+orbit.addEventListener("change", () => wake());
 
 const SPEED_STOPS = [new THREE.Color(0x4cc9f0), new THREE.Color(0xf9c74f), new THREE.Color(0xf94144)];
 function speedColor(u, out) {
@@ -260,29 +279,86 @@ function resize() {
   trailMaterial.resolution.set(w, h);
   camera.aspect = w / h;
   camera.updateProjectionMatrix();
+  wake();
 }
 
-let last = performance.now();
+function setPixelRatio(pr) {
+  pixelRatio = pr;
+  renderer.setPixelRatio(pr);
+  composer.setPixelRatio(pr);
+  resize();
+}
+
+// Frame-time governor: after warm-up, average ~1.5 s of frames; below ~26 fps, drop the
+// pixel ratio a notch (never below 1). Skipped under automation so captures stay fixed.
+const perf = { warm: 0, sum: 0, n: 0 };
+function govern(dt) {
+  if (AUTOMATED || dt <= 0) return;
+  if (perf.warm < 45) { perf.warm += 1; return; }
+  perf.sum += dt;
+  perf.n += 1;
+  if (perf.n < 90) return;
+  const avg = perf.sum / perf.n;
+  perf.sum = 0;
+  perf.n = 0;
+  if (avg > 1 / 26 && pixelRatio > 1) setPixelRatio(Math.max(1, pixelRatio - 0.25));
+}
+
+// Render loop runs only while something moves: playback, orbit damping, or a short settle
+// window after input. It stops entirely when paused, off screen, or in a hidden tab.
+// rafId stays set for the whole tick, so a wake() fired from inside render() (orbit
+// damping) only extends the settle window instead of double-scheduling.
+let rafId = 0;
+let settle = 0;
+let onScreen = true;
+let last = null;
+function wake(frames = 45) {
+  settle = Math.max(settle, frames);
+  if (!rafId && onScreen && !document.hidden) {
+    last = null;
+    rafId = requestAnimationFrame(tick);
+  }
+}
+
 function tick(now) {
-  const dt = Math.min((now - last) / 1000, 0.1);
+  const dt = last === null ? 0 : Math.min((now - last) / 1000, 0.1);
   last = now;
-  if (state.playing) {
+  const playing = state.playing;
+  if (playing) {
     state.time += dt * state.rate;
     if (state.time >= state.duration) state.time = 0;
   }
   render();
-  requestAnimationFrame(tick);
+  if (playing) govern(dt);
+  if (settle > 0) settle -= 1;
+  rafId = onScreen && !document.hidden && (playing || settle > 0) ? requestAnimationFrame(tick) : 0;
 }
+
+if ("IntersectionObserver" in window) {
+  new IntersectionObserver(([entry]) => {
+    onScreen = entry.isIntersecting;
+    if (onScreen) wake();
+    else if (EMBEDDED && COARSE && !touchLocked) {
+      touchLocked = true;
+      applyTouchPolicy();
+    }
+  }).observe(canvas);
+}
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) wake();
+});
 
 const select = $("flight");
 data.flights.forEach((f, i) => select.add(new Option(f.name, String(i))));
 select.addEventListener("change", () => {
   snapCamera = true;
   loadFlight(Number(select.value));
+  wake();
 });
 $("play").addEventListener("click", () => setPlaying(!state.playing));
 $("scrub").addEventListener("input", (e) => {
   state.time = (Number(e.target.value) / 1000) * state.duration;
+  wake();
 });
 $("rate").addEventListener("change", (e) => {
   state.rate = Number(e.target.value);
@@ -291,11 +367,23 @@ document.querySelectorAll("[data-cam]").forEach((b) => b.addEventListener("click
 $("t-cone").addEventListener("click", (e) => {
   world.cone.visible = !world.cone.visible;
   e.currentTarget.classList.toggle("on", world.cone.visible);
+  wake();
 });
 $("t-plans").addEventListener("click", (e) => {
   state.showPlans = !state.showPlans;
   e.currentTarget.classList.toggle("on", state.showPlans);
+  wake();
 });
+$("panels").addEventListener("click", (e) => {
+  const hidden = document.body.classList.toggle("panels-hidden");
+  e.currentTarget.setAttribute("aria-pressed", String(hidden));
+  e.currentTarget.textContent = hidden ? "Show info" : "Hide info";
+  wake();
+});
+const controlsBar = $("controls");
+const syncBarHeight = () => document.documentElement.style.setProperty("--bar-h", `${controlsBar.offsetHeight}px`);
+if ("ResizeObserver" in window) new ResizeObserver(syncBarHeight).observe(controlsBar);
+syncBarHeight();
 window.addEventListener("keydown", (e) => {
   if (e.code === "Space" && e.target === document.body) {
     e.preventDefault();
@@ -307,14 +395,31 @@ window.addEventListener("resize", resize);
 function setPlaying(on) {
   state.playing = on;
   $("play").textContent = on ? "Pause" : "Play";
+  wake();
 }
 
 function setCamera(mode) {
   state.camera = mode;
-  orbit.enabled = mode === "orbit";
+  applyTouchPolicy();
   snapCamera = true;
   document.querySelectorAll("[data-cam]").forEach((b) => b.classList.toggle("on", b.dataset.cam === mode));
+  wake();
 }
+
+// Embedded on a touch screen, a one-finger drag should scroll the host page, not spin the
+// camera. Orbit stays locked until the viewer is tapped, and re-locks once scrolled away.
+let touchLocked = EMBEDDED && COARSE;
+function applyTouchPolicy() {
+  const orbitMode = state.camera === "orbit";
+  orbit.enabled = orbitMode && !touchLocked;
+  canvas.style.touchAction = orbit.enabled ? "none" : "pan-y";
+  $("touch-hint").hidden = !(orbitMode && touchLocked);
+}
+canvas.addEventListener("click", () => {
+  if (!touchLocked) return;
+  touchLocked = false;
+  applyTouchPolicy();
+});
 
 window.viewer = {
   flights: data.flights.map((f) => f.name),
@@ -327,6 +432,7 @@ window.viewer = {
   },
   setCamera,
   setPlaying,
+  setPixelRatio,
   setCapture(on) {
     document.body.classList.toggle("capture", on);
   },
@@ -337,5 +443,6 @@ window.viewer = {
 };
 
 resize();
+applyTouchPolicy();
 loadFlight(0);
-requestAnimationFrame(tick);
+wake();
