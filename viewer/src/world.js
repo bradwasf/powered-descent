@@ -1,6 +1,6 @@
 import * as THREE from "three";
 
-export function createWorld(scene, vehicle) {
+export function createWorld(scene, vehicle, { shadowSize = 2048 } = {}) {
   scene.background = new THREE.Color(0x070910);
   scene.fog = new THREE.FogExp2(0x1d2332, 0.00016);
 
@@ -141,7 +141,7 @@ export function createWorld(scene, vehicle) {
   scene.add(fill);
   const sun = new THREE.DirectionalLight(0xfff0dc, 2.8);
   sun.castShadow = true;
-  sun.shadow.mapSize.set(2048, 2048);
+  sun.shadow.mapSize.setScalar(shadowSize);
   const cam = sun.shadow.camera;
   cam.left = cam.bottom = -60;
   cam.right = cam.top = 60;
