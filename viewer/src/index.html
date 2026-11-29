@@ -11,7 +11,10 @@
 <canvas id="view"></canvas>
 
 <header class="panel" id="title">
-  <h1>Powered descent guidance</h1>
+  <div class="top-row">
+    <h1>Powered descent guidance</h1>
+    <button id="panels" class="mobile-only" aria-pressed="false">Hide stats</button>
+  </div>
   <p class="sub">6-DOF successive convexification, flown closed loop in a truth simulation</p>
   <label class="field">
     <span>Flight</span>
@@ -49,7 +52,7 @@
   <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Time">
   <output id="clock">0.0 s</output>
   <div class="opts">
-  <label class="field inline"><span>Speed</span>
+  <label class="field inline" id="rate-field"><span>Speed</span>
     <select id="rate">
       <option value="0.25">0.25×</option><option value="0.5">0.5×</option>
       <option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option>
@@ -65,7 +68,6 @@
     <button id="t-cone" class="on">Glide slope</button>
     <button id="t-plans" class="on">Plans</button>
   </div>
-  <button id="panels" class="mobile-only" aria-pressed="false">Hide info</button>
   </div>
 </footer>
 

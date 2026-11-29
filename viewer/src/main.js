@@ -271,14 +271,18 @@ function render() {
   composer.render();
 }
 
+// Portrait phones stack the panels around the canvas, so size everything from the canvas
+// box rather than the window.
+const STACKED = window.matchMedia("(max-width: 640px)");
 function resize() {
-  const w = window.innerWidth;
-  const h = window.innerHeight;
+  const w = canvas.clientWidth || window.innerWidth;
+  const h = canvas.clientHeight || window.innerHeight;
   renderer.setSize(w, h, false);
   composer.setSize(w, h);
   trailMaterial.resolution.set(w, h);
   camera.aspect = w / h;
   camera.updateProjectionMatrix();
+  $("touch-hint").style.top = STACKED.matches ? `${canvas.offsetTop + h - 26}px` : "";
   wake();
 }
 
@@ -377,8 +381,8 @@ $("t-plans").addEventListener("click", (e) => {
 $("panels").addEventListener("click", (e) => {
   const hidden = document.body.classList.toggle("panels-hidden");
   e.currentTarget.setAttribute("aria-pressed", String(hidden));
-  e.currentTarget.textContent = hidden ? "Show info" : "Hide info";
-  wake();
+  e.currentTarget.textContent = hidden ? "Show stats" : "Hide stats";
+  resize();
 });
 const controlsBar = $("controls");
 const syncBarHeight = () => document.documentElement.style.setProperty("--bar-h", `${controlsBar.offsetHeight}px`);
@@ -391,6 +395,7 @@ window.addEventListener("keydown", (e) => {
   }
 });
 window.addEventListener("resize", resize);
+if ("ResizeObserver" in window) new ResizeObserver(() => resize()).observe(canvas);
 
 function setPlaying(on) {
   state.playing = on;
