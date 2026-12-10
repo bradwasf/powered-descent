@@ -15,12 +15,17 @@ ARGS = ["--ignore-gpu-blocklist", "--enable-unsafe-swiftshader", "--hide-scrollb
 GPU_ARGS = ["--ignore-gpu-blocklist", "--use-angle=metal", "--enable-gpu", "--hide-scrollbars"]
 # sRGB frames -> bt709 limited-range YUV, tagged so browsers don't shift the colours.
 BT709 = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709"]
-TO_YUV = "scale=out_color_matrix=bt709:out_range=tv:flags=lanczos+accurate_rnd+full_chroma_int,format=yuv420p"
+TO_YUV = (
+    "scale=out_color_matrix=bt709:out_range=tv:flags=lanczos+accurate_rnd+full_chroma_int,"
+    "format=yuv420p"
+)
 DESCRIPTION = """\
 Render the 3-D viewer headlessly: verification screenshots and the README hero media.
 
     uv run --group media python scripts/capture.py shots   # docs/figures/viewer_*.png
-    uv run --group media python scripts/capture.py hero    # docs/media/hero.gif + hero.mp4 (H.264) + hero.webm (AV1)
+    uv run --group media python scripts/capture.py hero    # docs/media/hero.{gif,mp4,webm}
+
+Hero media: hero.mp4 is H.264, hero.webm is AV1, hero.gif is the README preview.
 
 Video is rendered at --supersample x the output size and downscaled with Lanczos, so edges
 and HUD text stay clean. Pass --gpu to render with hardware WebGL (Metal) instead of SwiftShader.
@@ -33,7 +38,9 @@ def open_viewer(
     pw, width: int, height: int, scale: float = 1.0, gpu: bool = False
 ) -> tuple[Page, list[str]]:
     browser = (
-        pw.chromium.launch(channel="chromium", args=GPU_ARGS) if gpu else pw.chromium.launch(args=ARGS)
+        pw.chromium.launch(channel="chromium", args=GPU_ARGS)
+        if gpu
+        else pw.chromium.launch(args=ARGS)
     )
     page = browser.new_page(viewport={"width": width, "height": height}, device_scale_factor=scale)
     errors: list[str] = []
@@ -89,9 +96,24 @@ def hero(
     master = frames / "master.mkv"
     quiet = ["ffmpeg", "-y", "-loglevel", "error"]
     pipe = subprocess.Popen(
-        [*quiet, "-f", "image2pipe", "-framerate", str(fps), "-c:v", "png", "-i", "-",
-         "-vf", f"scale={width}:{height}:flags=lanczos+accurate_rnd+full_chroma_int",
-         "-c:v", "ffv1", "-pix_fmt", "bgr0", str(master)],
+        [
+            *quiet,
+            "-f",
+            "image2pipe",
+            "-framerate",
+            str(fps),
+            "-c:v",
+            "png",
+            "-i",
+            "-",
+            "-vf",
+            f"scale={width}:{height}:flags=lanczos+accurate_rnd+full_chroma_int",
+            "-c:v",
+            "ffv1",
+            "-pix_fmt",
+            "bgr0",
+            str(master),
+        ],
         stdin=subprocess.PIPE,
     )
     with sync_playwright() as pw:
@@ -109,20 +131,58 @@ def hero(
         page.context.browser.close()
     pipe.stdin.close()
     assert pipe.wait() == 0, "ffmpeg failed while writing the master"
-    print(f"rendered {n} frames ({duration:.1f} s of flight) at {supersample:g}x {cw}x{ch} -> {width}x{height}")
+    print(
+        f"rendered {n} frames ({duration:.1f} s of flight) "
+        f"at {supersample:g}x {cw}x{ch} -> {width}x{height}"
+    )
 
     mp4, webm, gif = out / "hero.mp4", out / "hero.webm", out / "hero.gif"
     src = ["-i", str(master)]
     subprocess.run(
-        [*quiet, *src, "-vf", TO_YUV, "-c:v", "libx264", "-preset", "slow", "-tune", "animation",
-         "-crf", "20", "-profile:v", "high", "-g", str(2 * fps), *BT709,
-         "-movflags", "+faststart", str(mp4)],
+        [
+            *quiet,
+            *src,
+            "-vf",
+            TO_YUV,
+            "-c:v",
+            "libx264",
+            "-preset",
+            "slow",
+            "-tune",
+            "animation",
+            "-crf",
+            "20",
+            "-profile:v",
+            "high",
+            "-g",
+            str(2 * fps),
+            *BT709,
+            "-movflags",
+            "+faststart",
+            str(mp4),
+        ],
         check=True,
     )
     # AV1 keeps the faint ground grid at ~25% fewer bytes than H.264; libvpx VP9 smears it.
     subprocess.run(
-        [*quiet, *src, "-vf", TO_YUV, "-c:v", "libsvtav1", "-preset", "4", "-crf", "30",
-         "-svtav1-params", "tune=0", "-g", str(2 * fps), *BT709, str(webm)],
+        [
+            *quiet,
+            *src,
+            "-vf",
+            TO_YUV,
+            "-c:v",
+            "libsvtav1",
+            "-preset",
+            "4",
+            "-crf",
+            "30",
+            "-svtav1-params",
+            "tune=0",
+            "-g",
+            str(2 * fps),
+            *BT709,
+            str(webm),
+        ],
         check=True,
     )
     # README GIF: 5 sampled frames per flight second shown at 10 fps, i.e. 2x speed.
@@ -161,7 +221,9 @@ def main() -> None:
     parser.add_argument("--flight", type=int, default=0)
     parser.add_argument("--fps", type=int, default=60)
     parser.add_argument("--size", default="1920x1080", help="output video size")
-    parser.add_argument("--css-size", default="1280x720", help="page viewport the HUD is laid out at")
+    parser.add_argument(
+        "--css-size", default="1280x720", help="page viewport the HUD is laid out at"
+    )
     parser.add_argument("--gpu", action="store_true", help="render with hardware WebGL")
     args = parser.parse_args()
     if args.mode == "shots":
